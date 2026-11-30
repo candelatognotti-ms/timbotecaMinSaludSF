@@ -18,7 +18,7 @@ window.CENTRO = {
   "nombre": "Timboteca",
   "organismo": "Ministerio de Salud",
   "provincia": "Provincia de Santa Fe",
-  "version": "Versión 1 — noviembre 2026",
+  "version": "Contenido actualizado: 30 de noviembre de 2026",
   "temas": [
     {
       "slug": "introduccion",
@@ -68,26 +68,26 @@ window.CENTRO = {
       "secciones": [
         {
           "id": "que-es",
-          "titulo": "¿Qué es Timbó?",
+          "titulo": "¿Qué es TIMBÓ?",
           "claves": "que es timbo ecosistema plataforma digital organismos centralizados descentralizados administracion publica provincial",
           "bloques": [
             {
               "t": "definicion",
               "icono": "tablero",
-              "x": "Timbó es un **ecosistema digital de aplicaciones** mediante el cual el Gobierno de la Provincia de Santa Fe lleva adelante la digitalización de todas sus tramitaciones administrativas. Es utilizado tanto por organismos centralizados como descentralizados, y constituye una única plataforma para la gestión de trámites de toda la Administración Pública Provincial."
+              "x": "TIMBÓ es un **ecosistema digital de aplicaciones** mediante el cual el Gobierno de la Provincia de Santa Fe lleva adelante la digitalización de todas sus tramitaciones administrativas. Es utilizado tanto por organismos centralizados como descentralizados, y constituye una única plataforma para la gestión de trámites de toda la Administración Pública Provincial."
             }
           ]
         },
         {
           "id": "ingreso",
           "titulo": "Ingreso a la plataforma",
-          "claves": "ingresar ingreso entrar entro login usuario contraseña clave intranet cuil iup correo crear cuenta aula virtual normativa recibo de sueldo alta baja permisos oficina juan malano candela tognotti id ciudadana aula virtual video tutorial youtube",
+          "claves": "ingresar ingreso entrar entro login usuario contraseña clave intranet cuil iup correo crear cuenta aula virtual normativa recibo de sueldo alta baja permisos oficina juan malano candela tognotti id ciudadana aula virtual video tutorial youtube permisos alta baja usuario",
           "bloques": [
             {
               "t": "linea",
               "x": [
                 [
-                  "Ingresá al sitio de Timbó",
+                  "Ingresá al sitio de TIMBÓ",
                   "En [www.santafe.gob.ar/ms/timbo](https://www.santafe.gob.ar/ms/timbo), hacé clic en **Ingresa acá**."
                 ],
                 [
@@ -120,7 +120,7 @@ window.CENTRO = {
               "t": "aviso",
               "x": [
                 "**Importante:** previamente, el usuario debe estar asignado a una oficina y contar con los permisos correspondientes. De lo contrario, no podrá visualizar los módulos habilitados.",
-                "📩 Las solicitudes de **altas, bajas y permisos** se recepcionan ante la Dirección Provincial de Control de Procesos y Planificación Estratégica: Juan Malano o Candela Tognotti."
+                "Las solicitudes de **altas, bajas y permisos** se recepcionan ante la Dirección Provincial de Control de Procesos y Planificación Estratégica, dependiente del Ministerio de Salud de la Provincia de Santa Fe: Juan Malano o Candela Tognotti."
               ]
             }
           ]
@@ -199,7 +199,7 @@ window.CENTRO = {
                 {
                   "titulo": "Documentos Oficiales",
                   "texto": [
-                    "Permite generar documentos que pueden utilizarse de forma independiente o incorporarse posteriormente a un expediente electrónico. Entre sus principales características se encuentran la utilización de firma electrónica, la firma conjunta y la posibilidad de vincularse con otros módulos de Timbó."
+                    "Permite generar documentos que pueden utilizarse de forma independiente o incorporarse posteriormente a un expediente electrónico. Entre sus principales características se encuentran la utilización de firma electrónica, la firma conjunta y la posibilidad de vincularse con otros módulos de TIMBÓ."
                   ],
                   "destino": "documentos-oficiales",
                   "mostrarProximo": true,
@@ -208,7 +208,7 @@ window.CENTRO = {
                 {
                   "titulo": "Comunicaciones Oficiales",
                   "texto": [
-                    "Este módulo permite enviar y recibir comunicaciones entre las distintas oficinas de ministerios, direcciones, secretarías, registros provinciales y demás organismos incorporados al sistema Timbó. Las comunicaciones oficiales se generan desde la solapa **Documentos Oficiales**."
+                    "Este módulo permite enviar y recibir comunicaciones entre las distintas oficinas de ministerios, direcciones, secretarías, registros provinciales y demás organismos incorporados al sistema TIMBÓ. Las comunicaciones oficiales se generan desde la solapa **Documentos Oficiales**."
                   ],
                   "icono": "📨",
                   "destino": "comunicaciones-oficiales"
@@ -244,7 +244,7 @@ window.CENTRO = {
                     "* Organismos Descentralizados.",
                     "Al seleccionar cada uno de estos apartados, se muestra su organigrama interno, junto con las secretarías, direcciones, áreas y demás dependencias.",
                     "### Usuarios",
-                    "Al ingresar a Usuarios, podrás consultar los usuarios de Timbó que forman parte de la Administración Pública Provincial. La búsqueda puede filtrarse por:",
+                    "Al ingresar a Usuarios, podrás consultar los usuarios de TIMBÓ que forman parte de la Administración Pública Provincial. La búsqueda puede filtrarse por:",
                     "* Nombre y apellido.",
                     "* CUIL.",
                     "* Repartición de nivel superior a la que pertenece."
@@ -311,7 +311,7 @@ window.CENTRO = {
       "problemas": [
         {
           "grupo": "Ingreso",
-          "titulo": "No sé con qué datos iniciar sesión en Timbó",
+          "titulo": "No sé con qué datos iniciar sesión en TIMBÓ",
           "solucion": [
             "**Usuario:** el mismo usuario de Intranet (CUIL, IUP o correo electrónico).",
             "**Contraseña:** la misma contraseña utilizada para el recibo de sueldo.",
@@ -322,7 +322,7 @@ window.CENTRO = {
         {
           "grupo": "Ingreso",
           "titulo": "Olvidé mi contraseña",
-          "causa": "La contraseña de Timbó es la misma que utilizás para el recibo de sueldo.",
+          "causa": "La contraseña de TIMBÓ es la misma que utilizás para el recibo de sueldo.",
           "solucion": [
             "En la pantalla de ingreso, hacé clic en **¿Olvidaste tu contraseña?**"
           ],
@@ -332,7 +332,7 @@ window.CENTRO = {
           "grupo": "Ingreso",
           "titulo": "El menú aparece vacío o con pocas opciones",
           "causa": "El usuario no está asignado a una oficina o no tiene los permisos correspondientes.",
-          "solucion": "Solicitá el alta y los permisos ante la Dirección Provincial de Control de Procesos y Planificación Estratégica: Juan Malano o Candela Tognotti. Solo con el alta y los permisos asignados se puede gestionar dentro de los módulos.",
+          "solucion": "Solicitá el alta y los permisos ante la Dirección Provincial de Control de Procesos y Planificación Estratégica, dependiente del Ministerio de Salud de la Provincia de Santa Fe: Juan Malano o Candela Tognotti. Solo con el alta y los permisos asignados se puede gestionar dentro de los módulos.",
           "ok": true
         }
       ]
@@ -358,7 +358,7 @@ window.CENTRO = {
               "pregunta": "¿Cómo inicio un expediente electrónico?",
               "nivel": "basico",
               "min": 5,
-              "claves": "abrir crear iniciar nuevo expediente caratula caratulacion solicitud motivo codigo tramite urgente oficina caratuladora mesa de movimientos iniciador renuncia visibilidad gestiones categorias urgente autoridad competente reservado publica agente jubilacion suplemento",
+              "claves": "abrir crear iniciar nuevo expediente caratula caratulacion solicitud motivo codigo tramite urgente oficina caratuladora mesa de movimientos iniciador renuncia visibilidad gestiones categorias urgente autoridad competente reservado publica agente jubilacion suplemento pedir solicitar caratular",
               "bloques": [
                 {
                   "t": "p",
@@ -531,7 +531,7 @@ window.CENTRO = {
                 },
                 {
                   "t": "aviso",
-                  "x": "**Importante:** los códigos de trámite se actualizan constantemente. Al momento de solicitar la carátula, buscá siempre el código correspondiente directamente en Timbó, donde podés encontrar más opciones que las que figuran en este listado."
+                  "x": "**Importante:** los códigos de trámite se actualizan constantemente. Al momento de solicitar la carátula, buscá siempre el código correspondiente directamente en TIMBÓ, donde podés encontrar más opciones que las que figuran en este listado."
                 },
                 {
                   "t": "filtrable",
@@ -833,18 +833,18 @@ window.CENTRO = {
               "bloques": [
                 {
                   "t": "p",
-                  "x": "Cada vez que incorporás un documento a Timbó, el sistema te pide que lo firmes electrónicamente. Si el documento no está firmado por otra persona (por ejemplo, con el Firmador Digital Web u otro medio de firma electrónica), lo tiene que firmar el usuario que lo está subiendo."
+                  "x": "Cada vez que incorporás un documento a TIMBÓ, el sistema te pide que lo firmes electrónicamente. Si el documento no está firmado por otra persona (por ejemplo, con el Firmador Digital Web u otro medio de firma electrónica), lo tiene que firmar el usuario que lo está subiendo."
                 },
                 {
                   "t": "info",
-                  "x": "Es una regla general de Timbó y no se puede cambiar."
+                  "x": "Es una regla general de TIMBÓ y no se puede cambiar."
                 },
                 {
                   "t": "comparar",
                   "x": [
                     {
                       "titulo": "Firma electrónica",
-                      "x": "Es la de uso diario. En Timbó se realiza con tu propio usuario: si el documento que incorporás no tiene firma electrónica, el sistema te pide que lo firmes. Fuera de Timbó, podés firmar con el Firmador Digital Web, al que se accede con tu ID Ciudadana.",
+                      "x": "Es la de uso diario. En TIMBÓ se realiza con tu propio usuario: si el documento que incorporás no tiene firma electrónica, el sistema te pide que lo firmes. Fuera de TIMBÓ, podés firmar con el Firmador Digital Web, al que se accede con tu ID Ciudadana.",
                       "icono": "usuario"
                     },
                     {
@@ -902,7 +902,7 @@ window.CENTRO = {
                 },
                 {
                   "t": "p",
-                  "x": "Permite vincular un **documento oficial ya creado en Timbó** a un **expediente electrónico** que también se encuentra creado en Timbó."
+                  "x": "Permite vincular un **documento oficial ya creado en TIMBÓ** a un **expediente electrónico** que también se encuentra creado en TIMBÓ."
                 },
                 {
                   "t": "pasos",
@@ -1055,7 +1055,7 @@ window.CENTRO = {
               "pregunta": "¿Cómo archivo un expediente?",
               "nivel": "basico",
               "min": 3,
-              "claves": "archivo archivar cerrar terminar finalizar irreversible archivar archivo irreversible sin efecto actuaciones separadas otro expediente diferencia guarda temporal",
+              "claves": "archivo archivar cerrar terminar finalizar irreversible archivar archivo irreversible sin efecto actuaciones separadas otro expediente diferencia guarda temporal como archivo",
               "bloques": [
                 {
                   "t": "requisitos",
@@ -1357,10 +1357,10 @@ window.CENTRO = {
             {
               "slug": "buscar-expediente",
               "titulo": "Consulta",
-              "pregunta": "¿Cómo consulto dónde se encuentra un expediente?",
+              "pregunta": "¿Cómo busco un expediente por número u otros datos?",
               "nivel": "basico",
               "min": 3,
-              "claves": "buscar encontrar consulta numero expediente iniciados tramitados caratulados reparticion jerarquia donde se encuentra ubicacion oficina actual usuario actual fecha ultima actualizacion mas informacion historial de pases iniciador tramite motivo tres puntos lupa criterio numero completo",
+              "claves": "buscar encontrar consulta numero expediente iniciados tramitados caratulados reparticion jerarquia donde se encuentra ubicacion oficina actual usuario actual fecha ultima actualizacion mas informacion historial de pases iniciador tramite motivo tres puntos lupa criterio numero completo buscar por numero no encuentro",
               "bloques": [
                 {
                   "t": "p",
@@ -1406,7 +1406,7 @@ window.CENTRO = {
               "pregunta": "¿Cómo consulto el tipo de visibilidad otorgado a un expediente?",
               "nivel": "basico",
               "min": 3,
-              "claves": "visibilidad publico reservado responsable solicitante habilitar usuarios tipo de visibilidad publico reservado otorgado buscar expediente numero filtro no se encontro",
+              "claves": "visibilidad publico reservado responsable solicitante habilitar usuarios tipo de visibilidad publico reservado otorgado buscar expediente numero filtro no se encontro iniciador quien inicio motivo",
               "bloques": [
                 {
                   "t": "pasos",
@@ -1636,7 +1636,12 @@ window.CENTRO = {
         "esperar": "guarda temporal",
         "unir": "fusionar vincular",
         "resolucion": "resolucion aar",
-        "decreto": "aar resolucion"
+        "decreto": "aar resolucion",
+        "word": "docx informativo documento",
+        "equivoque": "equivocado error subsanar",
+        "equivoco": "equivocado error",
+        "decisorio": "norma acto administrativo",
+        "numero": "numero"
       },
       "consejo": "Para acceder a este módulo, abrí el menú ( ☰ ) y seleccioná **Expedientes**. Allí vas a encontrar los siguientes submódulos:",
       "submodulos": true,
@@ -1676,7 +1681,7 @@ window.CENTRO = {
               "pregunta": "¿Cómo creo un documento oficial?",
               "nivel": "basico",
               "min": 3,
-              "claves": "crear nuevo documento oficial usuario productor tipo libre importado formulario caracteristicas embeber comunicable reservado aviso de firma token firma conjunta yo mismo NOLFC DIFC CD01 guardar mensaje para el productor archivos de trabajo",
+              "claves": "crear nuevo documento oficial usuario productor tipo libre importado formulario caracteristicas embeber comunicable reservado aviso de firma token firma conjunta yo mismo NOLFC DIFC CD01 guardar mensaje para el productor archivos de trabajo nota hacer redactar memo informe providencia",
               "bloques": [
                 {
                   "t": "p",
@@ -1953,7 +1958,7 @@ window.CENTRO = {
               "bloques": [
                 {
                   "t": "p",
-                  "x": "Podés generar y enviar una comunicación oficial a un ciudadano desde Timbó."
+                  "x": "Podés generar y enviar una comunicación oficial a un ciudadano desde TIMBÓ."
                 },
                 {
                   "t": "pasos",
@@ -2040,7 +2045,7 @@ window.CENTRO = {
               "bloques": [
                 {
                   "t": "p",
-                  "x": "Podés generar un documento oficial y hacerlo firmar por varias personas, que deben ser agentes de la Administración Pública Provincial con usuario en Timbó."
+                  "x": "Podés generar un documento oficial y hacerlo firmar por varias personas, que deben ser agentes de la Administración Pública Provincial con usuario en TIMBÓ."
                 },
                 {
                   "t": "pasos",
@@ -2161,7 +2166,7 @@ window.CENTRO = {
       "numero": "",
       "estado": "activo",
       "nombre": "TIMBÓ Comunicaciones Oficiales",
-      "descripcion": "Permite enviar y recibir comunicaciones entre las distintas oficinas de la Administración Pública Provincial incorporadas a Timbó.",
+      "descripcion": "Permite enviar y recibir comunicaciones entre las distintas oficinas de la Administración Pública Provincial incorporadas a TIMBÓ.",
       "consejo": "Para acceder a este módulo, abrí el menú ( ☰ ) y seleccioná **Comunicaciones Oficiales**. Allí vas a encontrar los siguientes submódulos:",
       "submodulos": true,
       "actualizado": "Noviembre 2026",
@@ -2189,7 +2194,7 @@ window.CENTRO = {
               "pregunta": "¿Dónde veo las comunicaciones oficiales internas?",
               "nivel": "basico",
               "min": 3,
-              "claves": "comunicaciones oficiales recibidas enviadas eliminadas leidos restaurar bandeja comunicable internas",
+              "claves": "comunicaciones oficiales recibidas enviadas eliminadas leidos restaurar bandeja comunicable internas mandar enviar nueva comunicacion oficial",
               "bloques": [
                 {
                   "t": "p",
@@ -2276,7 +2281,7 @@ window.CENTRO = {
       "icono": "🛒",
       "numero": 3,
       "nombre": "TIMBÓ Compras",
-      "descripcion": "Gestión de Compras y Contrataciones en Timbó. Integra concursos y licitaciones públicos y privados, y proyectos de observaciones al PByCP.",
+      "descripcion": "Gestión de Compras y Contrataciones en TIMBÓ. Integra concursos y licitaciones públicos y privados, y proyectos de observaciones al PByCP.",
       "estado": "proximo",
       "reglas": [],
       "secciones": [],
@@ -2519,7 +2524,7 @@ window.CENTRO = {
               "x": [
                 {
                   "titulo": "Firma electrónica",
-                  "x": "Es la de uso diario. En Timbó se realiza con tu propio usuario: si el documento que incorporás no tiene firma electrónica, el sistema te pide que lo firmes. Fuera de Timbó, podés firmar con el Firmador Digital Web, al que se accede con tu ID Ciudadana.",
+                  "x": "Es la de uso diario. En TIMBÓ se realiza con tu propio usuario: si el documento que incorporás no tiene firma electrónica, el sistema te pide que lo firmes. Fuera de TIMBÓ, podés firmar con el Firmador Digital Web, al que se accede con tu ID Ciudadana.",
                   "icono": "usuario"
                 },
                 {
@@ -2576,10 +2581,10 @@ window.CENTRO = {
       "problemas": [
         {
           "grupo": "Firmador Digital Web",
-          "titulo": "Timbó no acepta el PDF que firmé",
-          "causa": "El nombre del archivo tiene caracteres especiales. Timbó no admite nombres de archivo con caracteres especiales.",
+          "titulo": "TIMBÓ no acepta el PDF que firmé",
+          "causa": "El nombre del archivo tiene caracteres especiales. TIMBÓ no admite nombres de archivo con caracteres especiales.",
           "solucion": [
-            "Renombrá el archivo usando solo letras (mayúsculas y minúsculas) y espacios, sin números, y volvé a subirlo a Timbó.",
+            "Renombrá el archivo usando solo letras (mayúsculas y minúsculas) y espacios, sin números, y volvé a subirlo a TIMBÓ.",
             "Para evitarlo, nombrá el archivo así desde el principio, antes de cargarlo en el Firmador."
           ],
           "ok": true
@@ -2606,7 +2611,7 @@ window.CENTRO = {
         {
           "id": "carga",
           "titulo": "Paso 1: Carga de un documento nuevo",
-          "claves": "cargar subir documento nuevo pdf nombre caracteres especiales tipo descripcion firmador digital web firmar",
+          "claves": "cargar subir documento nuevo pdf nombre caracteres especiales tipo descripcion firmador digital web firmar firmar pdf fuera de timbo",
           "bloques": [
             {
               "t": "p",
@@ -2618,7 +2623,7 @@ window.CENTRO = {
                 "Hacé clic en [[Nuevo → Subir]].",
                 [
                   "Adjuntá el archivo en formato **PDF**.",
-                  "! **Importante:** el nombre del archivo no debe contener caracteres especiales. Únicamente se admiten letras (mayúsculas y minúsculas) y espacios, sin números, ya que si el documento debe subirse posteriormente a Timbó, el sistema no admite nombres de archivos con caracteres especiales."
+                  "! **Importante:** el nombre del archivo no debe contener caracteres especiales. Únicamente se admiten letras (mayúsculas y minúsculas) y espacios, sin números, ya que si el documento debe subirse posteriormente a TIMBÓ, el sistema no admite nombres de archivos con caracteres especiales."
                 ],
                 "Seleccioná el tipo de documento.",
                 "Completá su descripción.",
@@ -2630,7 +2635,7 @@ window.CENTRO = {
         {
           "id": "firma",
           "titulo": "Paso 2: Firma del documento",
-          "claves": "firmar firma propia conjunta compartir firmantes cuil 17 notificacion correo firmador digital web firmar",
+          "claves": "firmar firma propia conjunta compartir firmantes cuil 17 notificacion correo firmador digital web firmar firmar pdf fuera de timbo",
           "bloques": [
             {
               "t": "p",
@@ -2713,7 +2718,7 @@ window.CENTRO = {
                   "bloques": [
                     {
                       "t": "p",
-                      "x": "Podés guardarlo para utilizarlo, enviarlo o incorporarlo a un expediente en Timbó."
+                      "x": "Podés guardarlo para utilizarlo, enviarlo o incorporarlo a un expediente en TIMBÓ."
                     }
                   ],
                   "icono": "documento"
@@ -2777,7 +2782,7 @@ window.CENTRO = {
           "bloques": [
             {
               "t": "p",
-              "x": "Podés validar cualquier documento firmado electrónicamente: tanto uno firmado desde el Firmador Digital Web como uno que te hayan enviado por otro medio (por ejemplo, por correo electrónico o a través de Timbó)."
+              "x": "Podés validar cualquier documento firmado electrónicamente: tanto uno firmado desde el Firmador Digital Web como uno que te hayan enviado por otro medio (por ejemplo, por correo electrónico o a través de TIMBÓ)."
             },
             {
               "t": "pasos",
@@ -2948,7 +2953,7 @@ window.CENTRO = {
         {
           "id": "leyes-decretos",
           "titulo": "Leyes y decretos",
-          "claves": "ley decreto 12491 14256 191 399 400 2518 firma digital territorio 5.0 despapelizacion",
+          "claves": "ley decreto 12491 14256 191 399 400 2518 firma digital territorio 5.0 despapelizacion normativa ley expediente electronico",
           "bloques": [
             {
               "t": "normas",
@@ -3125,7 +3130,7 @@ window.CENTRO = {
         ],
         [
           "Firma electrónica",
-          "Es la de uso diario. En Timbó se realiza con tu propio usuario: si el documento que incorporás no tiene firma electrónica, el sistema te pide que lo firmes. Fuera de Timbó, podés firmar con el Firmador Digital Web, al que se accede con tu ID Ciudadana.",
+          "Es la de uso diario. En TIMBÓ se realiza con tu propio usuario: si el documento que incorporás no tiene firma electrónica, el sistema te pide que lo firmes. Fuera de TIMBÓ, podés firmar con el Firmador Digital Web, al que se accede con tu ID Ciudadana.",
           "Expediente Electrónico"
         ],
         [
@@ -3200,7 +3205,7 @@ window.CENTRO = {
         ],
         [
           "Documento oficial (DO)",
-          "Documento generado y firmado en Timbó: libre, importado o tipo formulario. Puede usarse solo o incorporarse a un expediente.",
+          "Documento generado y firmado en TIMBÓ: libre, importado o tipo formulario. Puede usarse solo o incorporarse a un expediente.",
           "Documentos Oficiales"
         ],
         [
@@ -3263,5 +3268,65 @@ window.CENTRO = {
       ]
     }
   ],
-  "vigencia": "noviembre de 2026"
+  "vigencia": "noviembre de 2026",
+  "portada": {
+    "consultados": [
+      [
+        "Solicitar una carátula",
+        "#/t/expediente-electronico/l/abrir-expediente"
+      ],
+      [
+        "Códigos de trámite para la carátula",
+        "#/t/expediente-electronico/l/codigos-tramite"
+      ],
+      [
+        "Asignarme un expediente",
+        "#/t/expediente-electronico/l/tomar-expediente"
+      ],
+      [
+        "Incorporar documentación externa",
+        "#/t/expediente-electronico/l/subir-archivo"
+      ],
+      [
+        "Hacer un pase",
+        "#/t/expediente-electronico/l/enviar-pase"
+      ],
+      [
+        "Subsanar un documento",
+        "#/t/expediente-electronico/l/subsanar"
+      ],
+      [
+        "Firmador digital inhabilitado",
+        "#/t/expediente-electronico/problemas/0"
+      ]
+    ],
+    "primeraVez": [
+      [
+        "Introducción",
+        "Qué es TIMBÓ y cómo se ingresa.",
+        "#/t/introduccion"
+      ],
+      [
+        "Expediente Electrónico",
+        "Cómo se tramita un expediente.",
+        "#/t/expediente-electronico"
+      ],
+      [
+        "Documentos Oficiales",
+        "Cómo se crea y firma un documento.",
+        "#/t/documentos-oficiales"
+      ]
+    ],
+    "novedades": [
+      [
+        "30/11/2026",
+        "Nueva guía: vincular y fusionar expedientes."
+      ],
+      [
+        "29/11/2026",
+        "Nueva sección: normativas asociadas, vigentes a noviembre de 2026."
+      ]
+    ],
+    "contacto": "Si tenés alguna consulta o sugerencia, estamos a disposición. Podés comunicarte con la **Dirección Provincial de Control de Procesos y Planificación Estratégica**, dependiente del Ministerio de Salud de la Provincia de Santa Fe: Juan Malano y Candela Tognotti.\n\nAllí también se recepcionan las solicitudes de **altas, bajas y permisos** de TIMBÓ."
+  }
 };

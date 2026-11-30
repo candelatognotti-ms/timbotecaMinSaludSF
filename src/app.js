@@ -46,7 +46,7 @@
   function buscarLeccion(t, slug) { return lecciones(t).filter(function (x) { return x.l.slug === slug; })[0]; }
 
   // ------------------------------------------------------------ índice de búsqueda
-  var VACIAS = 'a al algo como con cual cuales de del el en es esta este hacer hago hace la las lo los me mi mis no o para por puedo que quiero se si sin su sus un una uno y ya tengo necesito debo hay donde cuando'.split(' ');
+  var VACIAS = 'a al algo como con cual cuales de del el en es esta este hacer hago hace la las lo los me mi mis no o para por puedo que quiero se si sin su sus un una uno y ya tengo necesito debo hay donde cuando pido pedir cuanto cuanta cuantos cuantas aparece aparecen tiene tienen hice estan'.split(' ');
   var indice = [];
   function textoBloque(b) {
     return Array.isArray(b.x) ? b.x.map(function (i) {
@@ -67,6 +67,12 @@
             campos: [[normalizar(sec.titulo), 6], [normalizar(sec.claves), 4], [normalizar(texto), 1]]
           });
         });
+        (t.problemas || []).forEach(function (p, i) {
+          indice.push({
+            tipo: 'Problema', tema: t, titulo: p.titulo, url: '#/t/' + t.slug + '/problemas/' + i, extracto: [].concat(p.solucion).join(' ').replace(/\*\*/g, ''),
+            campos: [[normalizar(p.titulo), 6], [normalizar((p.causa || '') + ' ' + [].concat(p.solucion).join(' ')), 1.5]]
+          });
+        });
         return;
       }
       lecciones(t).forEach(function (x) {
@@ -76,7 +82,7 @@
         indice.push({
           tipo: 'Guía', tema: t, titulo: x.l.titulo, url: '#/t/' + t.slug + '/l/' + x.l.slug,
           extracto: x.l.pregunta, leccion: x.l,
-          campos: [[normalizar(x.l.titulo + ' ' + x.l.pregunta), 6], [normalizar(x.l.claves), 4], [normalizar(plano(cuerpo)), 1]]
+          campos: [[normalizar(x.l.titulo), 10], [normalizar(x.l.pregunta), 5], [normalizar(x.l.claves), 4], [normalizar(plano(cuerpo)), 1]]
         });
       });
       t.problemas.forEach(function (p, i) {
@@ -93,8 +99,19 @@
       });
     });
   }
+  var SIN_GLOBAL = {};
+  C.temas.forEach(function (t) { var sn = t.sinonimos || {}; Object.keys(sn).forEach(function (k) { SIN_GLOBAL[k] = (SIN_GLOBAL[k] ? SIN_GLOBAL[k] + ' ' : '') + sn[k]; }); });
+  // proporción de palabras de la consulta que aparecen en una entrada
+  function cobertura(e, ts) {
+    if (!ts.base.length) return 0;
+    var n = 0;
+    var sin = SIN_GLOBAL;
+    function esta(w) { var r = raiz(w); return e.campos.some(function (c) { return (' ' + c[0] + ' ').indexOf(' ' + r) >= 0; }); }
+    ts.base.forEach(function (w) { if (esta(w) || (sin[w] && normalizar(sin[w]).split(/\s+/).some(esta))) n++; });
+    return n / ts.base.length;
+  }
   function terminos(q, t) {
-    var sin = (t && t.sinonimos) || {};
+    var sin = (t && t.sinonimos) || SIN_GLOBAL;
     var todas = normalizar(q).split(/\s+/).filter(function (w) { return w.length > 1 && VACIAS.indexOf(w) < 0; });
     // "timbo" aparece en casi todo: solo cuenta si es la única palabra (por ejemplo, "¿qué es timbó?")
     var base = todas.filter(function (w) { return w !== 'timbo'; });
@@ -127,9 +144,9 @@
     return total;
   }
   function buscar(q, temaActual) {
-    var ts = terminos(q, temaActual || C.temas[0]);
+    var ts = terminos(q, temaActual);
     if (!ts.base.length) return [];
-    return indice.map(function (e) { return { e: e, p: puntaje(e, ts) }; })
+    return indice.map(function (e) { var cv = cobertura(e, ts); return { e: e, p: puntaje(e, ts) * cv * cv * cv }; })
       .filter(function (r) { return r.p > 0 && (!temaActual || r.e.tema === temaActual); })
       .sort(function (a, b) { return b.p - a.p; });
   }
@@ -174,10 +191,24 @@
   }
 
   // ------------------------------------------------------------ vistas
+  // Color de identidad de cada módulo (gama de la Provincia: violeta → magenta → naranja → amarillo)
+  var COLOR_MODULO = {
+    'introduccion': ['#5B3F86', '#F2EEF8', '#3F2B5E'],
+    'expediente-electronico': ['#86378A', '#F6EDF6', '#5E2361'],
+    'documentos-oficiales': ['#C0286A', '#FBEDF3', '#8A1B4B'],
+    'comunicaciones-oficiales': ['#E62555', '#FDEDF1', '#A3163B'],
+    'compras': ['#ED692C', '#FEF1EA', '#A6441A'],
+    'atencion-virtual': ['#F08C24', '#FEF4E8', '#9C5410'],
+    'firmador-digital': ['#E9A417', '#FDF7E6', '#7A5306']
+  };
+  function colorModulo(t) { if (!t) return null; return COLOR_MODULO[t.padre || t.slug] || null; }
+  function estiloModulo(t) { var c = colorModulo(t); return c ? ' style="--mod:' + c[0] + ';--mod-fondo:' + c[1] + ';--mod-tinta:' + c[2] + '"' : ''; }
+
   function tarjetaInicio(t) {
         var activo = t.estado === 'activo';
         var ls = activo ? lecciones(t) : [];
-        var abre = activo ? '<a class="tarjeta tarjeta--tema' + (t.complementario || t.destacado ? ' tarjeta--normativa' : '') + '" href="#/t/' + t.slug + '">' : '<div class="tarjeta tarjeta--proximo">';
+        var cm = colorModulo(t) ? ' tarjeta--mod' : '';
+        var abre = activo ? '<a class="tarjeta tarjeta--tema' + cm + (t.complementario || t.destacado ? ' tarjeta--normativa' : '') + '"' + estiloModulo(t) + ' href="#/t/' + t.slug + '">' : '<div class="tarjeta tarjeta--proximo' + cm + '"' + estiloModulo(t) + '>';
         var cierra = activo ? '</a>' : '</div>';
         return abre + '<div class="tarjeta__icono tarjeta__icono--emoji">' + t.icono + '</div>' +
           '<h3>' + esc(t.nombre) + '</h3><p>' + esc(t.descripcion) + '</p>' +
@@ -189,14 +220,34 @@
     return '<div class="hero hero--portada"><div class="hero__eyebrow">Ministerio de Salud</div>' +
       '<h1>Timboteca</h1>' +
       '<p>Información, guías breves, tutoriales y videos sobre los sistemas digitales de la Provincia de Santa Fe.</p></div>' +
-      '<p class="portada-indicacion">Módulos de TIMBÓ</p>' +
+      portadaArriba() +
+      '<div class="primera-vez primera-vez--modulos"><span class="m-pill m-pill--naranja">Módulos de TIMBÓ</span><em>Elegí el módulo sobre el cual necesitás trabajar</em></div>' +
       '<div class="grilla">' + C.temas.filter(function (t) { return !t.padre && !t.externo && !t.complementario; }).concat(C.temas.filter(function (t) { return t.complementario; })).map(tarjetaInicio).join('') + '</div>' +
-      grupoInicio('Otras herramientas', function (t) { return t.externo; });
+      grupoInicio('Otras herramientas', function (t) { return t.externo; }) +
+      portadaAbajo();
+  }
+
+  function portadaArriba() {
+    var P = C.portada; if (!P) return '';
+    var primera = P.primeraVez ? '<div class="primera-vez"><span class="m-pill">¿Primera vez en TIMBÓ?</span><em>Empezá por acá</em></div><ol class="m-linea m-linea--links">' + P.primeraVez.map(function (p, n) {
+        var slug = p[2].replace('#/t/', ''), c = COLOR_MODULO[slug];
+        return '<li class="m-linea__paso"' + (c ? ' style="--c:' + c[0] + '"' : '') + '><span class="m-linea__num">' + (n + 1) + '</span><a class="m-linea__tit" href="' + p[2] + '">' + esc(p[0]) + ' →</a><span class="m-linea__txt">' + md(p[1]) + '</span></li>'; }).join('') + '</ol>' : '';
+    var consultados = P.consultados ? '<div class="primera-vez"><span class="m-pill m-pill--magenta">Lo más consultado</span><em>Encontrá rápido las dudas más frecuentes</em></div><div class="atajos-caja"><div class="atajos">' + P.consultados.map(function (c) {
+        return '<a class="atajo" href="' + c[1] + (c[1].indexOf('?') < 0 ? '?' : '&') + 'desde=inicio">' + esc(c[0]) + ' <span aria-hidden="true">→</span></a>'; }).join('') + '</div></div>' : '';
+    return primera + consultados;
+  }
+
+  function portadaAbajo() {
+    var P = C.portada; if (!P) return '';
+    return '<div class="portada-pie">' +
+      (P.novedades ? '<section class="portada-caja"><h2>Novedades</h2><ul class="novedades">' + P.novedades.map(function (n) {
+        return '<li><span class="novedades__fecha">' + esc(n[0]) + '</span><span>' + md(n[1]) + '</span></li>'; }).join('') + '</ul></section>' : '') +
+      (P.contacto ? '<section class="portada-caja"><h2>¿No encontraste lo que buscabas?</h2>' + P.contacto.split('\n\n').map(function (x) { return '<p>' + md(x) + '</p>'; }).join('') + '</section>' : '') + '</div>';
   }
 
   function grupoInicio(titulo, filtro) {
     var ts = C.temas.filter(function (t) { return !t.padre && filtro(t); });
-    return ts.length ? '<p class="portada-indicacion portada-indicacion--otras">' + titulo + '</p><div class="grilla">' + ts.map(tarjetaInicio).join('') + '</div>' : '';
+    return ts.length ? '<div class="primera-vez primera-vez--modulos"><span class="m-pill m-pill--amarillo">' + titulo + '</span><em>Herramientas y material de consulta</em></div><div class="grilla">' + ts.map(tarjetaInicio).join('') + '</div>' : '';
   }
 
   function vTema(t) {
@@ -222,7 +273,7 @@
       (t.problemas.length ? '<div class="grilla" style="margin-top:2rem">' +
       '<a class="tarjeta" href="#/t/' + t.slug + '/problemas"><div class="tarjeta__icono">!</div><h3>Problemas frecuentes</h3><p>Situaciones habituales y cómo resolverlas.</p></a>' +
       '</div>' : '') +
-      '<p class="texto-tenue" style="margin-top:1.5rem">Contenido actualizado: ' + esc(t.actualizado) + '.</p>';
+      '';
   }
 
   // texto corto por líneas: "* " = viñeta, "### " = subtítulo, lo demás = párrafo
@@ -392,7 +443,7 @@
         return '<section class="leccion seccion-pagina" id="sec-' + s.id + '">' + (s.titulo ? '<h2>' + (s.icono ? '<span class="h2-icono">' + s.icono + '</span>' : '') + esc(s.titulo) + '</h2>' : '') + s.bloques.map(bloque).join('') + '</section>';
       }).join('') +
       (t.problemas && t.problemas.length ? '<div class="grilla" style="margin-top:2rem"><a class="tarjeta" href="#/t/' + t.slug + '/problemas"><div class="tarjeta__icono">!</div><h3>Problemas frecuentes</h3><p>Situaciones habituales y cómo resolverlas.</p></a></div>' : '') +
-      '<p class="texto-tenue" style="margin-top:1.5rem">Contenido actualizado: ' + esc(t.actualizado) + '.</p>';
+      '';
   }
 
   // Submódulo con una sola guía y sin introducción: la tarjeta lleva directo a la guía.
@@ -468,7 +519,7 @@
         return '<a class="resultado" href="' + r.e.url + '"><div class="resultado__tipo">' + r.e.tipo + ' · ' + esc(r.e.tema.nombre) + '</div>' +
           '<div class="resultado__titulo">' + resaltar(r.e.titulo, q) + '</div><div class="resultado__extracto">' + resaltar(plano(r.e.extracto), q) + '</div></a>';
       }).join('') + '</div>'
-        : '<div class="aviso aviso--info">Sin resultados. Probá con otras palabras o consultá al asistente.</div>');
+        : '<div class="aviso aviso--info">Sin resultados. Probá con otras palabras. Si es una consulta puntual, comunicate con la <b>Dirección Provincial de Control de Procesos y Planificación Estratégica</b>, dependiente del Ministerio de Salud de la Provincia de Santa Fe: Juan Malano o Candela Tognotti.</div>');
   }
 
   function v404() {
@@ -592,6 +643,30 @@
 
   // ------------------------------------------------------------ router
   var temaActual = null;
+  // ------------------------------------------------------------ franja de opinión (Google Form)
+  var FORM_OPINION = 'https://docs.google.com/forms/d/e/1FAIpQLScXmqjsPCQj6j39IvSCOXR6B3dqrhmHVn-Oj5MhiSCehIAbzQ/viewform';
+  var FORM_MODULO = {
+    'introduccion': 'Introducción', 'expediente-electronico': 'TIMBÓ Expediente Electrónico', 'documentos-oficiales': 'TIMBÓ Documentos Oficiales',
+    'comunicaciones-oficiales': 'TIMBÓ Comunicaciones Oficiales', 'compras': 'TIMBÓ Compras', 'firmador-digital': 'Firmador Digital Web',
+    'normativas': 'Normativas asociadas', 'glosario': 'Glosario'
+  };
+  function franjaOpinion() {
+    return '<aside class="opinion" aria-label="Opinión sobre la Timboteca"><div class="opinion__txt"><b>¿Te sirvió la Timboteca?</b>' +
+      '<span>Contanos tu opinión para seguir mejorándola. Es anónima.</span></div>' +
+      '<a class="opinion__btn" id="opinion-link" href="' + FORM_OPINION + '" target="_blank" rel="noopener">Dejar mi opinión →</a></aside>';
+  }
+  function completarOpinion() {
+    var a = document.getElementById('opinion-link'); if (!a) return;
+    var q = ['usp=pp_url'];
+    if (temaActual) {
+      var raiz = temaActual.padre ? tema(temaActual.padre) || temaActual : temaActual;
+      if (FORM_MODULO[raiz.slug]) q.push('entry.1478296984=' + encodeURIComponent(FORM_MODULO[raiz.slug]));
+      var h1 = vista.querySelector('h1'), guia = h1 ? h1.textContent.trim() : '';
+      if (guia && guia !== raiz.nombre) q.push('entry.1178245042=' + encodeURIComponent(guia));
+    }
+    a.href = FORM_OPINION + '?' + q.join('&');
+  }
+
   function router() {
     var hash = location.hash.replace(/^#\/?/, '');
     var partes = hash.split('?'), ruta = partes[0].split('/').filter(Boolean);
@@ -616,13 +691,27 @@
       else html = v404();
     } else html = v404();
 
-    vista.innerHTML = html;
+    var cmod = colorModulo(temaActual);
+    if (cmod) {
+      var raiz = temaActual.padre ? tema(temaActual.padre) || temaActual : temaActual;
+      document.body.classList.add('con-mod');
+      document.body.style.setProperty('--mod', cmod[0]); document.body.style.setProperty('--mod-fondo', cmod[1]); document.body.style.setProperty('--mod-tinta', cmod[2]);
+      var chip = '<div class="estas-en"><span class="estas-en__ico" aria-hidden="true">' + (raiz.icono || '') + '</span>Estás en: <b>' + esc(raiz.nombre) + '</b></div>';
+      var mv = html.match(/^\s*(<a class="volver"[\s\S]*?<\/a>)/);
+      html = '<div class="nav-modulo">' + (mv ? mv[1] : '<span></span>') + chip + '</div>' + (mv ? html.slice(mv[0].length) : html);
+    } else {
+      document.body.classList.remove('con-mod');
+      ['--mod', '--mod-fondo', '--mod-tinta'].forEach(function (k) { document.body.style.removeProperty(k); });
+    }
+    if (params.desde === 'inicio') html = html.replace(/<a class="volver" href="[^"]*">([\s\S]*?)<\/a>/, '<a class="volver" href="#/"><span class="volver__flecha" aria-hidden="true"></span>Volver al inicio</a>');
+    vista.innerHTML = html + franjaOpinion();
     if (post) post();
     activarFiltrables();
     activarCopiar();
     activarVisor();
     activarVideos();
     activarPortadas();
+    completarOpinion();
     if (!/problemas\/\d|\/s\//.test(hash)) window.scrollTo(0, 0);
     document.title = (vista.querySelector('h1') ? vista.querySelector('h1').textContent + ' — ' : '') + 'Timboteca — Ministerio de Salud';
   }
@@ -638,6 +727,7 @@
   var fab = document.getElementById('asistente-fab'), panel = document.getElementById('asistente');
   var msgs = document.getElementById('asistente-mensajes'), form = document.getElementById('asistente-form'), input = document.getElementById('asistente-input');
   var saludado = false;
+  var CONTACTO_SIN_RESPUESTA = 'No encontré una respuesta para eso en la Timboteca. Probá con otras palabras o, si es una consulta puntual, comunicate con la <b>Dirección Provincial de Control de Procesos y Planificación Estratégica</b>, dependiente del Ministerio de Salud de la Provincia de Santa Fe: Juan Malano o Candela Tognotti.';
   function burbuja(html, quien) {
     var d = document.createElement('div'); d.className = 'msg msg--' + quien; d.innerHTML = html; msgs.appendChild(d); msgs.scrollTop = msgs.scrollHeight; return d;
   }
@@ -657,9 +747,15 @@
   function responder(q) {
     burbuja(esc(q), 'yo');
     var t = temaActual || C.temas.filter(function (x) { return x.estado === 'activo'; })[0];
+    var nq = normalizar(q);
+    if (/\b(permiso|permisos|alta|altas|baja|bajas)\b/.test(nq) && /\b(usuario|usuarios|timbo|cuenta|modulo|modulos|rol|roles|oficina)\b/.test(nq) && !/articulo|bienes|servicio|cabys/.test(nq)) {
+      burbuja('Las solicitudes de <b>altas, bajas y permisos</b> de TIMBÓ se recepcionan ante la <b>Dirección Provincial de Control de Procesos y Planificación Estratégica</b>, dependiente del Ministerio de Salud de la Provincia de Santa Fe: Juan Malano o Candela Tognotti.', 'bot');
+      return;
+    }
     var rs = buscar(q, temaActual);
-    if (!rs.length || rs[0].p < 4) {
-      burbuja('No tengo una respuesta segura para eso. Probá con otras palabras o buscá en los módulos.', 'bot');
+    var tsq = terminos(q, temaActual);
+    if (!rs.length || rs[0].p < 4 || cobertura(rs[0].e, tsq) < 0.6) {
+      burbuja(CONTACTO_SIN_RESPUESTA, 'bot');
       return;
     }
     // si un problema frecuente está casi tan cerca como la mejor lección, se muestra primero

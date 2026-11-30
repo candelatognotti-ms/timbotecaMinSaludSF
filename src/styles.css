@@ -771,3 +771,4 @@ body.con-mod main>.aviso--info{border-left-color:var(--mod)}
 .leccion + .leccion{margin-top:1.25rem}
 .leccion__parte{margin-top:0}
 .primera-caja .aviso--portada{margin:1rem 0 0}
+.leccion[id]{scroll-margin-top:90px}

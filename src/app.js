@@ -481,9 +481,9 @@
   // una guía puede dividirse en recuadros con bloques {t:'corte', x:'Título'}
   function partesLeccion(bl) {
     var partes = [{ tit: '', b: [] }];
-    bl.forEach(function (b) { if (b.t === 'corte') partes.push({ tit: b.x, b: [] }); else partes[partes.length - 1].b.push(b); });
+    bl.forEach(function (b) { if (b.t === 'corte') partes.push({ tit: b.x, id: b.id, b: [] }); else partes[partes.length - 1].b.push(b); });
     return partes.filter(function (p) { return p.b.length; }).map(function (p) {
-      return '<article class="leccion">' + (p.tit ? '<h2 class="leccion__parte">' + esc(p.tit) + '</h2>' : '') + p.b.map(bloque).join('') + '</article>';
+      return '<article class="leccion"' + (p.id ? ' id="parte-' + p.id + '"' : '') + '>' + (p.tit ? '<h2 class="leccion__parte">' + esc(p.tit) + '</h2>' : '') + p.b.map(bloque).join('') + '</article>';
     }).join('');
   }
 
@@ -711,7 +711,7 @@
       else if (t.tipo === 'pagina') html = v404();
       else if (!sec) html = vTema(t);
       else if (sec === 'g') { var sm = t.submodulos && t.secciones.filter(function (y) { return y.slug === ruta[3]; })[0]; html = sm && !(sm.proximo && C.publica) ? vSubmodulo(t, sm) : v404(); }
-      else if (sec === 'l') { var x = buscarLeccion(t, ruta[3]); html = x ? vLeccion(t, x) : v404(); if (x) post = function () { activarLeccion(t, x); }; }
+      else if (sec === 'l') { var x = buscarLeccion(t, ruta[3]); html = x ? vLeccion(t, x) : v404(); if (x) post = function () { activarLeccion(t, x); var el = ruta[4] && document.getElementById('parte-' + ruta[4]); if (el) [0, 300, 900].forEach(function (ms) { setTimeout(function () { el.scrollIntoView({ block: 'start' }); }, ms); }); }; }
       else if (sec === 'problemas') { html = vProblemas(t, ruta[3]); post = function () { var el = document.getElementById('problema-' + ruta[3]); if (el) el.scrollIntoView({ block: 'center' }); }; }
       else html = v404();
     } else html = v404();
@@ -737,7 +737,7 @@
     activarVideos();
     activarPortadas();
     completarOpinion();
-    if (!/problemas\/\d|\/s\//.test(hash)) window.scrollTo(0, 0);
+    if (!/problemas\/\d|\/s\/|\/l\/[\w-]+\/[\w-]+/.test(hash)) window.scrollTo(0, 0);
     document.title = (vista.querySelector('h1') ? vista.querySelector('h1').textContent + ' — ' : '') + 'Timboteca — Ministerio de Salud';
   }
 

@@ -810,7 +810,7 @@ window.CENTRO = {
               "pregunta": "¿Cómo subo e incorporo un archivo al expediente?",
               "nivel": "basico",
               "min": 3,
-              "claves": "subir archivo adjuntar incorporar documento pdf 50 mb nombre referencia previsualizar orden firma electronica gestor del expediente tres puntos final de la pagina acciones subir nuevo archivo",
+              "claves": "subir archivo adjuntar incorporar documento pdf 50 mb nombre referencia previsualizar orden firma electronica gestor del expediente tres puntos final de la pagina acciones subir nuevo archivo pdf editable formulario rellenable completable campos vacio vacios no se ve no se visualiza previsualizar previsualizacion marca de agua imprimir guardar como pdf ctrl p renuncia solicitud",
               "bloques": [
                 {
                   "t": "requisitos",
@@ -844,6 +844,73 @@ window.CENTRO = {
                   "src": "assets/ee-incorporar-documentos.webp",
                   "alt": "Documentos pendientes con un documento tildado y los botones Incorporar documentos y Enviar expediente",
                   "x": "**1.** [[Acciones → Subir nuevo archivo]] · **2.** Casilla del documento pendiente · **3.** Incorporar documentos · **4.** Enviar expediente, para hacer el [pase](#/t/expediente-electronico/l/enviar-pase) cuando terminás"
+                },
+                {
+                  "t": "corte",
+                  "x": "Incorporar formularios PDF editables",
+                  "id": "pdf-editable"
+                },
+                {
+                  "t": "p",
+                  "x": "Podés incorporar a TIMBÓ un formulario PDF editable (por ejemplo, una solicitud de renuncia) y que se vea con todos sus datos."
+                },
+                {
+                  "t": "info",
+                  "x": "**¿Por qué?** Desde la última actualización de TIMBÓ, que incorporó la marca de agua, la previsualización no muestra los campos completados de un PDF editable: el formulario se ve vacío. **Solución:** imprimirlo como PDF, así los datos quedan fijos en el documento y se ven correctamente."
+                },
+                {
+                  "t": "aviso",
+                  "x": "**Importante:** después de completar el formulario, no lo guardes ni lo descargues. Siempre imprimilo como PDF, como se explica a continuación."
+                },
+                {
+                  "t": "h3",
+                  "x": "Paso 1: completar el formulario"
+                },
+                {
+                  "t": "pasos",
+                  "x": [
+                    "Abrí el formulario PDF editable.",
+                    "Completá todos los campos."
+                  ]
+                },
+                {
+                  "t": "h3",
+                  "x": "Paso 2: abrir la ventana de impresión"
+                },
+                {
+                  "t": "pasos",
+                  "x": [
+                    "Hacé clic en el ícono de la impresora, arriba a la derecha. También podés presionar **Ctrl + P**."
+                  ]
+                },
+                {
+                  "t": "imagen",
+                  "src": "assets/pdf-editable-imprimir.webp",
+                  "alt": "Formulario PDF editable con el ícono de impresión marcado",
+                  "x": "**1.** Ícono de impresión"
+                },
+                {
+                  "t": "h3",
+                  "x": "Paso 3: guardar como PDF"
+                },
+                {
+                  "t": "pasos",
+                  "x": [
+                    "En **Destino**, elegí **Guardar como PDF**.",
+                    "En **Páginas**, dejá **Todas**.",
+                    "Revisá en la vista previa que se vean tus datos.",
+                    "Hacé clic en **Guardar**."
+                  ]
+                },
+                {
+                  "t": "imagen",
+                  "src": "assets/pdf-editable-guardar.webp",
+                  "alt": "Ventana de impresión con Destino Guardar como PDF, Páginas Todas y botón Guardar",
+                  "x": "**1.** Destino · **2.** Páginas · **3.** Guardar"
+                },
+                {
+                  "t": "info",
+                  "x": "¡Listo! Ya podés incorporar el formulario al expediente con los pasos de arriba y se va a visualizar su contenido correctamente."
                 }
               ]
             },
@@ -1669,6 +1736,16 @@ window.CENTRO = {
             "Si no sabés dónde está, consultalo en [[Expedientes → Consulta]] con el número completo."
           ],
           "leccion": "buscar-expediente",
+          "ok": true
+        },
+        {
+          "grupo": "Expedientes",
+          "titulo": "No puedo previsualizar el contenido de un PDF editable",
+          "causa": "Desde la última actualización de TIMBÓ, que incorporó la marca de agua, la previsualización no muestra los campos completados de un PDF editable: el formulario se ve vacío.",
+          "solucion": [
+            "Completá el formulario y, en lugar de guardarlo o descargarlo, imprimilo como PDF (**Ctrl + P** → Destino: **Guardar como PDF** → **Guardar**). Después incorporá ese nuevo PDF al expediente."
+          ],
+          "leccion": "subir-archivo",
           "ok": true
         }
       ],
@@ -2616,14 +2693,6 @@ window.CENTRO = {
           "icono": "💡"
         },
         {
-          "slug": "escuelita",
-          "nombre": "Escuelita de Compras",
-          "icono": "🎓",
-          "descripcion": "Tipos de trámite, montos y encuadre de cada compra.",
-          "proximo": true,
-          "lecciones": []
-        },
-        {
           "slug": "instructivo",
           "nombre": "Instructivo TIMBÓ Compras",
           "descripcion": "Paso a paso de cada instancia, con capturas de pantalla.",
@@ -2724,6 +2793,14 @@ window.CENTRO = {
               "titulo": "Instructivo TIMBÓ Compras"
             }
           ]
+        },
+        {
+          "slug": "escuelita",
+          "nombre": "Escuelita de Compras",
+          "icono": "🎓",
+          "descripcion": "Tipos de trámite, montos y encuadre de cada compra.",
+          "proximo": true,
+          "lecciones": []
         },
         {
           "slug": "compra-directa",
@@ -4083,6 +4160,10 @@ window.CENTRO = {
       [
         "Firmador digital inhabilitado",
         "#/t/expediente-electronico/problemas/0"
+      ],
+      [
+        "No puedo previsualizar un PDF editable",
+        "#/t/expediente-electronico/problemas/10"
       ]
     ],
     "primeraVez": [
@@ -4103,6 +4184,10 @@ window.CENTRO = {
       ]
     ],
     "novedades": [
+      [
+        "30/11/2026",
+        "Nueva guía: incorporar formularios PDF editables."
+      ],
       [
         "30/11/2026",
         "Se incorporó el módulo TIMBÓ Compras."

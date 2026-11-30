@@ -280,18 +280,10 @@ window.CENTRO = {
           "claves": "reglas seguridad contraseña clave personal intransferible phishing datos personales",
           "bloques": [
             {
-              "t": "comparar",
+              "t": "reglas",
               "x": [
-                {
-                  "icono": "reservado",
-                  "titulo": "Usuario y clave personales",
-                  "x": "Todo lo que se hace con ellos queda a tu nombre."
-                },
-                {
-                  "icono": "rayo",
-                  "titulo": "Una vez digital, siempre digital",
-                  "x": "Un trámite iniciado en TIMBÓ no vuelve al papel."
-                }
+                "Tu usuario y tu clave son personales: todo lo que se hace con ellos queda a tu nombre.",
+                "Una vez digital, siempre digital: un trámite iniciado en TIMBÓ no vuelve al papel."
               ]
             }
           ]
@@ -860,7 +852,8 @@ window.CENTRO = {
                       "x": "Se realiza con token y está reservada para el gobernador, los ministros y ciertos secretarios.",
                       "icono": "token"
                     }
-                  ]
+                  ],
+                  "vs": true
                 },
                 {
                   "t": "h3",
@@ -1020,7 +1013,9 @@ window.CENTRO = {
                           "t": "p",
                           "x": "Es **irreversible**: el expediente no puede volver a trabajarse y solo queda disponible para consulta."
                         }
-                      ]
+                      ],
+                      "icono": "reservado",
+                      "tono": "alerta"
                     },
                     {
                       "titulo": "Guarda temporal",
@@ -1030,7 +1025,9 @@ window.CENTRO = {
                           "t": "p",
                           "x": "El expediente queda resguardado temporalmente por la **Mesa de Movimientos**. Si necesitás volver a trabajarlo, podés solicitarle que lo retire de la guarda y lo devuelva a tu oficina (bandeja de expedientes)."
                         }
-                      ]
+                      ],
+                      "icono": "reloj",
+                      "tono": "ok"
                     }
                   ]
                 },
@@ -1117,7 +1114,9 @@ window.CENTRO = {
                           "t": "p",
                           "x": "Es **irreversible**: el expediente no puede volver a trabajarse y solo queda disponible para consulta."
                         }
-                      ]
+                      ],
+                      "icono": "reservado",
+                      "tono": "alerta"
                     },
                     {
                       "titulo": "Guarda temporal",
@@ -1127,7 +1126,9 @@ window.CENTRO = {
                           "t": "p",
                           "x": "El expediente queda resguardado temporalmente por la **Mesa de Movimientos**. Si necesitás volver a trabajarlo, podés solicitarle que lo retire de la guarda y lo devuelva a tu oficina (bandeja de expedientes)."
                         }
-                      ]
+                      ],
+                      "icono": "reloj",
+                      "tono": "ok"
                     }
                   ]
                 },
@@ -1151,7 +1152,7 @@ window.CENTRO = {
               "pregunta": "¿Qué diferencia hay entre vincular y fusionar?",
               "nivel": "basico",
               "min": 3,
-              "claves": "vincular fusionar relacionar unir cabecera expedientes",
+              "claves": "vincular fusionar desvincular relacionar unir agregar cuerda floja expedientes permiso especial mesa de movimientos irreversible",
               "bloques": [
                 {
                   "t": "requisitos",
@@ -1162,23 +1163,70 @@ window.CENTRO = {
                   ]
                 },
                 {
+                  "t": "p",
+                  "x": "**Vincular** y **fusionar** sirven para relacionar dos o más expedientes. Para hacerlo, los expedientes tienen que estar **a tu cargo** en ese momento."
+                },
+                {
                   "t": "comparar",
                   "x": [
                     {
+                      "icono": "enlace",
+                      "tono": "ok",
                       "titulo": "Vincular",
-                      "x": "Relaciona dos o más expedientes solo para consulta. No los modifica y se puede revertir.",
-                      "icono": "enlace"
+                      "x": "Los expedientes se agregan y quedan juntos, como el agregado «cuerda floja» del soporte papel. Puede hacerlo cualquier usuario. **Se puede revertir:** si hace falta, se desvinculan."
                     },
                     {
+                      "icono": "fusion",
+                      "tono": "alerta",
                       "titulo": "Fusionar",
-                      "x": "Agrupa varios expedientes en uno \"cabecera\", que es el único que se sigue tramitando. Requiere indicar un motivo y contar con permiso especial.",
-                      "icono": "fusion"
+                      "x": "Los expedientes se unen y **ya no se pueden separar**. Requiere un **permiso especial**, que no todos los usuarios tienen."
                     }
-                  ]
+                  ],
+                  "vs": true
                 },
                 {
                   "t": "aviso",
                   "x": "Fusionar es irreversible: antes de hacerlo, confirmalo con tu jefatura."
+                },
+                {
+                  "t": "h3",
+                  "x": "Cómo vincular"
+                },
+                {
+                  "t": "pasos",
+                  "x": [
+                    "En el expediente, abrí el menú de tres puntos ( ⋮ ) y hacé clic en **Vincular / Fusionar expedientes**.",
+                    "Indicá los expedientes que querés vincular."
+                  ]
+                },
+                {
+                  "t": "h3",
+                  "x": "Cómo fusionar"
+                },
+                {
+                  "t": "aviso",
+                  "x": "Solo pueden fusionar las personas que tienen el **rol asignado** para tal efecto."
+                },
+                {
+                  "t": "p",
+                  "x": "Si no tenés ese rol, realizá un pase, como cualquier otro, con destino a la **Mesa de Movimientos**:"
+                },
+                {
+                  "t": "pasos",
+                  "x": [
+                    "En el expediente, abrí el menú de tres puntos ( ⋮ ) y seleccioná [[Acciones → Realizar pase]].",
+                    [
+                      "Seleccioná la oficina destinataria:",
+                      "* **Oficina primaria:** seleccioná **MS - Ministerio de Salud - 00.01.19**.",
+                      "* **Oficina secundaria:** seleccioná **MS-DGD-ME - Mesa de Movimientos - 00.01.19.07.01.01.01**."
+                    ],
+                    "Completá el comentario obligatorio o **providencia**, solicitando la fusión y justificando el motivo.",
+                    "Confirmá la operación."
+                  ]
+                },
+                {
+                  "t": "info",
+                  "x": "Si tenés el rol asignado, fusioná directamente desde el menú de tres puntos ( ⋮ ), con la opción **Vincular / Fusionar expedientes**."
                 }
               ]
             },
@@ -1262,7 +1310,8 @@ window.CENTRO = {
                       "t": "p",
                       "x": "Para consultarlo, abrí el menú de tres puntos ( ⋮ ) y seleccioná **Ver documentación del expediente**. Vas a ver los **Datos del expediente** y los **Documentos del expediente** (incorporados y pendientes), que solo podés previsualizar."
                     }
-                  ]
+                  ],
+                  "icono": "ojo"
                 },
                 {
                   "titulo": "Asignados",
@@ -1275,7 +1324,9 @@ window.CENTRO = {
                       "t": "p",
                       "x": "Solo cuando el expediente está en tu bandeja de Asignados podés ver su [contenido completo](#/t/expediente-electronico/l/contenido-expediente), **agregar documentación y realizar pases**."
                     }
-                  ]
+                  ],
+                  "icono": "usuario",
+                  "tono": "ok"
                 }
               ]
             },
@@ -2476,7 +2527,8 @@ window.CENTRO = {
                   "x": "Se realiza con Token y está reservada para el gobernador, los ministros y ciertos secretarios.",
                   "icono": "token"
                 }
-              ]
+              ],
+              "vs": true
             }
           ]
         },
@@ -2597,7 +2649,8 @@ window.CENTRO = {
                         "El documento queda firmado."
                       ]
                     }
-                  ]
+                  ],
+                  "icono": "usuario"
                 },
                 {
                   "titulo": "Firma conjunta (múltiples firmantes)",
@@ -2613,7 +2666,8 @@ window.CENTRO = {
                         "Presioná **Guardar**."
                       ]
                     }
-                  ]
+                  ],
+                  "icono": "conjunta"
                 }
               ]
             },
@@ -2651,7 +2705,8 @@ window.CENTRO = {
                       "t": "p",
                       "x": "Al final del documento se visualizan todas las firmas electrónicas incorporadas."
                     }
-                  ]
+                  ],
+                  "icono": "ojo"
                 },
                 {
                   "titulo": "Descargar el archivo",
@@ -2660,7 +2715,8 @@ window.CENTRO = {
                       "t": "p",
                       "x": "Podés guardarlo para utilizarlo, enviarlo o incorporarlo a un expediente en Timbó."
                     }
-                  ]
+                  ],
+                  "icono": "documento"
                 }
               ]
             }

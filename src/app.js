@@ -248,11 +248,11 @@
         var d = tema(slug); if (!d) return '';
         return '<a class="tarjeta tarjeta--tema" href="#/t/' + d.slug + '"><div class="tarjeta__icono tarjeta__icono--emoji">' + d.icono + '</div><h3>' + esc(d.nombre) + '</h3><p>' + esc(d.descripcion) + '</p></a>';
       }).join('') + '</div>';
-      case 'opciones': return '<div class="cuadros">' + b.x.map(function (o, n) {
-        return (n ? '<div class="cuadros__sep">' + esc(b.separador || 'o') + '</div>' : '') +
-          '<div class="cuadro"><div class="cuadro__cab">' + md(o.titulo) + '</div><div class="cuadro__cuerpo">' +
-          (o.etiqueta ? '<span class="cuadro__etiqueta">' + esc(o.etiqueta) + '</span>' : '') +
-          (o.sub ? '<p class="cuadro__sub">' + md(o.sub) + '</p>' : '') + o.bloques.map(bloque).join('') + '</div></div>';
+      case 'opciones': return '<div class="m-comparar m-comparar--sep">' + b.x.map(function (o, n) {
+        return (n ? '<div class="m-sep" aria-hidden="true">' + esc(b.separador || 'o') + '</div>' : '') +
+          '<div class="m-comp' + (o.tono ? ' m-comp--' + o.tono : '') + '"><div class="m-comp__cab">' + (o.icono ? '<span class="m-comp__ico">' + (ICONOS[o.icono] || '') + '</span>' : '') + '<div><b>' + md(o.titulo) + '</b>' +
+          (o.etiqueta ? '<span class="m-comp__etiqueta">' + esc(o.etiqueta) + '</span>' : '') + '</div></div>' +
+          (o.sub ? '<p class="m-comp__sub">' + md(o.sub) + '</p>' : '') + '<div class="m-comp__cuerpo">' + o.bloques.map(bloque).join('') + '</div></div>';
       }).join('') + '</div>';
       case 'requisitos': return '<div class="requisitos"><b>Antes de empezar, necesitás:</b><ul>' + b.x.map(function (i) { return '<li>' + md(i) + '</li>'; }).join('') + '</ul></div>';
       case 'pasos':
@@ -280,8 +280,8 @@
           f.datos.map(function (d) { return '<p><b>' + esc(d[0]) + ':</b> ' + md(d[1]) + '</p>'; }).join('') + '</div></div>';
       }).join('') + '</div>';
       case 'etiqueta': return '<div class="m-etiqueta m-etiqueta--' + (b.color || 'violeta') + '"><span class="m-pill">' + esc(b.x) + '</span>' + (b.pregunta ? '<em>' + esc(b.pregunta) + '</em>' : '') + '<span class="m-etiqueta__linea"></span></div>';
-      case 'comparar': return '<div class="m-comparar" data-n="' + b.x.length + '">' + b.x.map(function (c) {
-        return '<div class="m-comp' + (c.tono ? ' m-comp--' + c.tono : '') + '"><div class="m-comp__cab">' + (c.icono ? '<span class="m-comp__ico">' + (ICONOS[c.icono] || '') + '</span>' : '') + '<b>' + esc(c.titulo) + '</b></div>' +
+      case 'comparar': return '<div class="m-comparar' + (b.vs ? ' m-comparar--sep' : '') + '" data-n="' + b.x.length + '">' + b.x.map(function (c, n) {
+        return (b.vs && n ? '<div class="m-sep" aria-hidden="true">' + esc(b.vs === true ? 'vs' : b.vs) + '</div>' : '') + '<div class="m-comp' + (c.tono ? ' m-comp--' + c.tono : '') + '"><div class="m-comp__cab">' + (c.icono ? '<span class="m-comp__ico">' + (ICONOS[c.icono] || '') + '</span>' : '') + '<b>' + esc(c.titulo) + '</b></div>' +
           (c.x ? '<p>' + md(c.x) + '</p>' : '') + (c.lista ? '<ul>' + c.lista.map(function (i) { return '<li>' + md(i) + '</li>'; }).join('') + '</ul>' : '') + (c.nota ? '<p class="m-comp__nota">' + md(c.nota) + '</p>' : '') + '</div>';
       }).join('') + '</div>';
       case 'linea': return '<ol class="m-linea">' + b.x.map(function (p, n) {

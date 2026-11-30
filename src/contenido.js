@@ -136,6 +136,12 @@ window.CENTRO = {
               "clase": "lead-timbo"
             },
             {
+              "t": "imagen",
+              "src": "assets/tablero-inicio.webp",
+              "alt": "Tablero de Inicio de TIMBÓ con la franja de módulos, las bandejas y el detalle de procesos en curso",
+              "x": "**1.** Módulos: la franja lateral izquierda. [Ver qué es cada módulo ↓](#/t/introduccion/s/modulos) · **2.** Bandejas con procesos en curso · **3.** Detalle de la bandeja seleccionada"
+            },
+            {
               "t": "comparar",
               "x": [
                 {
@@ -178,7 +184,7 @@ window.CENTRO = {
           "bloques": [
             {
               "t": "p",
-              "x": "En el margen izquierdo de la pantalla se encuentra el acceso a los distintos módulos que componen la plataforma. Con el ícono ☰ se despliegan todos los módulos."
+              "x": "En el margen izquierdo de la pantalla (la franja marcada con el **1** en la imagen del Tablero de Inicio) se encuentra el acceso a los distintos módulos que componen la plataforma. Con el ícono ☰ se despliegan todos los módulos."
             },
             {
               "t": "p",
@@ -787,6 +793,12 @@ window.CENTRO = {
                   ]
                 },
                 {
+                  "t": "imagen",
+                  "src": "assets/ee-gestor-expediente.webp",
+                  "alt": "Gestor de expediente con los datos y los documentos incorporados",
+                  "x": "**1.** Datos del expediente · **2.** Documentos incorporados · **3.** Previsualizar documentos · **4.** Subsanar documentos ([ver cómo](#/t/expediente-electronico/l/subsanar))"
+                },
+                {
                   "t": "info",
                   "x": "**Previsualización de documentos:** para visualizar cada orden o foja del expediente, ingresá a [[Expedientes → Gestión]], localizá el expediente en la bandeja de Gestión o Asignados y, desde el menú de tres puntos, ingresá a la vista de la documentación. Desde **Previsualización de documentos** podés recorrer todos los documentos incorporados con las teclas de dirección o haciendo clic."
                 }
@@ -809,6 +821,12 @@ window.CENTRO = {
                   ]
                 },
                 {
+                  "t": "imagen",
+                  "src": "assets/ee-menu-tres-puntos.webp",
+                  "alt": "Bandeja de Gestión de expedientes con el menú de tres puntos desplegado",
+                  "x": "**1.** Bandejas de Gestión · **2.** Menú de tres puntos ( ⋮ ) del expediente · **3.** Gestor de expediente, desde donde se trabaja el expediente"
+                },
+                {
                   "t": "pasos",
                   "x": [
                     "En el expediente, abrí el menú de tres puntos ( ⋮ ) y seleccioná **Gestor de expediente**.",
@@ -820,6 +838,12 @@ window.CENTRO = {
                     "Si es correcto, tildá la casilla a la izquierda de su nombre y hacé clic en **Incorporar documento**. El sistema indicará el número de orden asignado (por ejemplo, \"Orden 3\"); hacé clic en **Continuar**.",
                     "El sistema solicitará la firma del documento con [firma electrónica](#/t/expediente-electronico/l/tipos-firma)."
                   ]
+                },
+                {
+                  "t": "imagen",
+                  "src": "assets/ee-incorporar-documentos.webp",
+                  "alt": "Documentos pendientes con un documento tildado y los botones Incorporar documentos y Enviar expediente",
+                  "x": "**1.** [[Acciones → Subir nuevo archivo]] · **2.** Casilla del documento pendiente · **3.** Incorporar documentos · **4.** Enviar expediente, para hacer el [pase](#/t/expediente-electronico/l/enviar-pase) cuando terminás"
                 }
               ]
             },
@@ -935,7 +959,39 @@ window.CENTRO = {
                 },
                 {
                   "t": "p",
-                  "x": "Una vez incorporada toda la documentación necesaria, el expediente puede enviarse a otra oficina de dos maneras: desde **Enviar expediente** (al final de la pantalla), seleccionando **Realizar pase**, o desde el menú de tres puntos ( ⋮ ), seleccionando [[Acciones → Realizar pase]]. Luego:"
+                  "x": "Una vez incorporada toda la documentación necesaria, podés enviar el expediente a otra oficina de dos maneras:"
+                },
+                {
+                  "t": "h3",
+                  "x": "Opción 1: desde Enviar expediente"
+                },
+                {
+                  "t": "p",
+                  "x": "En el **Gestor de expediente**, bajá hasta el final de la pantalla, hacé clic en **Enviar expediente** y seleccioná **Realizar pase**."
+                },
+                {
+                  "t": "imagen",
+                  "src": "assets/ee-enviar-expediente.webp",
+                  "alt": "Gestor de expediente con el botón Enviar expediente al final de la pantalla",
+                  "x": "El botón **Enviar expediente** está al final de la pantalla del Gestor de expediente."
+                },
+                {
+                  "t": "h3",
+                  "x": "Opción 2: desde el menú de tres puntos"
+                },
+                {
+                  "t": "p",
+                  "x": "En la bandeja **Asignados**, abrí el menú de tres puntos ( ⋮ ) del expediente y seleccioná [[Acciones → Realizar pase]]."
+                },
+                {
+                  "t": "imagen",
+                  "src": "assets/ee-realizar-pase.webp",
+                  "alt": "Ventana Acciones con la opción Realizar pase y los campos Oficina primaria y Oficina secundaria",
+                  "x": "**1.** Realizar pase · **2.** Oficina primaria · **3.** Oficina secundaria"
+                },
+                {
+                  "t": "h3",
+                  "x": "En cualquiera de los dos casos"
                 },
                 {
                   "t": "pasos",
@@ -949,6 +1005,13 @@ window.CENTRO = {
                     "Completá el comentario obligatorio o **providencia**, indicando el motivo del pase y la acción que deberá realizar la oficina receptora (por ejemplo, elaborar un informe, incorporar documentación faltante o continuar el trámite). No corresponde identificar la oficina destinataria en el comentario, ya que ese dato se indicó en el paso anterior.",
                     "Confirmá la operación."
                   ]
+                },
+                {
+                  "t": "imagen",
+                  "src": "assets/ee-providencia.webp",
+                  "alt": "Ventana para ingresar el comentario obligatorio del pase",
+                  "x": "Comentario obligatorio (**providencia**): sin él no se habilita **Continuar**.",
+                  "ancho": "28rem"
                 },
                 {
                   "t": "p",
@@ -1333,6 +1396,12 @@ window.CENTRO = {
             {
               "t": "info",
               "x": "Casi todas las acciones están en los tres puntos (⋮) a la derecha de cada expediente o documento. Si no encontrás una opción, buscala ahí."
+            },
+            {
+              "t": "imagen",
+              "src": "assets/ee-menu-tres-puntos.webp",
+              "alt": "Bandeja de Gestión de expedientes con el menú de tres puntos desplegado",
+              "x": "**1.** Bandejas de Gestión · **2.** Menú de tres puntos ( ⋮ ) del expediente · **3.** Gestor de expediente, desde donde se trabaja el expediente"
             }
           ],
           "alFinal": {
@@ -1763,6 +1832,12 @@ window.CENTRO = {
                   "x": "Una vez completados el usuario productor y el tipo de documento, presioná **Guardar**. El documento oficial queda creado y pendiente de producción."
                 },
                 {
+                  "t": "imagen",
+                  "src": "assets/do-crear.webp",
+                  "alt": "Formulario de creación de un documento oficial",
+                  "x": "**1.** Usuario productor (por regla general, **Yo mismo**) · **2.** Tipo de documento · **3.** Guardar"
+                },
+                {
                   "t": "aviso",
                   "x": "**Importante:** una vez firmado, un documento oficial no puede eliminarse ni modificarse."
                 }
@@ -1777,16 +1852,47 @@ window.CENTRO = {
               "claves": "produccion referencia firmantes orden enviar a firmar revisar rechazar pendientes aprobar firmar numero descargar plantilla guardar plantilla referencia ejemplo iconos token conjunta campanita aviso de firma sobre comunicable embeber reservado",
               "bloques": [
                 {
-                  "t": "p",
-                  "x": "Una vez creado, el documento oficial queda pendiente de producción. En la bandeja **Pendientes**, abrí el menú de tres puntos ( ⋮ ) y seleccioná **Documento oficial**."
+                  "t": "corte",
+                  "x": "Producción del documento"
                 },
                 {
-                  "t": "lista",
+                  "t": "p",
+                  "x": "Una vez creado, el documento oficial queda pendiente de producción. En la bandeja **Pendientes**, abrí el menú de tres puntos ( ⋮ ) y seleccioná **Documento oficial**. En el panel lateral debe completarse:"
+                },
+                {
+                  "t": "campos",
                   "x": [
-                    "Si es un documento importado, debe cargarse en formato **PDF**, con un tamaño máximo de **50 MB**.",
-                    "Debe completarse el campo **Referencia**, que funciona como título identificatorio: debe detallar el tipo de documento y la gestión correspondiente.",
-                    "Cuando el documento requiera firma conjunta, deben incorporarse todos los firmantes y establecerse el orden en que firmarán."
+                    {
+                      "c": "Documento",
+                      "t": [
+                        "Si es un documento importado, debe cargarse en formato **PDF**, con un tamaño máximo de **50 MB**."
+                      ]
+                    },
+                    {
+                      "c": "Referencia",
+                      "t": [
+                        "Funciona como título identificatorio: debe detallar el tipo de documento y la gestión correspondiente."
+                      ]
+                    },
+                    {
+                      "c": "Adjuntar documentos",
+                      "t": [
+                        "Según el tipo de documento elegido, podés adjuntar archivos que quedan embebidos dentro del documento oficial."
+                      ]
+                    },
+                    {
+                      "c": "Firma conjunta",
+                      "t": [
+                        "Cuando el documento requiera firma conjunta, incorporá a todos los firmantes y establecé el orden en que firmarán. Para cambiar el orden, mantené presionado el clic sobre el nombre de la persona y arrastralo hacia arriba o hacia abajo."
+                      ]
+                    }
                   ]
+                },
+                {
+                  "t": "imagen",
+                  "src": "assets/do-panel-lateral.webp",
+                  "alt": "Panel lateral del documento oficial: Referencia, Adjuntar documentos y Firma conjunta",
+                  "x": "Panel lateral del documento: **1.** Referencia · **2.** Adjuntar documentos · **3.** Firma conjunta (definí los firmantes y arrastralos para cambiar el orden de firma)"
                 },
                 {
                   "t": "practica",
@@ -1821,35 +1927,64 @@ window.CENTRO = {
                   ]
                 },
                 {
-                  "t": "h3",
-                  "x": "Firma"
+                  "t": "imagen",
+                  "src": "assets/do-acciones.webp",
+                  "alt": "Ventana Acciones con las opciones Enviar a firmar, Enviar a revisar y Rechazar documento oficial",
+                  "x": "Cuando el documento está listo, desde **Acciones** seleccioná **Enviar a firmar**.",
+                  "ancho": "30rem"
+                },
+                {
+                  "t": "corte",
+                  "x": "Firma del documento"
                 },
                 {
                   "t": "p",
-                  "x": "Cada firmante accede al documento desde la bandeja **Pendientes**, lo selecciona y hace clic en **Evaluar**. Ahí puede:"
+                  "x": "El documento llega a la bandeja **Pendientes** de cada firmante con el estado **Firmar documento oficial**. Para firmarlo:"
                 },
                 {
-                  "t": "lista",
+                  "t": "pasos",
                   "x": [
-                    "Aprobar y firmar.",
-                    "Enviar a revisar.",
-                    "Rechazar."
+                    "Abrí el menú de tres puntos ( ⋮ ) del documento y seleccioná **Evaluar**.",
+                    "Leé el documento y sus archivos adjuntos.",
+                    "Hacé clic en **Acciones** y seleccioná **Firmar**."
                   ]
                 },
                 {
-                  "t": "info",
-                  "x": "Antes de decidir, leé el documento y abrí sus archivos adjuntos. Si hay más firmantes, el documento pasa automáticamente al siguiente apenas confirmás tu firma."
+                  "t": "imagen",
+                  "src": "assets/do-evaluar-firmar.webp",
+                  "alt": "Menú de tres puntos con la opción Evaluar y ventana Acciones con la opción Firmar",
+                  "x": "**1.** Menú de tres puntos ( ⋮ ) · **2.** Evaluar · **3.** Acciones → Firmar"
                 },
                 {
                   "t": "p",
-                  "x": "Una vez firmado por todos los integrantes de la cadena de firmas, el documento queda aprobado, aparece en la bandeja **Aprobados** y recibe su **número de Documento Oficial**. Desde el menú de tres puntos es posible previsualizarlo o descargarlo. A partir de ese momento, convertido en un PDF con firma electrónica, puede:"
+                  "x": "Desde **Acciones** también podés **enviar a revisar** o **rechazar** el documento."
                 },
                 {
-                  "t": "lista",
+                  "t": "info",
+                  "x": "Si hay más firmantes, el documento pasa automáticamente al siguiente apenas confirmás tu firma. Cuando firma el último (o el único) firmante, el documento queda aprobado."
+                },
+                {
+                  "t": "p",
+                  "x": "El documento aprobado aparece en la bandeja **Aprobados** y recibe su **número de Documento Oficial**. Desde el menú de tres puntos podés previsualizarlo o descargarlo. A partir de ese momento, convertido en un PDF con firma electrónica, puede:"
+                },
+                {
+                  "t": "comparar",
                   "x": [
-                    "Vincularse a un expediente electrónico.",
-                    "Descargarse en formato PDF.",
-                    "Compartirse por medios digitales."
+                    {
+                      "titulo": "Vincularse",
+                      "x": "A un expediente electrónico.",
+                      "icono": "enlace"
+                    },
+                    {
+                      "titulo": "Descargarse",
+                      "x": "En formato PDF.",
+                      "icono": "documento"
+                    },
+                    {
+                      "titulo": "Compartirse",
+                      "x": "Por medios digitales.",
+                      "icono": "enviar"
+                    }
                   ]
                 },
                 {
@@ -1857,7 +1992,7 @@ window.CENTRO = {
                   "x": "Consideraciones generales"
                 },
                 {
-                  "t": "lista",
+                  "t": "reglas",
                   "x": [
                     "Puede incorporarse o no a un expediente.",
                     "Puede ser revisado por otros usuarios, pero solo aprobado o rechazado por las personas indicadas a tal efecto.",
@@ -2280,14 +2415,638 @@ window.CENTRO = {
       "slug": "compras",
       "icono": "🛒",
       "numero": 3,
+      "estado": "activo",
       "nombre": "TIMBÓ Compras",
       "descripcion": "Gestión de Compras y Contrataciones en TIMBÓ. Integra concursos y licitaciones públicos y privados, y proyectos de observaciones al PByCP.",
-      "estado": "proximo",
       "reglas": [],
-      "secciones": [],
-      "problemas": [],
+      "secciones": [
+        {
+          "slug": "que-es-compras",
+          "nombre": "Qué es TIMBÓ Compras",
+          "descripcion": "Alcance, requisitos, roles y circuito general.",
+          "lecciones": [
+            {
+              "slug": "que-es-compras",
+              "titulo": "¿De qué se trata TIMBÓ Compras?",
+              "pregunta": "¿Qué es TIMBÓ Compras y qué beneficios tiene?",
+              "nivel": "basico",
+              "min": 3,
+              "claves": "que es timbo compras modulo contratacion licitaciones concursos beneficios pbycp",
+              "bloques": [
+                {
+                  "t": "p",
+                  "x": "Es el módulo de gestión de procesos de contratación públicos y privados en TIMBÓ. Integra **concursos y licitaciones públicos y privados** y proyectos de observaciones al Pliego de Bases y Condiciones Particulares (PByCP)."
+                },
+                {
+                  "t": "h3",
+                  "x": "Beneficios"
+                },
+                {
+                  "t": "comparar",
+                  "x": [
+                    {
+                      "titulo": "Gestión 100% digital",
+                      "x": "Todo el proceso se tramita sin papel.",
+                      "icono": "check"
+                    },
+                    {
+                      "titulo": "Vinculación automática",
+                      "x": "Cada documento generado en TIMBÓ Compras se integra automáticamente en el Expediente Electrónico de TIMBÓ.",
+                      "icono": "enlace"
+                    },
+                    {
+                      "titulo": "Mayor celeridad",
+                      "x": "Reduce los tiempos de tramitación.",
+                      "icono": "rayo"
+                    },
+                    {
+                      "titulo": "Transparencia y trazabilidad",
+                      "x": "Todas las gestiones quedan registradas y son consultables.",
+                      "icono": "ojo"
+                    },
+                    {
+                      "titulo": "Comunicaciones fehacientes",
+                      "x": "Notificaciones a través del Domicilio Digital, con validez legal.",
+                      "icono": "comunicable"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "requisitos-compras",
+              "titulo": "Requisitos previos",
+              "pregunta": "¿Qué necesito para usar TIMBÓ Compras?",
+              "nivel": "basico",
+              "min": 3,
+              "claves": "requisitos previos id ciudadana roles expediente electronico nota de pedido diagnose",
+              "bloques": [
+                {
+                  "t": "lista",
+                  "x": [
+                    "Contar con un usuario de **ID Ciudadana**.",
+                    "Estar dado de alta en **TIMBÓ** y asignado a una oficina. Recién entonces se pueden asignar los roles de TIMBÓ Compras.",
+                    "Tener asignados los roles correspondientes (Gestor, Supervisor, Evaluador y/o Jurisdicción Comitente).",
+                    "Contar con un **expediente electrónico** que dé origen a la contratación (con la nota de pedido, la solicitud de contratación, los formularios correspondientes y las autorizaciones u otra documentación necesaria)."
+                  ]
+                },
+                {
+                  "t": "reglas",
+                  "x": [
+                    "**Recordá:** el alta en TIMBÓ, la asignación a una oficina y los roles de TIMBÓ Compras se solicitan ante la Dirección Provincial de Control de Procesos y Planificación Estratégica, dependiente del Ministerio de Salud de la Provincia de Santa Fe: Juan Malano o Candela Tognotti."
+                  ]
+                },
+                {
+                  "t": "aviso",
+                  "x": "**Importante:** el expediente electrónico tiene su tramitación propia y no afecta el proceso de contratación."
+                }
+              ]
+            },
+            {
+              "slug": "roles-compras",
+              "titulo": "Roles y permisos",
+              "pregunta": "¿Qué hace cada rol en TIMBÓ Compras?",
+              "nivel": "basico",
+              "min": 3,
+              "claves": "roles permisos gestor supervisor evaluador jurisdiccion comitente",
+              "bloques": [
+                {
+                  "t": "p",
+                  "x": "Cada rol puede visualizar el proceso en diferentes momentos:"
+                },
+                {
+                  "t": "comparar",
+                  "x": [
+                    {
+                      "titulo": "Gestor",
+                      "x": "Crea el proceso de contratación, completa los formularios del PByCP y gestiona las circulares aclaratorias o modificatorias.",
+                      "icono": "usuario"
+                    },
+                    {
+                      "titulo": "Supervisor",
+                      "x": "Aprueba o rechaza el PByCP, confecciona el cronograma de fechas y la nómina de proveedores, y carga los actos administrativos que aprueban el pliego y autorizan el llamado, los sin efecto y la adjudicación.",
+                      "icono": "check"
+                    },
+                    {
+                      "titulo": "Evaluador",
+                      "x": "Evalúa las ofertas, genera subtrámites como mejoras de ofertas, preselecciona renglones y oferentes a preadjudicar, organiza la Comisión de Evaluación, redacta y firma el Informe de Preadjudicación, carga el cronograma de impugnaciones y recibe las impugnaciones de oferta y preadjudicación.",
+                      "icono": "ojo"
+                    },
+                    {
+                      "titulo": "Jurisdicción Comitente",
+                      "x": "Revisa el proyecto de PByCP.",
+                      "icono": "conjunta"
+                    }
+                  ]
+                },
+                {
+                  "t": "info",
+                  "x": "Los roles de **Gestor** y **Supervisor** intervienen en las etapas de confección del PByCP y de publicidad. El rol de **Evaluador** interviene a partir de la apertura de ofertas."
+                },
+                {
+                  "t": "aviso",
+                  "x": "**Importante:** a cada usuario se le puede asignar más de un rol. La asignación de roles y permisos requiere que se soliciten previamente los permisos correspondientes a nuestro equipo."
+                }
+              ]
+            },
+            {
+              "slug": "circuito-compras",
+              "titulo": "Circuito general y publicidad",
+              "pregunta": "¿Cómo se reparte el proceso entre Expediente y Compras?",
+              "nivel": "basico",
+              "min": 3,
+              "claves": "circuito general etapas expediente compras adjudicacion publicidad difusion diarios boletin oficial portal",
+              "bloques": [
+                {
+                  "t": "p",
+                  "x": "El proceso se reparte entre dos módulos de TIMBÓ que trabajan de forma integrada:"
+                },
+                {
+                  "t": "linea",
+                  "x": [
+                    [
+                      "TIMBÓ Expediente Electrónico",
+                      "Etapa preparatoria (solicitud de caratulación, notas de pedido, autorizaciones especiales, imputaciones presupuestarias)."
+                    ],
+                    [
+                      "TIMBÓ Compras",
+                      "Confección del proyecto de PByCP, elaboración del PByCP definitivo, parte de la publicidad, recepción y apertura de ofertas, evaluación de ofertas y preadjudicación."
+                    ],
+                    [
+                      "TIMBÓ Expediente Electrónico",
+                      "Adjudicación, ejecución contractual y pago."
+                    ]
+                  ]
+                },
+                {
+                  "t": "info",
+                  "x": "**Importante:** todas las comunicaciones interadministrativas y externas con proveedores también las resuelve la plataforma."
+                },
+                {
+                  "t": "h3",
+                  "x": "Publicidad y difusión"
+                },
+                {
+                  "t": "p",
+                  "x": "La plataforma no reemplaza todos los mecanismos de publicidad."
+                },
+                {
+                  "t": "comparar",
+                  "x": [
+                    {
+                      "titulo": "Procesos públicos",
+                      "x": "Diarios y Boletín Oficial (según normativa); Cartelera del Portal de Compras; Nómina de oferentes confeccionada para cada proceso de contratación.",
+                      "icono": "comunicable"
+                    },
+                    {
+                      "titulo": "Procesos privados",
+                      "x": "Portal de Compras de la Provincia; Nómina de oferentes confeccionada para cada proceso de contratación.",
+                      "icono": "enviar"
+                    }
+                  ],
+                  "vs": true
+                },
+                {
+                  "t": "aviso",
+                  "x": "**Importante:** la publicidad se gestiona de forma manual, como hasta ahora, pero deben cargarse las constancias de las publicaciones en el Expediente Electrónico."
+                }
+              ]
+            }
+          ],
+          "icono": "💡"
+        },
+        {
+          "slug": "escuelita",
+          "nombre": "Escuelita de Compras",
+          "icono": "🎓",
+          "descripcion": "Tipos de trámite, montos y encuadre de cada compra.",
+          "proximo": true,
+          "lecciones": []
+        },
+        {
+          "slug": "instructivo",
+          "nombre": "Instructivo TIMBÓ Compras",
+          "descripcion": "Paso a paso de cada instancia, con capturas de pantalla.",
+          "icono": "📘",
+          "lecciones": [
+            {
+              "slug": "instructivo-compras",
+              "titulo": "Instructivo TIMBÓ Compras",
+              "pregunta": "¿Cómo se gestiona cada instancia en TIMBÓ Compras?",
+              "nivel": "basico",
+              "min": 5,
+              "claves": "instructivo compras paso a paso instancias pliego pbycp publicacion apertura evaluacion preadjudicacion adjudicacion tribunal de cuentas tcp vista gestor supervisor evaluador",
+              "bloques": [
+                {
+                  "t": "drive",
+                  "id": "1xGb9Jab63XgaPMp4kb36z-Ju6o9PaY5JYOxQqSZ--nI",
+                  "titulo": "Instructivo TIMBÓ Compras"
+                }
+              ],
+              "oculta": true
+            },
+            {
+              "slug": "formulario-3-requisitos",
+              "titulo": "Formulario N.º 3: requisitos de participación",
+              "pregunta": "¿Qué requisitos de participación se pueden incluir en el Formulario N.º 3 del pliego?",
+              "nivel": "basico",
+              "min": 3,
+              "claves": "formulario 3 n 3 requisitos de participacion pliego checklist check list garantia mantenimiento oferta marca modelo anmat ficha tecnica 522/a arca api rdam rupc antecedentes penales anexo ddjj ficha limpia 14451 12510 registro de proveedores",
+              "bloques": [
+                {
+                  "t": "vigencia",
+                  "corto": true
+                },
+                {
+                  "t": "p",
+                  "x": "El **Formulario N.º 3** del pliego reúne los **requisitos de participación** que se solicitan a los proveedores. Usá este listado como ayuda memoria al confeccionar el pliego."
+                },
+                {
+                  "t": "info",
+                  "x": "El listado es flexible: puede modificarse según nuevas solicitudes de información o según el objeto de la licitación."
+                },
+                {
+                  "t": "h3",
+                  "x": "Requisitos económicos y financieros"
+                },
+                {
+                  "t": "lista",
+                  "x": [
+                    "**Garantía de mantenimiento de oferta:** 1 % del total de la oferta (o sobre el mayor valor, si hay alternativas)."
+                  ]
+                },
+                {
+                  "t": "h3",
+                  "x": "Requisitos técnicos"
+                },
+                {
+                  "t": "lista",
+                  "x": [
+                    "**Marca y modelo/código:** especificar la marca y el código/modelo de la oferta básica y de las alternativas.",
+                    "**Descripción técnica** e inscripción/certificados **ANMAT**.",
+                    "**Ficha técnica** del equipo o equipamiento.",
+                    "**Ficha técnica** con el detalle y los requisitos del servicio.",
+                    "Cumplimiento de la **normativa propia** en la materia."
+                  ]
+                },
+                {
+                  "t": "p",
+                  "x": "Según el objeto de la contratación, podés incorporar un punto con los **antecedentes técnicos del proveedor**."
+                },
+                {
+                  "t": "h3",
+                  "x": "Requisitos administrativos"
+                },
+                {
+                  "t": "lista",
+                  "x": [
+                    "**Formulario 522/A** - ARCA (Ley 17.250).",
+                    "**Constancia de Cumplimiento Fiscal** API (RG 019/2011).",
+                    "**Certificado Negativo RDAM** (Registro de Deudores Alimentarios Morosos).",
+                    "**Constancia de inscripción vigente en el RUPC** de la Provincia.",
+                    "**Certificado de Antecedentes Penales** vigente del titular y/o de las personas que integran el órgano de administración y fiscalización (en caso de persona jurídica).",
+                    "**Anexo I - DDJJ Persona Jurídica:** inexistencia de impedimentos para contratar con la Administración Pública y Ley 14.451 (Ficha Limpia).",
+                    "**Anexo II - Declaración Jurada Individuo:** inexistencia de impedimentos para contratar con la Administración Pública por parte de las personas humanas que se presenten o de los integrantes de los órganos de administración y fiscalización. Ley 14.451 (Ficha Limpia).",
+                    "**Anexo General:** párrafo complementario al PUBCP sobre el cumplimiento de los arts. 130 y 139 de la Ley 12.510. Reemplaza al punto \"Revocación del procedimiento\" del pliego en papel (punto 5.5 del nuevo PBCG, Decreto 287/2026)."
+                  ]
+                },
+                {
+                  "t": "info",
+                  "x": "Los cuatro primeros requisitos administrativos (Formulario 522/A, Constancia de Cumplimiento Fiscal, Certificado Negativo RDAM e inscripción en el RUPC) se incorporan al pliego y se consideran cumplidos si están **vigentes en el Registro de Proveedores**."
+                }
+              ]
+            }
+          ],
+          "intro": [
+            {
+              "t": "drive",
+              "id": "1xGb9Jab63XgaPMp4kb36z-Ju6o9PaY5JYOxQqSZ--nI",
+              "titulo": "Instructivo TIMBÓ Compras"
+            }
+          ]
+        },
+        {
+          "slug": "compra-directa",
+          "nombre": "Compra directa por monto menor al tope",
+          "icono": "🧾",
+          "descripcion": "Paso a paso para gestionarla en TIMBÓ, articulada con DIAGNOSE.",
+          "proximo": true,
+          "lecciones": []
+        },
+        {
+          "slug": "nomenclador",
+          "nombre": "Nomenclador SIPAF",
+          "descripcion": "Búsqueda de artículos y solicitud de altas en el nomenclador unificado.",
+          "icono": "🏷️",
+          "proximo": true,
+          "lecciones": []
+        },
+        {
+          "slug": "decisorios-sin",
+          "nombre": "Carga de decisorios en el SIN",
+          "icono": "⚖️",
+          "descripcion": "Publicación de los actos administrativos en el Sistema de Información de Normativa.",
+          "proximo": true,
+          "lecciones": []
+        },
+        {
+          "slug": "publicacion",
+          "nombre": "Procedimiento de publicación",
+          "descripcion": "Circular N.º 04/2026 de la Subsecretaría de Contrataciones y Gestión de Bienes.",
+          "icono": "📢",
+          "proximo": true,
+          "lecciones": []
+        },
+        {
+          "slug": "circulares",
+          "nombre": "Gestión de circulares",
+          "descripcion": "Circulares aclaratorias y modificatorias del pliego.",
+          "icono": "📨",
+          "proximo": true,
+          "lecciones": []
+        },
+        {
+          "slug": "videos",
+          "nombre": "Videos",
+          "descripcion": "Capacitaciones y tutoriales en YouTube.",
+          "lecciones": [
+            {
+              "slug": "videos-gestion",
+              "titulo": "Videos para agentes de la Administración Pública Provincial",
+              "pregunta": "¿Qué videos hay para agentes de la Administración Pública Provincial?",
+              "nivel": "basico",
+              "min": 3,
+              "claves": "videos capacitacion clases tutoriales youtube playlist gestor supervisor evaluador sin normativa biblioteca digital decisorio",
+              "bloques": [
+                {
+                  "t": "h3",
+                  "x": "Capacitación virtual"
+                },
+                {
+                  "t": "video",
+                  "titulo": "Clase 01 – ¿Qué es Timbó Compras?",
+                  "url": "https://www.youtube.com/watch?v=7rIDyLtWlHM&t=1508s",
+                  "desc": "Qué es Timbó Compras y qué alcance tendrá en la Administración Pública Provincial.",
+                  "imagen": "assets/yt/7rIDyLtWlHM.webp"
+                },
+                {
+                  "t": "video",
+                  "titulo": "Clase 02 – Confección de Pliego y carga de los formularios técnicos obligatorios",
+                  "url": "https://www.youtube.com/watch?v=Kkt7GxVnIHA&t=19s",
+                  "desc": "Cómo se inicia la carga de la licitación o concurso, la confección del pliego y los formularios técnicos.",
+                  "imagen": "assets/yt/Kkt7GxVnIHA.webp"
+                },
+                {
+                  "t": "video",
+                  "titulo": "Clase 03 – Evaluación y Preadjudicación",
+                  "url": "https://www.youtube.com/watch?v=Lnd2-_XiOXI&t=1602s",
+                  "desc": "Evaluación, preadjudicación y apertura del período de impugnaciones.",
+                  "imagen": "assets/yt/Lnd2-_XiOXI.webp"
+                },
+                {
+                  "t": "h3",
+                  "x": "Tutoriales para la gestión en la plataforma"
+                },
+                {
+                  "t": "video",
+                  "titulo": "Paso 01 – Iniciar proceso y completar PByCP",
+                  "url": "https://youtu.be/Tt2_Z8fOAt8",
+                  "desc": "Rol responsable: Gestor.",
+                  "imagen": "assets/yt/Tt2_Z8fOAt8.webp"
+                },
+                {
+                  "t": "video",
+                  "titulo": "Paso 02 – Aprobación de contratación, cronograma y nómina",
+                  "url": "https://youtu.be/Yq1RArIxk2I",
+                  "desc": "Rol responsable: Supervisor.",
+                  "imagen": "assets/yt/Yq1RArIxk2I.webp"
+                },
+                {
+                  "t": "video",
+                  "titulo": "Paso 03 – Evaluación de ofertas",
+                  "url": "https://youtu.be/7najG5QuTHY",
+                  "desc": "Rol responsable: Evaluador.",
+                  "imagen": "assets/yt/7najG5QuTHY.webp"
+                },
+                {
+                  "t": "video",
+                  "titulo": "Paso 04 – Preadjudicación",
+                  "url": "https://youtu.be/yUbSYwLQ0aU",
+                  "desc": "Rol responsable: Evaluador.",
+                  "imagen": "assets/yt/yUbSYwLQ0aU.webp"
+                },
+                {
+                  "t": "video",
+                  "titulo": "Cómo generar un Documento Comunicable Externo",
+                  "url": "https://youtu.be/6BtJX1bhwbg",
+                  "desc": "Tutorial",
+                  "imagen": "assets/yt/6BtJX1bhwbg.webp"
+                },
+                {
+                  "t": "video",
+                  "titulo": "¿Cómo gestionar la visualización de un Expediente? Gestión de Vista",
+                  "url": "https://youtu.be/cIxZoNUAbHc",
+                  "desc": "Tutorial · Para correr vista al TCP",
+                  "imagen": "assets/yt/cIxZoNUAbHc.webp"
+                },
+                {
+                  "t": "p",
+                  "x": "Lista completa: [Playlist APP-TimbóCompras](https://youtube.com/playlist?list=PLJKcMr5XTsSe33vph6nNpxnZpu8D3RsBE)."
+                }
+              ]
+            },
+            {
+              "slug": "videos-proveedores",
+              "titulo": "Videos para proveedores",
+              "pregunta": "¿Qué videos hay para proveedores?",
+              "nivel": "basico",
+              "min": 3,
+              "claves": "videos proveedores capacitacion tutoriales ofertar youtube playlist",
+              "bloques": [
+                {
+                  "t": "video",
+                  "titulo": "¿Cómo ofertar en Timbó Compras? – Capacitación para proveedores de bienes y servicios",
+                  "url": "https://youtu.be/JJExl9hnYbo",
+                  "desc": "Cómo generar la ID Ciudadana, adherirse al domicilio digital y participar de las ofertas electrónicas.",
+                  "imagen": "assets/yt/JJExl9hnYbo.webp"
+                },
+                {
+                  "t": "video",
+                  "titulo": "Instructivo para registrarse como proveedor de bienes y servicios",
+                  "url": "https://youtu.be/Wb4ZRvB3YSo",
+                  "desc": "Inscripción en el Registro Único de Proveedores y Contratistas.",
+                  "imagen": "assets/yt/Wb4ZRvB3YSo.webp"
+                },
+                {
+                  "t": "video",
+                  "titulo": "00 – Requisitos para ingresar a Timbó Compras",
+                  "url": "https://youtu.be/bLSixoqJheg",
+                  "imagen": "assets/yt/bLSixoqJheg.webp"
+                },
+                {
+                  "t": "video",
+                  "titulo": "01 – Cómo ingresar a Timbó Compras y participar de un proceso licitatorio",
+                  "url": "https://youtu.be/5qcZGh3euOU",
+                  "imagen": "assets/yt/5qcZGh3euOU.webp"
+                },
+                {
+                  "t": "video",
+                  "titulo": "02 – Cómo completar y presentar oferta",
+                  "url": "https://youtu.be/fcEjp7lJGUE",
+                  "imagen": "assets/yt/fcEjp7lJGUE.webp"
+                },
+                {
+                  "t": "video",
+                  "titulo": "03 – Cómo realizar consultas sobre una licitación",
+                  "url": "https://youtu.be/W-_htQe-JdA",
+                  "imagen": "assets/yt/W-_htQe-JdA.webp"
+                },
+                {
+                  "t": "video",
+                  "titulo": "04 – Cómo subsanar o mejorar una oferta",
+                  "url": "https://youtu.be/u0UNen9iQnA",
+                  "imagen": "assets/yt/u0UNen9iQnA.webp"
+                },
+                {
+                  "t": "video",
+                  "titulo": "05 – Cómo realizar impugnaciones",
+                  "url": "https://youtu.be/0ExXUT8-M14",
+                  "imagen": "assets/yt/0ExXUT8-M14.webp"
+                },
+                {
+                  "t": "video",
+                  "titulo": "06 – ¿Cómo ver un documento embebido?",
+                  "url": "https://youtu.be/tSYfZ3yVE58",
+                  "imagen": "assets/yt/tSYfZ3yVE58.webp"
+                },
+                {
+                  "t": "p",
+                  "x": "Lista completa: [Playlist TIMBÓ Compras](https://youtube.com/playlist?list=PLJKcMr5XTsSc5jJV-Uszw7OXCzG3LwG76)."
+                }
+              ]
+            }
+          ],
+          "icono": "🎬"
+        }
+      ],
+      "problemas": [
+        {
+          "grupo": "Gestión",
+          "titulo": "Envié el pliego al Supervisor y ya no puedo editarlo",
+          "causa": "Cuando el proceso pasa a \"Evaluar contratación (Supervisor)\", el Gestor deja de poder operar sobre él.",
+          "solucion": "Si hay que corregir, el Supervisor debe rechazar el formulario: el trámite vuelve al Gestor para su corrección y reenvío.",
+          "ok": true,
+          "drive": "1xGb9Jab63XgaPMp4kb36z-Ju6o9PaY5JYOxQqSZ--nI"
+        },
+        {
+          "grupo": "Gestión",
+          "titulo": "El proceso todavía no tiene número definitivo",
+          "causa": "Hasta que el Supervisor aprueba todos los formularios, solo existe el número de instancia.",
+          "solucion": "El número definitivo se genera al aprobarse los ocho formularios del PByCP.",
+          "ok": true,
+          "drive": "1xGb9Jab63XgaPMp4kb36z-Ju6o9PaY5JYOxQqSZ--nI"
+        },
+        {
+          "grupo": "Gestión",
+          "titulo": "No encuentro dónde generar el acto que aprueba el pliego",
+          "causa": "El acto administrativo no se genera dentro de TIMBÓ Compras.",
+          "solucion": "Se tramita por expediente electrónico (DO \"Doc. Importado Firma Conjunta\"). Una vez dictado, el Supervisor lo selecciona en \"Seleccionar Documento Oficial Aprueba Pliego\".",
+          "ok": true,
+          "drive": "1xGb9Jab63XgaPMp4kb36z-Ju6o9PaY5JYOxQqSZ--nI"
+        },
+        {
+          "grupo": "Evaluación",
+          "titulo": "Una oferta quedó desestimada completa",
+          "causa": "Se marcó \"No cumple\" en un requisito mínimo (documentación obligatoria).",
+          "solucion": "Es una regla del sistema. Si el incumplimiento es solo de un renglón (económico o técnico), únicamente ese renglón queda desestimado.",
+          "ok": true,
+          "drive": "1xGb9Jab63XgaPMp4kb36z-Ju6o9PaY5JYOxQqSZ--nI"
+        },
+        {
+          "grupo": "Evaluación",
+          "titulo": "El informe de preadjudicación volvió al primer evaluador",
+          "causa": "Otro evaluador lo rechazó.",
+          "solucion": "El primer evaluador debe revisar el motivo del rechazo, modificar el informe y volver a enviarlo.",
+          "ok": true,
+          "drive": "1xGb9Jab63XgaPMp4kb36z-Ju6o9PaY5JYOxQqSZ--nI"
+        },
+        {
+          "grupo": "Proveedores",
+          "titulo": "La oferta de un proveedor no se abrió en la apertura",
+          "causa": "Solo se abren las ofertas en estado \"Oferta presentada\".",
+          "solucion": "Si el proveedor editó la oferta, debe volver a enviar ambos formularios y presentarla antes de la apertura.",
+          "ok": true
+        },
+        {
+          "grupo": "Proveedores",
+          "titulo": "El proveedor no puede adjuntar un archivo",
+          "causa": "La documentación se carga exclusivamente en PDF.",
+          "solucion": "Convertir el archivo a PDF. No se admiten ZIP, JPG ni otras imágenes.",
+          "ok": true
+        },
+        {
+          "grupo": "Tribunal de Cuentas",
+          "titulo": "No sé cuánto tiempo hay para correr vista al TCP",
+          "causa": "Es un plazo perentorio.",
+          "solucion": "6 días hábiles desde la emisión del acto administrativo. Primero se carga en el SIN y después se comparte la vista desde Gestión de visualización.",
+          "ok": true,
+          "drive": "1xGb9Jab63XgaPMp4kb36z-Ju6o9PaY5JYOxQqSZ--nI"
+        }
+      ],
       "glosario": [],
-      "sinonimos": {}
+      "sinonimos": {
+        "mandar": "pase enviar",
+        "derivar": "pase",
+        "remitir": "pase",
+        "girar": "pase",
+        "crear": "abrir nuevo",
+        "iniciar": "abrir nuevo",
+        "empezar": "abrir nuevo",
+        "adjuntar": "subir archivo",
+        "cargar": "subir incorporar",
+        "agregar": "incorporar vincular",
+        "borrar": "subsanar eliminar",
+        "eliminar": "subsanar",
+        "corregir": "subsanar",
+        "error": "subsanar problema",
+        "clave": "contraseña",
+        "password": "contraseña",
+        "entrar": "ingresar",
+        "loguear": "ingresar",
+        "nota": "documento oficial",
+        "informe": "documento oficial",
+        "memo": "documento oficial",
+        "encontrar": "buscar",
+        "ubicar": "buscar",
+        "donde": "buscar consulta",
+        "ciudadano": "atencion virtual",
+        "vecino": "atencion virtual",
+        "paciente": "atencion virtual",
+        "archivar": "archivo guarda",
+        "esperar": "guarda temporal",
+        "unir": "fusionar vincular",
+        "resolucion": "resolucion aar",
+        "decreto": "aar resolucion"
+      },
+      "actualizado": "Noviembre 2026",
+      "aviso": "Solo los usuarios habilitados con los roles y permisos correspondientes pueden gestionar en este módulo.",
+      "submodulos": true,
+      "consejo": "Para acceder a este módulo, abrí el menú ( ☰ ) y seleccioná **Licitaciones y Concursos**. Allí vas a encontrar los siguientes submódulos:",
+      "medio": {
+        "tras": "instructivo",
+        "titulo": "Flujograma del proceso",
+        "bloques": [
+          {
+            "t": "html",
+            "css": "",
+            "x": "<table style=\"border-spacing:0;border-collapse:collapse;margin-right:auto\"><tr style=\"height:0pt\"><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:6pt 9pt 6pt 9pt;border-bottom-color:#000000;border-top-width:0pt;border-right-width:0pt;border-left-color:#000000;vertical-align:top;border-right-color:#000000;border-left-width:0pt;border-top-style:solid;background-color:#f7effb;border-left-style:solid;border-bottom-width:0pt;width:727.5pt;border-top-color:#000000;border-bottom-style:solid\"><p style=\"padding-top:0pt;margin:0;color:#000000;padding-left:0;font-size:10pt;padding-bottom:2pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center;padding-right:0\"><span style=\"color:#2b2a5a;font-weight:700;font-family:&quot;Arial&quot;\">Requisito previo &mdash; Expediente Electr&oacute;nico</span></p><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"font-size:8.5pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:400\">Debe existir un expediente con nota de pedido de DIAGNOSE, formularios, autorizaciones/imputaci&oacute;n presupuestaria, descargo estimaci&oacute;n presupuestaria, dictamen asesor&iacute;a letrada y documentaci&oacute;n respaldatoria<br> </span><span style=\"font-size:8.5pt;font-family:&quot;Arial&quot;;font-style:italic;color:#333333;font-weight:400\">- Posee tramitaci&oacute;n propia, no conjunta al proceso de contrataci&oacute;n -</span></p></td></tr></table><p style=\"padding-top:0pt;margin:0;color:#000000;padding-left:0;font-size:10pt;padding-bottom:8pt;line-height:1.0;font-family:&quot;Times New Roman&quot;;orphans:2;widows:2;height:10pt;text-align:left;padding-right:0\"><span style=\"color:#2b2a5a;font-weight:700;text-decoration:none;vertical-align:baseline;font-size:13.5pt;font-family:&quot;Arial&quot;;font-style:normal\"></span></p><table style=\"border-spacing:0;border-collapse:collapse;margin-right:auto\"><thead><tr style=\"height:0pt\"><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:5pt 5pt 5pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#d9d2e9;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#6a4c90;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#d9d2e9;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"font-size:9.5pt;font-family:&quot;Arial&quot;;color:#ffffff;font-weight:700\">GESTOR</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:5pt 5pt 5pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#a73872;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#d9d2e9;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"font-size:9.5pt;font-family:&quot;Arial&quot;;color:#ffffff;font-weight:700\">SUPERVISOR</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:5pt 5pt 5pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#ed692c;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#d9d2e9;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"font-size:9.5pt;font-family:&quot;Arial&quot;;color:#ffffff;font-weight:700\">EVALUADOR</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:5pt 5pt 5pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#2b2a5a;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#d9d2e9;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"font-size:9.5pt;font-family:&quot;Arial&quot;;color:#ffffff;font-weight:700\">SISTEMA</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:5pt 5pt 5pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#d9d2e9;border-left-width:1pt;border-top-style:solid;background-color:#4a4a5e;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#d9d2e9;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"font-size:9.5pt;font-family:&quot;Arial&quot;;color:#ffffff;font-weight:700\">EXPEDIENTE ELECTR&Oacute;NICO</span></p></td><tbody></tbody></tr><tr style=\"height:0pt\"><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:5pt 6.5pt 5pt 6.5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#d9d2e9;vertical-align:top;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#f1ecf7;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding-top:0pt;margin:0;color:#000000;padding-left:0;font-size:10pt;padding-bottom:3pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:left;padding-right:0\"><span style=\"color:#6a4c90;font-weight:700;font-family:&quot;Arial&quot;\">1 &middot; Inicio del proceso</span></p><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:2pt;line-height:1.0;margin-right:0;margin-left:6pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#6a4c90;font-weight:400\">&bull; </span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:400\">Crea el proceso: &#9776; &rarr; Licitaciones y Concursos &rarr; Gesti&oacute;n de Compras y Contrataciones &rarr; Nuevo tr&aacute;mite &rarr; Proceso de contrataci&oacute;n.</span></p><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:2pt;line-height:1.0;margin-right:0;margin-left:6pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#6a4c90;font-weight:400\">&bull; </span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:400\">Elige el tipo de procedimiento (Concurso/Licitaci&oacute;n P&uacute;blica o Privada, u Observaciones al Pliego).</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#fbeef3;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#fdeee4;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#ececf3;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:5pt 6pt 5pt 6pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#d9d2e9;border-left-width:1pt;border-top-style:solid;background-color:#ededed;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td></tr><tr style=\"height:0pt\"><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:5pt 6.5pt 5pt 6.5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#d9d2e9;vertical-align:top;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#f1ecf7;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding-top:0pt;margin:0;color:#000000;padding-left:0;font-size:10pt;padding-bottom:3pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:left;padding-right:0\"><span style=\"color:#6a4c90;font-weight:700;font-family:&quot;Arial&quot;\">2 &middot; Confecci&oacute;n del Proyecto de PByCP</span></p><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:2pt;line-height:1.0;margin-right:0;margin-left:6pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#6a4c90;font-weight:400\">&bull; </span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:400\">Completa 8 formularios estandarizados: Aspectos Generales, </span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:700\">Detalle de Productos y Servicios</span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:400\">, Requisitos de Participaci&oacute;n, Garant&iacute;as, Condiciones del Contrato, Facturaci&oacute;n y Pago, Anexos y </span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:700\">Evaluadores</span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:400\">&nbsp;-m&iacute;n. 3- (quienes luego evaluar&aacute;n el proceso de contrataci&oacute;n).</span></p><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:2pt;line-height:1.0;margin-right:0;margin-left:6pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#6a4c90;font-weight:400\">&bull; </span><span style=\"color:#333333;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:9pt;font-family:&quot;Arial&quot;;font-style:normal\">Env&iacute;a el proyecto al Supervisor (tambi&eacute;n puede enviarse a la Jurisdicci&oacute;n Comitente para revisi&oacute;n, o anularse la instancia).</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#fbeef3;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#fdeee4;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#ececf3;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#d9d2e9;border-left-width:1pt;border-top-style:solid;background-color:#ededed;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td></tr><tr style=\"height:0pt\"><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#d9d2e9;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#f1ecf7;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:5pt 6.5pt 5pt 6.5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:top;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#fbeef3;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding-top:0pt;margin:0;color:#000000;padding-left:0;font-size:10pt;padding-bottom:3pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:left;padding-right:0\"><span style=\"color:#a73872;font-weight:700;font-family:&quot;Arial&quot;\">3 &middot; Revisi&oacute;n y aprobaci&oacute;n del Proyecto de PByCP</span></p><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:2pt;line-height:1.0;margin-right:0;margin-left:6pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#a73872;font-weight:400\">&bull; </span><span style=\"color:#333333;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:9pt;font-family:&quot;Arial&quot;;font-style:normal\">Revisa los 8 formularios.</span></p><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:2pt;line-height:1.0;margin-right:0;margin-left:6pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#a73872;font-weight:400\">&bull; </span><span style=\"color:#333333;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:9pt;font-family:&quot;Arial&quot;;font-style:normal\">Aprueba o Rechaza cada uno, indicando motivo si rechaza y puede anexar documentos.</span></p><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:2pt;line-height:1.0;margin-right:0;margin-left:6pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#a73872;font-weight:400\">&bull; </span><span style=\"color:#333333;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:9pt;font-family:&quot;Arial&quot;;font-style:normal\">Cuando el Gestor y el Supervisor son la misma persona, puede usarse &ldquo;Aprobar Todos los Formularios&rdquo; para agilizar el procedimiento.</span></p><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:2pt;line-height:1.0;margin-right:0;margin-left:6pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#a73872;font-weight:400\">&bull; </span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:400\">Al aprobar todo se genera el n&uacute;mero definitivo del proceso.</span></p><p style=\"padding-top:2pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:0pt;line-height:1.0;margin-right:0;margin-left:6pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:8.5pt;font-family:&quot;Arial&quot;;font-style:italic;color:#e52555;font-weight:400\">&#10554; Si rechaza un formulario, el tr&aacute;mite vuelve a la instancia anterior para corregir y reenviar.</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#fdeee4;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#ececf3;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#d9d2e9;border-left-width:1pt;border-top-style:solid;background-color:#ededed;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td></tr><tr style=\"height:0pt\"><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#d9d2e9;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#f1ecf7;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:5pt 6.5pt 5pt 6.5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:top;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#fbeef3;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding-top:0pt;margin:0;color:#000000;padding-left:0;font-size:10pt;padding-bottom:3pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:left;padding-right:0\"><span style=\"color:#a73872;font-weight:700;font-family:&quot;Arial&quot;\">4 &middot; PByCP definitivo y DO Aprueba Pliego</span></p><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:2pt;line-height:1.0;margin-right:0;margin-left:6pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#a73872;font-weight:400\">&bull; </span><span style=\"color:#333333;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:9pt;font-family:&quot;Arial&quot;;font-style:normal\">Descarga el PByCP. para publicar en portal y enviar por mail a proveedores</span></p><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:2pt;line-height:1.0;margin-right:0;margin-left:6pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#a73872;font-weight:400\">&bull;</span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#6a4c90;font-weight:400\">&nbsp;</span><span style=\"color:#333333;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:9pt;font-family:&quot;Arial&quot;;font-style:normal\">Incorpora el acto administrativo de Documento Oficial Aprueba Pliego.</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#fdeee4;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:5pt 6.5pt 5pt 6.5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:top;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#ececf3;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:2pt;line-height:1.0;margin-right:0;margin-left:6pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#2b2a5a;font-weight:400\">&bull; </span><span style=\"color:#333333;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:9pt;font-family:&quot;Arial&quot;;font-style:normal\">Incorpora autom&aacute;ticamente al expediente el PByCP definitivo.</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:5pt 6pt 5pt 6pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:top;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#ededed;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:1.5pt;line-height:1.0;margin-right:0;margin-left:5pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#6b6b6b;font-weight:400\">&bull;</span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#7a5b00;font-weight:400\">&nbsp;</span><span style=\"color:#333333;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:9pt;font-family:&quot;Arial&quot;;font-style:normal\">Tramita y carga toda la documentaci&oacute;n necesaria hasta llegar al acto administrativo.</span></p><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:1.5pt;line-height:1.0;margin-right:0;margin-left:5pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#6b6b6b;font-weight:400\">&bull;</span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#7a5b00;font-weight:400\">&nbsp;</span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:400\">Tramita el acto administrativo que aprueba el pliego (DECISORIO) y luego se genera el </span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:700\">DO</span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:400\">&nbsp;correspondiente &ldquo;</span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:700\">Doc. Importado Firma Conjunta DIFC&rdquo;</span><span style=\"color:#333333;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:9pt;font-family:&quot;Arial&quot;;font-style:normal\">, firmado por los miembros del Consejo de Administraci&oacute;n.</span></p><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:1.5pt;line-height:1.0;margin-right:0;margin-left:5pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;font-style:italic;color:#333333;font-weight:400\">- SE SUBE AL SIN Y CORRE VISTA AL TCP -</span></p></td></tr><tr style=\"height:0pt\"><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#d9d2e9;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#f1ecf7;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:5pt 6.5pt 5pt 6.5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:top;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#fbeef3;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding-top:0pt;margin:0;color:#000000;padding-left:0;font-size:10pt;padding-bottom:3pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:left;padding-right:0\"><span style=\"color:#a73872;font-weight:700;font-family:&quot;Arial&quot;\">5 &middot; Cronograma y N&oacute;mina de oferentes</span></p><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:2pt;line-height:1.0;margin-right:0;margin-left:6pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#a73872;font-weight:400\">&bull; </span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:400\">Completa el formulario de N&oacute;mina de proveedores: m&iacute;n. 1 (Licitaci&oacute;n P&uacute;blica) / m&iacute;n. 5 (Licitaci&oacute;n Privada).</span></p><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:2pt;line-height:1.0;margin-right:0;margin-left:6pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#a73872;font-weight:400\">&bull; </span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:400\">Completa el formulario de Cronograma de fechas de inicio y fin: publicaci&oacute;n, consultas, apertura de ofertas, impugnaci&oacute;n.</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#fdeee4;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#ececf3;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#ececf3;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#d9d2e9;border-left-width:1pt;border-top-style:solid;background-color:#ededed;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td></tr><tr style=\"height:0pt\"><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#d9d2e9;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#f1ecf7;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#fbeef3;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#fdeee4;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:5pt 6.5pt 5pt 6.5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:top;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#ececf3;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#ececf3;border-bottom-style:solid\"><p style=\"padding-top:0pt;margin:0;color:#000000;padding-left:0;font-size:10pt;padding-bottom:3pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:left;padding-right:0\"><span style=\"color:#2b2a5a;font-weight:700;font-family:&quot;Arial&quot;\">6 &middot; Publicaci&oacute;n</span></p><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:2pt;line-height:1.0;margin-right:0;margin-left:6pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#2b2a5a;font-weight:400\">&bull; </span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:400\">Usuario publica el proceso en el Portal de Compras y habilita la oferta electr&oacute;nica.</span></p><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:2pt;line-height:1.0;margin-right:0;margin-left:6pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#2b2a5a;font-weight:400\">&bull; </span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:400\">Usuario env&iacute;a invitaciones por correo a la n&oacute;mina; publica pliego, anexos y formularios t&eacute;cnicos.</span></p><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:2pt;line-height:1.0;margin-right:0;margin-left:6pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#2b2a5a;font-weight:400\">&bull; </span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:400\">En el per&iacute;odo de consultas, Gestor/Supervisor responden y emiten circulares.</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#d9d2e9;border-left-width:1pt;border-top-style:solid;background-color:#ededed;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td></tr><tr style=\"height:0pt\"><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#d9d2e9;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#f1ecf7;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#fbeef3;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#fdeee4;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:5pt 6.5pt 5pt 6.5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:top;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#ececf3;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding-top:0pt;margin:0;color:#000000;padding-left:0;font-size:10pt;padding-bottom:3pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:left;padding-right:0\"><span style=\"color:#2b2a5a;font-weight:700;font-family:&quot;Arial&quot;\">7 &middot; Apertura de ofertas</span></p><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:2pt;line-height:1.0;margin-right:0;margin-left:6pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#2b2a5a;font-weight:400\">&bull; </span><span style=\"color:#333333;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:9pt;font-family:&quot;Arial&quot;;font-style:normal\">En la fecha y hora fijadas, abre autom&aacute;ticamente las ofertas presentadas.</span></p><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:2pt;line-height:1.0;margin-right:0;margin-left:6pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"color:#333333;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:9pt;font-family:&quot;Arial&quot;;font-style:normal\">&bull; Incorpora autom&aacute;ticamente al expediente el Acta de Apertura, el Cuadro Comparativo y todas las ofertas presentadas.</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:5pt 6pt 5pt 6pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:top;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#ededed;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:1.5pt;line-height:1.0;margin-right:0;margin-left:5pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#6b6b6b;font-weight:400\">&bull;</span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#7a5b00;font-weight:400\">&nbsp;</span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:400\">Incorpora manualmente la documentaci&oacute;n administrativa que no genera autom&aacute;ticamente la plataforma (notificaci&oacute;n al Tribunal de Cuentas, notas de prensa, constancias de publicaci&oacute;n).</span></p></td></tr><tr style=\"height:0pt\"><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#d9d2e9;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#f1ecf7;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#fbeef3;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:5pt 6.5pt 5pt 6.5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:top;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#fdeee4;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding-top:0pt;margin:0;color:#000000;padding-left:0;font-size:10pt;padding-bottom:3pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:left;padding-right:0\"><span style=\"color:#ed692c;font-weight:700;font-family:&quot;Arial&quot;\">8 &middot; Evaluaci&oacute;n de ofertas</span></p><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:2pt;line-height:1.0;margin-right:0;margin-left:6pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#ed692c;font-weight:400\">&bull; </span><span style=\"color:#333333;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:9pt;font-family:&quot;Arial&quot;;font-style:normal\">Eval&uacute;a, por cada oferta, 3 formularios: Econ&oacute;mica, Administrativa y T&eacute;cnica.</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#ececf3;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#d9d2e9;border-left-width:1pt;border-top-style:solid;background-color:#ededed;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td></tr><tr style=\"height:0pt\"><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#d9d2e9;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#f1ecf7;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#fbeef3;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:5pt 6.5pt 5pt 6.5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:top;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#fdeee4;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding-top:0pt;margin:0;color:#000000;padding-left:0;font-size:10pt;padding-bottom:3pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:left;padding-right:0\"><span style=\"color:#ed692c;font-weight:700;font-family:&quot;Arial&quot;\">9 &middot; Selecci&oacute;n de renglones y oferentes</span></p><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:2pt;line-height:1.0;margin-right:0;margin-left:6pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#ed692c;font-weight:400\">&bull; </span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:400\">La comisi&oacute;n de evaluaci&oacute;n elige, rengl&oacute;n por rengl&oacute;n, qu&eacute; oferentes pasan a la preadjudicaci&oacute;n.</span></p><p style=\"padding-top:2pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:0pt;line-height:1.0;margin-right:0;margin-left:6pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:8.5pt;font-family:&quot;Arial&quot;;font-style:italic;color:#e52555;font-weight:400\">&#10554; Si se detecta un error, es posible volver a la instancia anterior.</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#ececf3;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#d9d2e9;border-left-width:1pt;border-top-style:solid;background-color:#ededed;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td></tr><tr style=\"height:0pt\"><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#d9d2e9;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#f1ecf7;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#fbeef3;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:5pt 6.5pt 5pt 6.5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:top;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#fdeee4;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding-top:0pt;margin:0;color:#000000;padding-left:0;font-size:10pt;padding-bottom:3pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:left;padding-right:0\"><span style=\"color:#ed692c;font-weight:700;font-family:&quot;Arial&quot;\">10 &middot; Organizaci&oacute;n de evaluadores e Informe de Preadjudicaci&oacute;n</span></p><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:2pt;line-height:1.0;margin-right:0;margin-left:6pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#ed692c;font-weight:400\">&bull; </span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:400\">Define el orden de evaluadores -m&iacute;n. 3- (entre los designados en el Formulario 8) que elaborar&aacute;n y firmar&aacute;n el Informe de preadjudicaci&oacute;n: el primero lo redacta y edita, los dem&aacute;s lo revisan y aprueban o rechazan, en orden.</span></p><p style=\"padding-top:2pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:0pt;line-height:1.0;margin-right:0;margin-left:6pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:8.5pt;font-family:&quot;Arial&quot;;font-style:italic;color:#e52555;font-weight:400\">&#10554; Si un evaluador rechaza, el informe vuelve al primer evaluador para modificaci&oacute;n.</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#ececf3;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#d9d2e9;border-left-width:1pt;border-top-style:solid;background-color:#ededed;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td></tr><tr style=\"height:0pt\"><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#d9d2e9;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#f1ecf7;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#fbeef3;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"background-color:#fbeef3;color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:5pt 6.5pt 5pt 6.5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:top;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#fdeee4;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding-top:0pt;margin:0;color:#000000;padding-left:0;font-size:10pt;padding-bottom:3pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:left;padding-right:0\"><span style=\"color:#ed692c;font-weight:700;font-family:&quot;Arial&quot;\">11 &middot; Cronograma de impugnaciones</span></p><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:2pt;line-height:1.0;margin-right:0;margin-left:6pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#ed692c;font-weight:400\">&bull; </span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:400\">El primer evaluador asignado carga el cronograma de impugnaciones a la preadjudicaci&oacute;n: fecha de publicaci&oacute;n de la preadjudicaci&oacute;n y el per&iacute;odo de impugnaci&oacute;n.</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:5pt 6.5pt 5pt 6.5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:top;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#ececf3;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:2pt;line-height:1.0;margin-right:0;margin-left:6pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#2b2a5a;font-weight:400\">&bull; </span><span style=\"color:#333333;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:9pt;font-family:&quot;Arial&quot;;font-style:normal\">Genera e incorpora autom&aacute;ticamente al expediente, toda la documentaci&oacute;n oficial derivada del procedimiento: evaluaciones, selecci&oacute;n de renglones y oferentes, organizaci&oacute;n de evaluadores, Informe de Preadjudicaci&oacute;n y Cronograma de Impugnaciones.</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#ededed;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#d9d2e9;border-left-width:1pt;border-top-style:solid;background-color:#ededed;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td></tr><tr style=\"height:0pt\"><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#e4deec;border-top-width:1pt;border-right-width:1pt;border-left-color:#d9d2e9;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#f1ecf7;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:5pt 6.5pt 5pt 6.5pt;border-bottom-color:#f1ecf7;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:top;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#fbeef3;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding-top:0pt;margin:0;color:#000000;padding-left:0;font-size:10pt;padding-bottom:3pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:left;padding-right:0\"><span style=\"background-color:#fbeef3;font-family:&quot;Arial&quot;;color:#a73872;font-weight:700\">12 &middot; AA definitivo, Adjudicaci&oacute;n y finalizaci&oacute;n</span></p><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:2pt;line-height:1.0;margin-right:0;margin-left:6pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"background-color:#fbeef3;font-size:9pt;font-family:&quot;Arial&quot;;color:#a73872;font-weight:400\">&bull;</span><span style=\"background-color:#fbeef3;font-size:9pt;font-family:&quot;Arial&quot;;color:#6a4c90;font-weight:400\">&nbsp;</span><span style=\"background-color:#fbeef3;font-size:9pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:400\">Selecciona el Documento Oficial y Adjudica.</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#fdeee4;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#fdeee4;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:4pt 5pt 4pt 5pt;border-bottom-color:#ececf3;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:middle;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#ececf3;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"color:#c9c4d6;font-size:8pt\">&mdash;</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:5pt 6pt 5pt 6pt;border-bottom-color:#ededed;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:top;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#ededed;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#ededed;border-bottom-style:solid\"><p style=\"padding-top:0pt;color:#000000;padding-left:0;font-size:10pt;padding-bottom:1.5pt;line-height:1.0;margin-right:0;margin-left:5pt;font-family:&quot;Times New Roman&quot;;margin-top:0;orphans:2;margin-bottom:0;widows:2;text-align:left;padding-right:0\"><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#6b6b6b;font-weight:400\">&bull;</span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:400\">&nbsp;Tramita el acto administrativo final (DECISORIO) por medio del </span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:700\">DO</span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:400\">&nbsp;correspondiente &ldquo;</span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:700\">Doc. Importado Firma Conjunta DIFC&rdquo;</span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:400\">, firmado por los miembros del Consejo de Administraci&oacute;n</span><span style=\"font-size:9pt\">.<br></span><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;font-style:italic;color:#333333;font-weight:400\">- SE SUBE AL SIN Y CORRE VISTA AL TCP -</span></p></td></tr><tr style=\"height:0pt\"><td colspan=\"4\" rowspan=\"1\" style=\"border-right-style:solid;padding:6pt 7.5pt 6pt 7.5pt;border-bottom-color:#d9d2e9;border-top-width:1pt;border-right-width:1pt;border-left-color:#d9d2e9;vertical-align:top;border-right-color:#e4deec;border-left-width:1pt;border-top-style:solid;background-color:#f7effb;border-left-style:solid;border-bottom-width:1pt;width:580.5pt;border-top-color:#e4deec;border-bottom-style:solid\"><p style=\"padding-top:0pt;margin:0;color:#000000;padding-left:0;font-size:10pt;padding-bottom:2pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center;padding-right:0\"><span style=\"font-size:11pt;font-family:&quot;Arial&quot;;color:#2b2a5a;font-weight:700\">Proceso ADJUDICADO</span></p><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"font-size:9pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:400\">El tr&aacute;mite pasa a la bandeja Finalizados; toda la documentaci&oacute;n queda disponible en el Expediente Electr&oacute;nico.</span></p></td><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:6pt 7.5pt 6pt 7.5pt;border-bottom-color:#d9d2e9;border-top-width:1pt;border-right-width:1pt;border-left-color:#e4deec;vertical-align:top;border-right-color:#d9d2e9;border-left-width:1pt;border-top-style:solid;background-color:#f7effb;border-left-style:solid;border-bottom-width:1pt;width:145.1pt;border-top-color:#ededed;border-bottom-style:solid\"><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.15;height:10pt;text-align:left\"><span style=\"color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:10pt;font-family:&quot;Times New Roman&quot;;font-style:normal\"></span></p></td></tr></thead></table><p style=\"padding-top:0pt;margin:0;color:#000000;padding-left:0;font-size:10pt;padding-bottom:13pt;line-height:1.0;font-family:&quot;Times New Roman&quot;;orphans:2;widows:2;height:10pt;text-align:left;padding-right:0\"><span style=\"color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:10pt;font-family:&quot;Times New Roman&quot;;font-style:normal\"></span></p><table style=\"border-spacing:0;border-collapse:collapse;margin-right:auto\"><tr style=\"height:0pt\"><td colspan=\"1\" rowspan=\"1\" style=\"border-right-style:solid;padding:6pt 9pt 6pt 9pt;border-bottom-color:#000000;border-top-width:0pt;border-right-width:0pt;border-left-color:#000000;vertical-align:top;border-right-color:#000000;border-left-width:0pt;border-top-style:solid;background-color:#f7effb;border-left-style:solid;border-bottom-width:0pt;width:728.2pt;border-top-color:#000000;border-bottom-style:solid\"><p style=\"padding-top:0pt;margin:0;color:#000000;padding-left:0;font-size:10pt;padding-bottom:2pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center;padding-right:0\"><span style=\"color:#2b2a5a;font-weight:700;font-family:&quot;Arial&quot;\">Tribunal de Cuentas</span></p><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.0;orphans:2;widows:2;text-align:center\"><span style=\"font-size:8.5pt;font-family:&quot;Arial&quot;;color:#333333;font-weight:400\">La vista al TCP se corre por: 1. Gesti&oacute;n de Visualizaci&oacute;n del M&oacute;dulo Expedientes de TIMB&Oacute; (Circular N&deg; 9/2026), 2. Se sube el DECISORIO al SIN y 3. Se env&iacute;a por correo electr&oacute;nico a la casilla correspondiente del TCP.</span></p></td></tr></table><p style=\"padding-top:0pt;margin:0;color:#000000;padding-left:0;font-size:10pt;padding-bottom:6pt;line-height:1.0;font-family:&quot;Times New Roman&quot;;orphans:2;widows:2;height:10pt;text-align:left;padding-right:0\"><span style=\"color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:10pt;font-family:&quot;Times New Roman&quot;;font-style:normal\"></span></p><div><p style=\"padding:0;margin:0;color:#000000;font-size:10pt;font-family:&quot;Times New Roman&quot;;line-height:1.15;height:10pt;text-align:left\"><span style=\"color:#000000;font-weight:400;text-decoration:none;vertical-align:baseline;font-size:10pt;font-family:&quot;Times New Roman&quot;;font-style:normal\"></span></p>"
+          },
+          {
+            "t": "p",
+            "x": "[Ver el flujograma en Google Drive ↗](https://docs.google.com/document/d/1p4gulrzwjYyKwHzmPZnc0QrJvR1O1EGAvCy6JiAdsqM/edit?usp=sharing)"
+          }
+        ]
+      }
     },
     {
       "slug": "atencion-virtual",
@@ -2605,6 +3364,13 @@ window.CENTRO = {
             {
               "t": "p",
               "x": "Una vez dentro de la plataforma, accedé a la **Bandeja de documentos**."
+            },
+            {
+              "t": "imagen",
+              "src": "assets/firmador-bandeja.webp",
+              "alt": "Pantalla de inicio del Firmador Digital Web con la opción Bandeja de documentos",
+              "x": "Pantalla de inicio: ingresá a **Bandeja de documentos**.",
+              "ancho": "34rem"
             }
           ]
         },
@@ -2629,6 +3395,12 @@ window.CENTRO = {
                 "Completá su descripción.",
                 "Presioná **Guardar**."
               ]
+            },
+            {
+              "t": "imagen",
+              "src": "assets/firmador-carga.webp",
+              "alt": "Carga de un documento nuevo en el Firmador Digital Web",
+              "x": "Primero hacé clic en **Nuevo** y subí el PDF; después elegí el tipo de documento, completá la descripción y hacé clic en **Guardar**."
             }
           ]
         },
@@ -2675,6 +3447,13 @@ window.CENTRO = {
                   "icono": "conjunta"
                 }
               ]
+            },
+            {
+              "t": "imagen",
+              "src": "assets/firmador-firma-propia.webp",
+              "alt": "Menú Acciones con la opción Firma electrónica",
+              "x": "Firma propia: menú **Acciones** → **Firma electrónica**.",
+              "ancho": "34rem"
             },
             {
               "t": "aviso",
@@ -2724,6 +3503,12 @@ window.CENTRO = {
                   "icono": "documento"
                 }
               ]
+            },
+            {
+              "t": "imagen",
+              "src": "assets/firmador-descarga.webp",
+              "alt": "Menú Acciones con la opción Ver y pantalla de descarga del documento firmado",
+              "x": "Menú **Acciones** → **Ver**; desde ahí descargás el documento y ves la firma electrónica al final."
             }
           ]
         }
@@ -3320,6 +4105,10 @@ window.CENTRO = {
     "novedades": [
       [
         "30/11/2026",
+        "Se incorporó el módulo TIMBÓ Compras."
+      ],
+      [
+        "30/11/2026",
         "Nueva guía: vincular y fusionar expedientes."
       ],
       [
@@ -3327,6 +4116,8 @@ window.CENTRO = {
         "Nueva sección: normativas asociadas, vigentes a noviembre de 2026."
       ]
     ],
-    "contacto": "Si tenés alguna consulta o sugerencia, estamos a disposición. Podés comunicarte con la **Dirección Provincial de Control de Procesos y Planificación Estratégica**, dependiente del Ministerio de Salud de la Provincia de Santa Fe: Juan Malano y Candela Tognotti.\n\nAllí también se recepcionan las solicitudes de **altas, bajas y permisos** de TIMBÓ."
-  }
+    "contacto": "Si tenés alguna consulta o sugerencia, estamos a disposición. Podés comunicarte con la **Dirección Provincial de Control de Procesos y Planificación Estratégica**, dependiente del Ministerio de Salud de la Provincia de Santa Fe: Juan Malano y Candela Tognotti.",
+    "antesDeEmpezar": "**Recordá:** antes de comenzar a gestionar en TIMBÓ, tenés que contar con el **alta de usuario**, estar asignado a una **oficina** y tener los **roles y permisos** correspondientes. Para solicitarlos, comunicate con la Dirección Provincial de Control de Procesos y Planificación Estratégica, dependiente del Ministerio de Salud de la Provincia de Santa Fe: Juan Malano o Candela Tognotti."
+  },
+  "publica": true
 };

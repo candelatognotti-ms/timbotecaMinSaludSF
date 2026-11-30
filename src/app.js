@@ -229,9 +229,10 @@
 
   function portadaArriba() {
     var P = C.portada; if (!P) return '';
-    var primera = P.primeraVez ? '<div class="primera-vez"><span class="m-pill">¿Primera vez en TIMBÓ?</span><em>Empezá por acá</em></div><ol class="m-linea m-linea--links">' + P.primeraVez.map(function (p, n) {
+    var primera = P.primeraVez ? '<div class="primera-vez"><span class="m-pill">¿Primera vez en TIMBÓ?</span><em>Empezá por acá</em></div><div class="primera-caja"><ol class="m-linea m-linea--links">' + P.primeraVez.map(function (p, n) {
         var slug = p[2].replace('#/t/', ''), c = COLOR_MODULO[slug];
         return '<li class="m-linea__paso"' + (c ? ' style="--c:' + c[0] + '"' : '') + '><span class="m-linea__num">' + (n + 1) + '</span><a class="m-linea__tit" href="' + p[2] + '">' + esc(p[0]) + ' →</a><span class="m-linea__txt">' + md(p[1]) + '</span></li>'; }).join('') + '</ol>' : '';
+    if (P.primeraVez) primera += (P.antesDeEmpezar ? '<div class="aviso aviso--info aviso--portada">' + md(P.antesDeEmpezar) + '</div>' : '') + '</div>';
     var consultados = P.consultados ? '<div class="primera-vez"><span class="m-pill m-pill--magenta">Lo más consultado</span><em>Encontrá rápido las dudas más frecuentes</em></div><div class="atajos-caja"><div class="atajos">' + P.consultados.map(function (c) {
         return '<a class="atajo" href="' + c[1] + (c[1].indexOf('?') < 0 ? '?' : '&') + 'desde=inicio">' + esc(c[0]) + ' <span aria-hidden="true">→</span></a>'; }).join('') + '</div></div>' : '';
     return primera + consultados;
@@ -264,7 +265,9 @@
       (t.submodulos ? '<div class="grilla grilla--sub">' + t.secciones.map(function (s) {
         var unica = guiaUnica(s);
         var medio = (t.medio && t.medio.tras === s.slug) ? '</div><section class="leccion portada-modulo" style="margin:1.5rem 0">' + (t.medio.titulo ? '<h2>' + esc(t.medio.titulo) + '</h2>' : '') + t.medio.bloques.map(bloque).join('') + '</section><div class="grilla grilla--sub">' : '';
-        return '<a class="tarjeta tarjeta--tema' + (s.destacado ? ' tarjeta--normativa' : '') + '" href="#/t/' + t.slug + (unica ? '/l/' + unica.slug : '/g/' + s.slug) + '">' + (s.etiqueta ? '<div class="tarjeta__cab"><div class="tarjeta__icono tarjeta__icono--emoji">' + (s.icono || t.icono) + '</div><span class="tarjeta__tipo">' + esc(s.etiqueta) + '</span></div>' : '<div class="tarjeta__icono tarjeta__icono--emoji">' + (s.icono || t.icono) + '</div>') + '<h3>' + esc(s.nombre) + '</h3><p>' + esc(s.descripcion) + '</p></a>' + medio;
+        var cab = (s.etiqueta ? '<div class="tarjeta__cab"><div class="tarjeta__icono tarjeta__icono--emoji">' + (s.icono || t.icono) + '</div><span class="tarjeta__tipo">' + esc(s.etiqueta) + '</span></div>' : '<div class="tarjeta__icono tarjeta__icono--emoji">' + (s.icono || t.icono) + '</div>') + '<h3>' + esc(s.nombre) + '</h3><p>' + esc(s.descripcion) + '</p>';
+        if (s.proximo && C.publica) return '<div class="tarjeta tarjeta--tema tarjeta--proximo" aria-disabled="true">' + cab + '<p style="margin-top:.6rem"><span class="etiqueta">Próximamente</span></p></div>' + medio;
+        return '<a class="tarjeta tarjeta--tema' + (s.destacado ? ' tarjeta--normativa' : '') + '" href="#/t/' + t.slug + (unica ? '/l/' + unica.slug : '/g/' + s.slug) + '">' + cab + (s.proximo ? '<p style="margin-top:.6rem"><span class="etiqueta etiqueta--intermedio">No visible en la versión pública</span></p>' : '') + '</a>' + medio;
       }).join('') + '</div>' : t.secciones.map(function (s, i) {
         return '<h2 id="' + s.slug + '">' + (i + 1) + '. ' + esc(s.nombre) + ' <span class="texto-tenue" style="font-weight:400">· ' + esc(s.descripcion) + '</span></h2>' +
           '<div class="lista">' + s.lecciones.filter(function (l) { return !l.enPortada && !l.oculta; }).map(function (l) { return filaLeccion(t, l); }).join('') + '</div>';
@@ -318,6 +321,7 @@
         if (b.estilo === 'acordeon') return '<div class="acordeon">' + b.x.map(function (i) { return '<details><summary>' + md(i[0]) + '</summary><div class="acordeon__cuerpo">' + md(i[1]) + '</div></details>'; }).join('') + '</div>';
         if (b.estilo === 'contacto') return b.x.map(function (i) { return '<div class="contacto"><span class="contacto__icono">' + (b.icono || '📩') + '</span><div><b>' + md(i[0]) + '</b><p>' + md(i[1]) + '</p></div></div>'; }).join('');
         return '<div class="conceptos">' + b.x.map(function (i) { return '<div><b>' + md(i[0]) + ':</b> ' + md(i[1]) + '</div>'; }).join('') + '</div>';
+      case 'corte': return '';
       case 'aviso': return '<div class="aviso">' + (Array.isArray(b.x) ? b.x.map(function (x) { return '<p>' + md(x) + '</p>'; }).join('') : md(b.x)) + '</div>';
       case 'problemas': return b.x.map(function (p) {
         return '<details class="problema"><summary>' + esc(p.titulo) + '</summary><div class="problema__cuerpo"><h4>Por qué pasa</h4><p>' + md(p.causa) + '</p><h4>Qué hacer</h4><p>' + md(p.solucion) + '</p></div></details>';
@@ -392,7 +396,7 @@
         return '<div class="drive"><p class="drive__nota">Este documento se actualiza de forma permanente. Siempre vas a ver la última versión.</p>' +
           '<a class="boton-drive" href="' + dUrl + '" target="_blank" rel="noopener">Abrir en Google Drive ↗</a>' +
           (window.claude ? '' : '<iframe class="drive__marco" src="https://docs.google.com/document/d/' + b.id + '/preview" title="' + esc(b.titulo) + '" loading="lazy"></iframe>') + '</div>';
-      case 'imagen': return '<figure class="figura"><img src="' + b.src + '" alt="' + esc(b.alt || '') + '" loading="lazy">' + (b.x ? '<figcaption>' + md(b.x) + '</figcaption>' : '') + '</figure>';
+      case 'imagen': return '<figure class="figura"><img src="' + b.src + '" alt="' + esc(b.alt || '') + '" loading="lazy"' + (b.ancho ? ' style="max-width:' + b.ancho + '"' : '') + '>' + (b.x ? '<figcaption>' + md(b.x) + '</figcaption>' : '') + '</figure>';
       case 'video':
         if (b.partes) return '<figure class="video-local" data-partes=\'' + esc(JSON.stringify(b.partes)) + '\'><video controls preload="metadata" playsinline' + (b.imagen ? ' poster="' + b.imagen + '"' : '') + ' src="' + esc(b.partes[0]) + '"></video>' +
           '<figcaption><span class="video-card__titulo">' + esc(b.titulo) + '</span>' + (b.desc ? '<span class="video-card__meta">' + esc(b.desc) + '</span>' : '') +
@@ -469,10 +473,18 @@
     return migas(t.submodulos && !guiaUnica(x.m) ? [[x.m.nombre, '#/t/' + t.slug + '/g/' + x.m.slug], [l.titulo]] : [[t.nombre, '#/t/' + t.slug], [l.titulo]]) +
       '<div class="hero"><div class="hero__eyebrow">' + esc(x.m.etiqueta || x.m.nombre) + '</div><h1>' + esc(l.titulo) + '</h1>' +
       '<p>' + esc(l.pregunta) + '</p></div>' +
-      '<article class="leccion">' + l.bloques.map(bloque).join('') +
-      '</article>' +
+      partesLeccion(l.bloques) +
       '<div class="navegacion-leccion"><span>' + (ant ? '<a href="#/t/' + t.slug + '/l/' + ant.l.slug + '">← ' + esc(ant.l.titulo) + '</a>' : '') + '</span>' +
       '<span>' + (sig ? '<a href="#/t/' + t.slug + '/l/' + sig.l.slug + '">' + esc(sig.l.titulo) + ' →</a>' : '<a href="#/t/' + t.slug + '">Volver al módulo →</a>') + '</span></div>';
+  }
+
+  // una guía puede dividirse en recuadros con bloques {t:'corte', x:'Título'}
+  function partesLeccion(bl) {
+    var partes = [{ tit: '', b: [] }];
+    bl.forEach(function (b) { if (b.t === 'corte') partes.push({ tit: b.x, b: [] }); else partes[partes.length - 1].b.push(b); });
+    return partes.filter(function (p) { return p.b.length; }).map(function (p) {
+      return '<article class="leccion">' + (p.tit ? '<h2 class="leccion__parte">' + esc(p.tit) + '</h2>' : '') + p.b.map(bloque).join('') + '</article>';
+    }).join('');
   }
 
   function activarLeccion() { /* sin interacciones propias */ }
@@ -599,6 +611,19 @@
     });
   }
 
+  // ampliar imágenes de las guías al hacer clic
+  document.addEventListener('click', function (ev) {
+    var img = ev.target.closest('.figura img');
+    var ov = document.getElementById('ampliar');
+    if (img) {
+      if (!ov) { ov = document.createElement('div'); ov.id = 'ampliar'; ov.className = 'ampliar'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-label', 'Imagen ampliada'); document.body.appendChild(ov); }
+      ov.innerHTML = '<img src="' + img.getAttribute('src') + '" alt="' + esc(img.alt || '') + '"><button type="button" class="ampliar__cerrar" aria-label="Cerrar">×</button>';
+      ov.hidden = false; return;
+    }
+    if (ov && !ov.hidden && ev.target.closest('#ampliar')) ov.hidden = true;
+  });
+  document.addEventListener('keydown', function (ev) { var ov = document.getElementById('ampliar'); if (ev.key === 'Escape' && ov) ov.hidden = true; });
+
   function activarVisor() {
     var botones = document.querySelectorAll('[data-visor]');
     if (!botones.length) return;
@@ -685,7 +710,7 @@
       else if (t.tipo === 'pagina' && sec === 'problemas' && t.problemas && t.problemas.length) { html = vProblemas(t, ruta[3]); post = function () { var el = document.getElementById('problema-' + ruta[3]); if (el) el.scrollIntoView({ block: 'center' }); }; }
       else if (t.tipo === 'pagina') html = v404();
       else if (!sec) html = vTema(t);
-      else if (sec === 'g') { var sm = t.submodulos && t.secciones.filter(function (y) { return y.slug === ruta[3]; })[0]; html = sm ? vSubmodulo(t, sm) : v404(); }
+      else if (sec === 'g') { var sm = t.submodulos && t.secciones.filter(function (y) { return y.slug === ruta[3]; })[0]; html = sm && !(sm.proximo && C.publica) ? vSubmodulo(t, sm) : v404(); }
       else if (sec === 'l') { var x = buscarLeccion(t, ruta[3]); html = x ? vLeccion(t, x) : v404(); if (x) post = function () { activarLeccion(t, x); }; }
       else if (sec === 'problemas') { html = vProblemas(t, ruta[3]); post = function () { var el = document.getElementById('problema-' + ruta[3]); if (el) el.scrollIntoView({ block: 'center' }); }; }
       else html = v404();

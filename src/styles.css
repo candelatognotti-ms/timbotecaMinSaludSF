@@ -755,3 +755,19 @@ body.con-mod main>.aviso--info{border-left-color:var(--mod)}
 .opinion__txt span{color:var(--tinta-tenue);font-size:.88rem}
 .opinion__btn{display:inline-block;padding:.55rem 1rem;border-radius:999px;background:var(--mod-tinta,var(--violeta-oscuro));color:#fff;font-weight:600;font-size:.9rem;text-decoration:none;white-space:nowrap}
 .opinion__btn:hover{filter:brightness(1.1)}
+
+/* imagen ampliada */
+.figura img{cursor:zoom-in}
+.figura figcaption::after{content:" · Hacé clic en la imagen para ampliarla.";color:var(--tinta-tenue)}
+.ampliar{position:fixed;inset:0;z-index:1000;background:rgba(30,20,40,.82);display:flex;align-items:center;justify-content:center;padding:2rem;cursor:zoom-out}
+.ampliar[hidden]{display:none}
+.ampliar img{max-width:100%;max-height:100%;border-radius:10px;box-shadow:0 10px 40px rgba(0,0,0,.4);background:#fff}
+.ampliar__cerrar{position:absolute;top:1rem;right:1.25rem;width:2.5rem;height:2.5rem;border-radius:50%;border:0;background:#fff;font-size:1.6rem;line-height:1;cursor:pointer}
+.primera-caja{background:#fff;border:1px solid var(--borde);border-radius:var(--radio);padding:1rem 1.1rem;box-shadow:var(--sombra);margin-bottom:1.6rem}
+.primera-caja .m-linea--links{background:none;border:0;box-shadow:none;padding:0;margin:0}
+.primera-caja .reglas--portada{margin:1rem 0 0;padding-top:1rem;border-top:1px solid var(--borde)}
+.primera-caja .reglas--portada li{background:#fff;border:1px solid var(--borde);border-left:3px solid var(--magenta)}
+
+.leccion + .leccion{margin-top:1.25rem}
+.leccion__parte{margin-top:0}
+.primera-caja .aviso--portada{margin:1rem 0 0}

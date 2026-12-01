@@ -197,7 +197,7 @@
     'expediente-electronico': ['#86378A', '#F6EDF6', '#5E2361'],
     'documentos-oficiales': ['#C0286A', '#FBEDF3', '#8A1B4B'],
     'comunicaciones-oficiales': ['#E62555', '#FDEDF1', '#A3163B'],
-    'compras': ['#ED692C', '#FEF1EA', '#A6441A'],
+    'compras': ['#F2856A', '#FFF2EE', '#A34530'],
     'atencion-virtual': ['#F08C24', '#FEF4E8', '#9C5410'],
     'firmador-digital': ['#E9A417', '#FDF7E6', '#7A5306']
   };
@@ -256,7 +256,11 @@
     var ls = lecciones(t);
     return migas([['inicio', '#/'], [t.nombre]]) +
       '<div class="hero"><div class="hero__eyebrow">' + t.icono + ' Módulo</div><h1>' + esc(t.nombre) + '</h1><p>' + esc(t.descripcion) + '</p></div>' +
-      (t.consejo ? '<div class="aviso aviso--info">' + md(t.consejo) + '</div>' : '') +
+      (t.alcance ? '<section class="alcance"><div class="primera-vez"><span class="m-pill m-pill--naranja">' + esc(t.alcance.etiqueta) + '</span><em>' + esc(t.alcance.sub) + '</em></div><h2 class="alcance__preg">' + esc(t.alcance.pregunta) + '</h2><div class="alcance__ops">' + t.alcance.opciones.map(function (o) {
+        var c = COLOR_MODULO[o.modulo];
+        return '<div class="alcance__op" style="--c:' + c[0] + ';--cf:' + c[1] + ';--ct:' + c[2] + '"><div class="alcance__que"><ul>' + o.lista.map(function (i) { return '<li>' + md(i) + '</li>'; }).join('') + '</ul></div><div class="alcance__donde"><span class="alcance__flecha">→</span><div><span class="alcance__en">Se tramita en</span>' + (o.enlace ? '<a class="alcance__chip alcance__chip--link" href="' + o.enlace + '">' + esc(o.chip) + ' →</a>' : '<span class="alcance__chip">' + esc(o.chip) + '</span>') + (o.aqui ? '<span class="alcance__aqui"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>' + esc(o.aqui) + '</span>' : '') + (o.nota ? '<p>' + md(o.nota) + '</p>' : '') + '</div></div></div>';
+      }).join('') + '</div></section>' : '') +
+      (t.consejo ? '<div class="aviso aviso--info">' + t.consejo.split('\n\n').map(function (x, i) { return '<p style="margin:' + (i ? '.6rem' : '0') + ' 0 0">' + md(x) + '</p>'; }).join('') + '</div>' : '') +
       (t.aviso ? '<div class="aviso">' + md(t.aviso) + '</div>' : '') +
       ls.filter(function (x) { return x.l.enPortada; }).map(function (x) {
         return '<section class="leccion portada-modulo"><h2>' + esc(x.l.titulo) + '</h2>' + x.l.bloques.map(bloque).join('') + '</section>';
@@ -314,7 +318,7 @@
           return '<div class="paso-fila"><span class="paso-fila__num">' + (n + 1) + '</span><div class="paso-card"><div class="paso-card__cab"><span class="paso-card__titulo">' + esc((b.titulos && b.titulos[n]) || 'Paso ' + (n + 1)) + '</span></div>' +
             '<div class="paso-card__cuerpo">' + (Array.isArray(i) ? mini(i) : '<p>' + md(i) + '</p>') + '</div></div></div>';
         }).join('') + '</div>';
-        return '<ol class="pasos' + (b.estilo === 'tarjetas' ? ' pasos--tarjetas' : '') + '">' + b.x.map(function (i) {
+        return '<ol class="pasos' + (b.estilo === 'tarjetas' ? ' pasos--tarjetas' : '') + '"' + (b.inicio ? ' style="counter-reset:paso ' + (b.inicio - 1) + '"' : '') + '>' + b.x.map(function (i) {
         return '<li>' + (Array.isArray(i) ? md(i[0]) + mini(i.slice(1)) : md(i)) + '</li>';
       }).join('') + '</ol>';
       case 'conceptos':
@@ -492,12 +496,13 @@
   function vProblemas(t, abierto) {
     pintarNav(t, 'problemas');
     var grupos = [];
-    t.problemas.forEach(function (p) { if (grupos.indexOf(p.grupo) < 0) grupos.push(p.grupo); });
+    var sinGrupos = !!t.problemasSinGrupos;
+    if (sinGrupos) grupos = [null]; else t.problemas.forEach(function (p) { if (grupos.indexOf(p.grupo) < 0) grupos.push(p.grupo); });
     return migas([[t.nombre, '#/t/' + t.slug], ['Problemas frecuentes']]) +
       '<div class="hero"><h1>Problemas frecuentes</h1><p>Elegí la situación.</p></div>' +
       grupos.map(function (g) {
-        return '<h2>' + esc(g) + '</h2>' + t.problemas.map(function (p, i) {
-          if (p.grupo !== g) return '';
+        return (sinGrupos ? '' : '<h2>' + esc(g) + '</h2>') + t.problemas.map(function (p, i) {
+          if (!sinGrupos && p.grupo !== g) return '';
           return '<details class="problema" id="problema-' + i + '"' + (String(abierto) === String(i) ? ' open' : '') + '><summary>' + esc(p.titulo) + '</summary>' +
             '<div class="problema__cuerpo">' + (p.causa ? '<h4>Por qué pasa</h4><p>' + md(p.causa) + '</p>' : '') + '<h4>Qué hacer</h4>' + mini([].concat(p.solucion)) +
             (p.imagen ? '<figure class="figura"><img src="' + p.imagen + '" alt="' + esc(p.titulo) + '" loading="lazy"></figure>' : '') +

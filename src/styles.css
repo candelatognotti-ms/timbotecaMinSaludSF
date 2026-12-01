@@ -744,7 +744,7 @@ body.con-mod main>.aviso--info{border-left-color:var(--mod)}
 .m-pill--naranja{background:var(--naranja)}
 .primera-vez--modulos{margin-top:.4rem}
 .grilla + .primera-vez--modulos{margin-top:1.8rem}
-.m-pill--amarillo{background:#E9A417;color:#4A3200}
+.m-pill--amarillo{background:#E9A417;color:#fff}
 .atajos-caja .atajo{background:#fff;border:1.5px solid #F6CBD7;color:#A3163B;box-shadow:none;transition:background .15s,color .15s,border-color .15s}
 .atajos-caja .atajo:hover{background:var(--magenta);border-color:var(--magenta);color:#fff}
 .portada-caja p+p{margin-top:.6rem}
@@ -772,3 +772,42 @@ body.con-mod main>.aviso--info{border-left-color:var(--mod)}
 .leccion__parte{margin-top:0}
 .primera-caja .aviso--portada{margin:1rem 0 0}
 .leccion[id]{scroll-margin-top:90px}
+.alcance{background:#fff;border:1px solid var(--borde);border-left:5px solid var(--mod,#F2856A);border-radius:var(--radio);box-shadow:0 6px 20px color-mix(in srgb,var(--mod,#F2856A) 18%,transparent);padding:1.2rem 1.35rem 1.3rem;margin:0 0 1.4rem}
+.alcance .primera-vez{margin-bottom:.35rem}
+.alcance__preg{margin:0 0 .9rem;font-size:1.3rem;color:var(--mod-tinta,#A34530)}
+.alcance__ops{display:grid;gap:.7rem}
+.alcance__op{display:grid;grid-template-columns:1fr minmax(15rem,22rem);gap:1rem;align-items:center;background:var(--cf);border:1px solid color-mix(in srgb,var(--c) 30%,#fff);border-left:4px solid var(--c);border-radius:var(--radio-chico);padding:.75rem 1rem}
+@media (max-width:760px){.alcance__op{grid-template-columns:1fr}}
+.alcance__op ul{margin:0;padding-left:1.1rem}
+.alcance__op li{margin:.15rem 0;font-weight:600;color:var(--tinta)}
+.alcance__donde{display:flex;gap:.6rem;align-items:flex-start}
+.alcance__flecha{font-size:1.4rem;line-height:1.2;color:var(--c);font-weight:700}
+.alcance__chip{display:inline-block;padding:.3rem .75rem;border-radius:999px;background:var(--c);color:#fff;font-weight:700;font-size:.85rem}
+.alcance__donde p{margin:.45rem 0 0;font-size:.86rem;font-weight:700;color:var(--ct)}
+.alcance__donde a{color:var(--ct)}
+.alcance__en{display:block;font-size:.78rem;font-weight:700;color:var(--ct);margin-bottom:.2rem;text-transform:uppercase;letter-spacing:.04em}
+.alcance__chip{white-space:nowrap}
+.alcance__flecha{margin-top:.9rem}
+
+.alcance .alcance__chip--link,.alcance .alcance__chip--link:visited{color:#fff;text-decoration:none}.alcance__chip--link:hover{filter:brightness(1.12);text-decoration:underline}
+.alcance__aqui{display:flex;align-items:center;gap:.4rem;margin-top:.55rem;font-size:.86rem;font-weight:700;color:var(--ct)}
+.alcance__aqui svg{flex:none;background:var(--c);color:#fff;border-radius:50%;padding:3px;width:20px;height:20px;box-sizing:border-box}
+body.con-mod main{--violeta:var(--mod-tinta);--violeta-oscuro:var(--mod-tinta);--lavanda:var(--mod-fondo);--lavanda-borde:color-mix(in srgb,var(--mod) 30%,#fff)}
+body.con-mod main .m-comp__ico{background:var(--mod-fondo);color:var(--mod)}
+body.con-mod main .m-comp--ok .m-comp__ico{background:#fff}
+.alcance .m-pill{background:var(--mod,#F2856A)}
+.alcance__chip{background:color-mix(in srgb,var(--c) 90%,#000)}
+body.con-mod .hero h1{background:none;color:var(--mod-tinta);-webkit-text-fill-color:currentColor}
+body.con-mod main .doc__cab,body.con-mod main .doc:nth-child(even) .doc__cab{background:var(--mod)}
+body.con-mod main .doc .boton--prim{background:var(--mod-tinta);border-color:var(--mod-tinta)}
+body.con-mod main .doc{box-shadow:0 6px 20px color-mix(in srgb,var(--mod) 16%,transparent)}
+body.con-mod .nav-tema a:hover,body.con-mod .nav-tema a.activo{background:var(--mod-fondo);color:var(--mod-tinta)}
+body.con-mod .buscador-barra input:focus{border-color:var(--mod);box-shadow:0 0 0 3px var(--mod-fondo)}
+.doc:nth-child(3n+1) .doc__cab{background:#5B3F86}
+.doc:nth-child(3n+2) .doc__cab{background:#86378A}
+.doc:nth-child(3n) .doc__cab{background:#C0286A}
+.doc:nth-child(3n+1) .boton--prim{background:#5B3F86;border-color:#5B3F86}
+.doc:nth-child(3n+2) .boton--prim{background:#86378A;border-color:#86378A}
+.doc:nth-child(3n) .boton--prim{background:#C0286A;border-color:#C0286A}
+body.con-mod main .doc .doc__cab{background:var(--mod)}
+body.con-mod main .doc .boton--prim{background:var(--mod-tinta);border-color:var(--mod-tinta)}

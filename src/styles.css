@@ -864,3 +864,4 @@ body.con-mod .pasos li::before,body.con-mod .m-sep{background:var(--fam,var(--de
 .zona--kit .zona__cab{border-color:#F8DCCD}
 .consulta-pill-sep{margin-top:3rem}
 @media (max-width:640px){.zona__tit{font-size:.92rem;letter-spacing:.03em;line-height:1.35}.zona__sub{font-size:.85rem}}
+.portada-pie{grid-template-columns:1fr}

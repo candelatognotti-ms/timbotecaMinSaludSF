@@ -18,7 +18,7 @@ window.CENTRO = {
   "nombre": "Timboteca",
   "organismo": "Ministerio de Salud",
   "provincia": "Provincia de Santa Fe",
-  "version": "Contenido actualizado: 1 de diciembre de 2026",
+  "version": "Contenido actualizado: 7 de diciembre de 2026",
   "temas": [
     {
       "slug": "introduccion",
@@ -102,17 +102,20 @@ window.CENTRO = {
                 {
                   "icono": "usuario",
                   "titulo": "Usuario",
-                  "x": "El mismo usuario de **Intranet** (CUIL, IUP o correo electrónico)."
+                  "x": "El mismo usuario de **Intranet** (CUIL, IUP o correo electrónico).",
+                  "tono": "fuerte"
                 },
                 {
                   "icono": "reservado",
                   "titulo": "Contraseña",
-                  "x": "La misma contraseña que usás para el **recibo de sueldo**."
+                  "x": "La misma contraseña que usás para el **recibo de sueldo**.",
+                  "tono": "ok"
                 },
                 {
                   "icono": "lapiz",
                   "titulo": "Sin cuenta",
-                  "x": "Si aún no contás con una cuenta, creala con la opción **Crear cuenta**."
+                  "x": "Si aún no contás con una cuenta, creala con la opción **Crear cuenta**.",
+                  "tono": "alerta"
                 }
               ]
             },
@@ -341,7 +344,8 @@ window.CENTRO = {
           "solucion": "Solicitá el alta y los permisos ante la Dirección Provincial de Control de Procesos y Planificación Estratégica, dependiente del Ministerio de Salud de la Provincia de Santa Fe: Juan Malano o Candela Tognotti. Solo con el alta y los permisos asignados se puede gestionar dentro de los módulos.",
           "ok": true
         }
-      ]
+      ],
+      "grupo": "timbo"
     },
     {
       "slug": "expediente-electronico",
@@ -1802,6 +1806,16 @@ window.CENTRO = {
           "causa": "Los expedientes terminados siguen en Gestión hasta que se los mueve.",
           "solucion": "Pasalos a **Guarda temporal**: hacé un pase a la **Mesa de Movimientos** solicitando la guarda temporal. Para seguir el avance de los que están en curso, usá **etiquetas**: te permiten filtrarlos.",
           "leccion": "guarda-temporal"
+        },
+        {
+          "grupo": "Expedientes",
+          "titulo": "TIMBÓ no acepta el PDF que firmé",
+          "causa": "El nombre del archivo tiene caracteres especiales. TIMBÓ no admite nombres de archivo con caracteres especiales.",
+          "solucion": [
+            "Renombrá el archivo usando solo letras (mayúsculas y minúsculas) y espacios, sin números, y volvé a subirlo a TIMBÓ.",
+            "Para evitarlo, nombrá el archivo así desde el principio, antes de cargarlo en el Firmador."
+          ],
+          "ok": true
         }
       ],
       "glosario": [],
@@ -1860,7 +1874,8 @@ window.CENTRO = {
             ]
           }
         ]
-      }
+      },
+      "grupo": "timbo"
     },
     {
       "slug": "documentos-oficiales",
@@ -1929,19 +1944,20 @@ window.CENTRO = {
                             ],
                             [
                               "comunicable",
-                              "Comunicable interno",
-                              "El destinatario podrá visualizar el documento, una vez firmado, en Comunicaciones Oficiales, bandeja **Recibidas**."
+                              "Comunicable",
+                              "El destinatario podrá visualizar el documento, una vez firmado, en Comunicaciones Oficiales."
                             ],
                             [
                               "embeber",
                               "Embeber archivo",
-                              "Incorpora documentos adjuntos dentro del PDF generado, respetando su formato original; solo pueden visualizarse al descargar el archivo y abrirlo con un lector de PDF."
+                              "Incorpora documentos adjuntos dentro del PDF generado, respetando su formato original."
+                            ],
+                            [
+                              "reservado",
+                              "Reservado",
+                              "Solo pueden elaborarlo y visualizarlo los usuarios autorizados."
                             ]
                           ]
-                        },
-                        {
-                          "t": "p",
-                          "x": "Además, un documento puede ser **reservado**: solo puede ser elaborado y visualizado por usuarios autorizados."
                         }
                       ]
                     },
@@ -2044,17 +2060,20 @@ window.CENTRO = {
                     {
                       "titulo": "Enviar a firmar",
                       "x": "Inicia el circuito de firmas establecido.",
-                      "icono": "enviar"
+                      "icono": "enviar",
+                      "tono": "fuerte"
                     },
                     {
                       "titulo": "Enviar a revisar",
                       "x": "A los firmantes designados o a otro usuario de la plataforma.",
-                      "icono": "ojo"
+                      "icono": "ojo",
+                      "tono": "ok"
                     },
                     {
                       "titulo": "Rechazar",
                       "x": "El documento no prospera y debe incorporarse un comentario indicando el motivo del rechazo.",
-                      "icono": "rechazo"
+                      "icono": "rechazo",
+                      "tono": "alerta"
                     }
                   ]
                 },
@@ -2425,7 +2444,8 @@ window.CENTRO = {
           }
         ]
       },
-      "consejo": "Para acceder a este módulo, abrí el menú ( ☰ ) y seleccioná **Documentos Oficiales**. Allí vas a encontrar los siguientes submódulos:"
+      "consejo": "Para acceder a este módulo, abrí el menú ( ☰ ) y seleccioná **Documentos Oficiales**. Allí vas a encontrar los siguientes submódulos:",
+      "grupo": "timbo"
     },
     {
       "slug": "comunicaciones-oficiales",
@@ -2433,7 +2453,7 @@ window.CENTRO = {
       "numero": "",
       "estado": "activo",
       "nombre": "TIMBÓ Comunicaciones Oficiales",
-      "descripcion": "Permite enviar y recibir comunicaciones entre las distintas oficinas de la Administración Pública Provincial incorporadas a TIMBÓ.",
+      "descripcion": "Permite consultar las comunicaciones oficiales que tu oficina recibió y envió.",
       "consejo": "Para acceder a este módulo, abrí el menú ( ☰ ) y seleccioná **Comunicaciones Oficiales**. Allí vas a encontrar los siguientes submódulos:",
       "submodulos": true,
       "actualizado": "Noviembre 2026",
@@ -2465,7 +2485,7 @@ window.CENTRO = {
               "bloques": [
                 {
                   "t": "p",
-                  "x": "Cuando se firma un documento oficial **comunicable interno** dirigido a tu oficina, llega a la bandeja **Recibidas**. Al ingresar a **Internas**, vas a encontrar tres bandejas:"
+                  "x": "Cuando se firma un documento oficial **comunicable** dirigido a tu oficina, llega a la bandeja **Recibidas**. Al ingresar a **Internas**, vas a encontrar tres bandejas:"
                 },
                 {
                   "t": "comparar",
@@ -2473,17 +2493,20 @@ window.CENTRO = {
                     {
                       "titulo": "Recibidas",
                       "x": "Las comunicaciones que recibió tu oficina. Desde el menú de tres puntos ( ⋮ ) podés responder (con un documento oficial), reenviar o previsualizar. Usá el filtro **No leídos** para no perderte ninguna.",
-                      "icono": "comunicable"
+                      "icono": "comunicable",
+                      "tono": "fuerte"
                     },
                     {
                       "titulo": "Enviadas",
                       "x": "Las comunicaciones que enviaste. El color indica si fue leída: verde, por todos los destinatarios; amarillo, por algunos; naranja, por ninguno.",
-                      "icono": "enviar"
+                      "icono": "enviar",
+                      "tono": "ok"
                     },
                     {
                       "titulo": "Eliminadas",
                       "x": "Las comunicaciones que eliminaste. Pueden restaurarse.",
-                      "icono": "rechazo"
+                      "icono": "rechazo",
+                      "tono": "alerta"
                     }
                   ]
                 },
@@ -2519,17 +2542,20 @@ window.CENTRO = {
                     {
                       "titulo": "Enviadas",
                       "x": "Las comunicaciones que enviaste a la ciudadanía.",
-                      "icono": "enviar"
+                      "icono": "enviar",
+                      "tono": "fuerte"
                     },
                     {
                       "titulo": "No entregadas",
                       "x": "Las comunicaciones que no pudieron entregarse al destinatario.",
-                      "icono": "alerta"
+                      "icono": "alerta",
+                      "tono": "alerta"
                     },
                     {
                       "titulo": "Archivadas",
                       "x": "Las comunicaciones que archivaste.",
-                      "icono": "documento"
+                      "icono": "documento",
+                      "tono": "ok"
                     }
                   ]
                 },
@@ -2541,7 +2567,33 @@ window.CENTRO = {
             }
           ]
         }
-      ]
+      ],
+      "alcance": {
+        "etiqueta": "Antes de comenzar",
+        "sub": "",
+        "pregunta": "Las comunicaciones oficiales nacen de los documentos oficiales",
+        "opciones": [
+          {
+            "modulo": "documentos-oficiales",
+            "lista": [
+              "Documento oficial **comunicable interno**: dirigido a agentes de la Administración Pública Provincial"
+            ],
+            "en": "Al firmarse, llega a",
+            "chip": "Comunicaciones internas"
+          },
+          {
+            "modulo": "documentos-oficiales",
+            "lista": [
+              "Documento oficial **comunicable externo**: dirigido a la ciudadanía"
+            ],
+            "en": "Al firmarse, se registra en",
+            "chip": "Comunicaciones externas"
+          }
+        ],
+        "nota": "[¿Cómo genero un documento oficial? Ir a TIMBÓ Documentos Oficiales →](#/t/documentos-oficiales)",
+        "texto": "No se crean desde este módulo: se generan cuando se firma un documento oficial **comunicable** en TIMBÓ Documentos Oficiales."
+      },
+      "grupo": "timbo"
     },
     {
       "slug": "compras",
@@ -3534,7 +3586,8 @@ window.CENTRO = {
           }
         ]
       },
-      "problemasSinGrupos": true
+      "problemasSinGrupos": true,
+      "grupo": "timbo"
     },
     {
       "slug": "atencion-virtual",
@@ -3542,7 +3595,7 @@ window.CENTRO = {
       "numero": 4,
       "estado": "proximo",
       "nombre": "TIMBÓ Atención Virtual",
-      "descripcion": "Trámites que la ciudadanía inicia en línea.",
+      "descripcion": "Cómo la Administración Pública Provincial resuelve desde TIMBÓ los trámites que la ciudadanía inicia en Atención Virtual.",
       "reglas": [],
       "secciones": [
         {
@@ -3706,6 +3759,537 @@ window.CENTRO = {
         "unir": "fusionar vincular",
         "resolucion": "resolucion aar",
         "decreto": "aar resolucion"
+      },
+      "grupo": "timbo"
+    },
+    {
+      "slug": "id-ciudadana",
+      "icono": "🪪",
+      "nombre": "ID Ciudadana",
+      "descripcion": "La llave de acceso a todas las herramientas digitales del Gobierno provincial.",
+      "estado": "activo",
+      "secciones": [
+        {
+          "id": "que-es-id",
+          "titulo": "¿Qué es la ID Ciudadana?",
+          "claves": "id ciudadana identidad digital usuario cuenta llave acceso",
+          "bloques": [
+            {
+              "t": "p",
+              "x": "La **ID Ciudadana** es tu identificación digital como ciudadano de la Provincia de Santa Fe. Con ella te registrás en el sistema de identificación digital y accedés a **TIMBÓ** y a todas las herramientas del **Kit Digital**: Domicilio Digital, Atención Virtual, Firmador Digital Web y App Mi Santa Fe."
+            }
+          ]
+        },
+        {
+          "id": "acceso-id",
+          "titulo": "",
+          "suelta": true,
+          "claves": "portal ciudadano",
+          "bloques": [
+            {
+              "t": "info",
+              "x": "Para acceder, ingresá a [www.santafe.gob.ar/portalciudadano](https://www.santafe.gob.ar/portalciudadano)."
+            }
+          ]
+        },
+        {
+          "id": "crear-id",
+          "titulo": "Crear tu cuenta",
+          "claves": "crear cuenta registrarse arca mi argentina dni cuil frente dorso no soy un robot",
+          "bloques": [
+            {
+              "t": "p",
+              "x": "Ingresá al Portal Ciudadano y hacé clic en **Crear cuenta**. Podés registrarte de tres maneras:"
+            },
+            {
+              "t": "comparar",
+              "x": [
+                {
+                  "titulo": "ARCA",
+                  "x": "Con tu usuario y clave fiscal de ARCA.",
+                  "icono": "usuario",
+                  "tono": "fuerte"
+                },
+                {
+                  "titulo": "Mi Argentina",
+                  "x": "Con tu cuenta de la aplicación Mi Argentina.",
+                  "icono": "usuario",
+                  "tono": "ok"
+                },
+                {
+                  "titulo": "Datos del DNI",
+                  "x": "Con tu CUIL y las imágenes del frente y dorso de tu DNI.",
+                  "icono": "documento"
+                }
+              ]
+            },
+            {
+              "t": "h3",
+              "x": "Si elegís los datos del DNI"
+            },
+            {
+              "t": "pasos",
+              "x": [
+                [
+                  "Ingresá tu **CUIL** y adjuntá las imágenes del **frente** y **dorso** de tu DNI.",
+                  "! Las imágenes deben verse completas y nítidas, sin bordes cortados, sombras ni reflejos."
+                ],
+                "Completá tus datos personales: apellido, nombre, correo electrónico y, si querés, una imagen de perfil.",
+                "Marcá la opción **No soy un robot** y hacé clic en **Finalizar**.",
+                "Verificá que todos los datos sean correctos y aceptá."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "confirmar-id",
+          "titulo": "Confirmar la cuenta",
+          "claves": "confirmar cuenta correo confirmacion spam contraseña generar",
+          "bloques": [
+            {
+              "t": "p",
+              "x": "Para completar el registro, vas a recibir un correo electrónico de confirmación:"
+            },
+            {
+              "t": "pasos",
+              "x": [
+                "Ingresá al correo que declaraste y buscá, en la bandeja principal o en **spam**, el mensaje con el asunto **Solicitud de confirmación de email ciudadana**.",
+                "Abrí el correo y hacé clic en **Confirmar cuenta**.",
+                [
+                  "Generá tu contraseña.",
+                  "! Debe tener entre 8 y 20 caracteres e incluir al menos **dos letras mayúsculas** y **dos números**."
+                ]
+              ]
+            },
+            {
+              "t": "p",
+              "x": "Al finalizar, el sistema te lleva a adherirte a tu **Domicilio Digital**. [Ver cómo adherirte →](#/t/domicilio-digital)"
+            }
+          ]
+        },
+        {
+          "id": "recuperar-id",
+          "titulo": "Recuperar la contraseña",
+          "claves": "olvide contraseña recuperar olvidaste cuil correo llamado telefonico arca mi argentina 0800",
+          "bloques": [
+            {
+              "t": "p",
+              "x": "Al iniciar sesión, hacé clic en **¿Olvidaste tu contraseña?**, ingresá tu **CUIL** y elegí uno de estos métodos:"
+            },
+            {
+              "t": "comparar",
+              "x": [
+                {
+                  "titulo": "Correo electrónico",
+                  "x": "A la dirección declarada en tu perfil.",
+                  "icono": "comunicable",
+                  "tono": "fuerte"
+                },
+                {
+                  "titulo": "Llamado telefónico",
+                  "x": "Al número registrado en tu cuenta.",
+                  "icono": "aviso",
+                  "tono": "ok"
+                },
+                {
+                  "titulo": "ARCA o Mi Argentina",
+                  "x": "Si creaste tu cuenta con alguna de esas opciones.",
+                  "icono": "usuario"
+                }
+              ]
+            },
+            {
+              "t": "info",
+              "x": "Si no podés recuperarla por ninguno de estos medios, comunicate al **0800-770-0801**, de lunes a viernes, de 8 a 18 horas."
+            }
+          ]
+        },
+        {
+          "id": "video",
+          "titulo": "Video",
+          "claves": "video tutorial kit digital",
+          "bloques": [
+            {
+              "t": "video",
+              "titulo": "Cómo crear tu ID Ciudadana y adherirte al Domicilio Digital",
+              "url": "https://youtu.be/8ba14toewQ8"
+            }
+          ]
+        }
+      ],
+      "grupo": "kit",
+      "sinonimos": {
+        "mandar": "pase enviar",
+        "derivar": "pase",
+        "remitir": "pase",
+        "girar": "pase",
+        "crear": "abrir nuevo",
+        "iniciar": "abrir nuevo",
+        "empezar": "abrir nuevo",
+        "adjuntar": "subir archivo",
+        "cargar": "subir incorporar",
+        "agregar": "incorporar vincular",
+        "borrar": "subsanar eliminar",
+        "eliminar": "subsanar",
+        "corregir": "subsanar",
+        "error": "subsanar problema",
+        "clave": "contraseña",
+        "password": "contraseña",
+        "entrar": "ingresar",
+        "loguear": "ingresar",
+        "nota": "documento oficial",
+        "informe": "documento oficial",
+        "memo": "documento oficial",
+        "encontrar": "buscar",
+        "ubicar": "buscar",
+        "donde": "buscar consulta",
+        "ciudadano": "atencion virtual",
+        "vecino": "atencion virtual",
+        "paciente": "atencion virtual",
+        "archivar": "archivo guarda",
+        "esperar": "guarda temporal",
+        "unir": "fusionar vincular",
+        "resolucion": "resolucion aar",
+        "decreto": "aar resolucion"
+      },
+      "glosario": [],
+      "tipo": "pagina",
+      "etiqueta": "Kit Digital",
+      "sinIndice": true
+    },
+    {
+      "slug": "domicilio-digital",
+      "icono": "📬",
+      "nombre": "Domicilio Digital",
+      "descripcion": "La bandeja electrónica donde recibís las notificaciones del Estado.",
+      "estado": "activo",
+      "secciones": [
+        {
+          "id": "que-es-dd",
+          "titulo": "¿Qué es el Domicilio Digital?",
+          "claves": "domicilio digital notificaciones bandeja estado correo cortesia",
+          "bloques": [
+            {
+              "t": "p",
+              "x": "El **Domicilio Digital** es la bandeja electrónica donde se reciben las notificaciones del Estado. Está vinculado al correo electrónico registrado en tu **ID Ciudadana**, donde también recibís un correo de cortesía cada vez que tenés una notificación nueva."
+            },
+            {
+              "t": "info",
+              "x": "Para adherirte, primero necesitás tener tu ID Ciudadana. [Ver cómo crearla →](#/t/id-ciudadana)"
+            }
+          ]
+        },
+        {
+          "id": "adherir-dd",
+          "titulo": "Adherirte al Domicilio Digital",
+          "claves": "adherir adhesion terminos condiciones",
+          "bloques": [
+            {
+              "t": "p",
+              "x": "Una vez que finalizás el registro de tu ID Ciudadana, el sistema te lleva a una nueva pestaña:"
+            },
+            {
+              "t": "pasos",
+              "x": [
+                "Aceptá los **términos y condiciones**.",
+                "Hacé clic en **Adherir**."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "consultar-dd",
+          "titulo": "Consultar tus notificaciones",
+          "claves": "consultar ver notificaciones portal ciudadano",
+          "bloques": [
+            {
+              "t": "pasos",
+              "x": [
+                "Ingresá a [www.santafe.gob.ar/portalciudadano](https://www.santafe.gob.ar/portalciudadano) con tu ID Ciudadana.",
+                "Seleccioná la opción **Domicilio Digital**."
+              ]
+            },
+            {
+              "t": "p",
+              "x": "Desde el Portal Ciudadano también accedés a tus trámites, servicios e información, como tus documentos e impuestos."
+            }
+          ]
+        },
+        {
+          "id": "video",
+          "titulo": "Video",
+          "claves": "video tutorial kit digital",
+          "bloques": [
+            {
+              "t": "video",
+              "titulo": "Cómo crear tu ID Ciudadana y adherirte al Domicilio Digital",
+              "url": "https://youtu.be/8ba14toewQ8"
+            }
+          ]
+        }
+      ],
+      "grupo": "kit",
+      "sinonimos": {
+        "mandar": "pase enviar",
+        "derivar": "pase",
+        "remitir": "pase",
+        "girar": "pase",
+        "crear": "abrir nuevo",
+        "iniciar": "abrir nuevo",
+        "empezar": "abrir nuevo",
+        "adjuntar": "subir archivo",
+        "cargar": "subir incorporar",
+        "agregar": "incorporar vincular",
+        "borrar": "subsanar eliminar",
+        "eliminar": "subsanar",
+        "corregir": "subsanar",
+        "error": "subsanar problema",
+        "clave": "contraseña",
+        "password": "contraseña",
+        "entrar": "ingresar",
+        "loguear": "ingresar",
+        "nota": "documento oficial",
+        "informe": "documento oficial",
+        "memo": "documento oficial",
+        "encontrar": "buscar",
+        "ubicar": "buscar",
+        "donde": "buscar consulta",
+        "ciudadano": "atencion virtual",
+        "vecino": "atencion virtual",
+        "paciente": "atencion virtual",
+        "archivar": "archivo guarda",
+        "esperar": "guarda temporal",
+        "unir": "fusionar vincular",
+        "resolucion": "resolucion aar",
+        "decreto": "aar resolucion"
+      },
+      "glosario": [],
+      "tipo": "pagina",
+      "etiqueta": "Kit Digital",
+      "sinIndice": true
+    },
+    {
+      "slug": "atencion-virtual-kit",
+      "icono": "🖥️",
+      "nombre": "Atención Virtual",
+      "descripcion": "Realizá gestiones en línea desde el portal de Gestiones Ciudadanas.",
+      "estado": "activo",
+      "secciones": [
+        {
+          "id": "que-es-avk",
+          "titulo": "¿Qué es Atención Virtual?",
+          "claves": "atencion virtual gestiones ciudadanas tramites en linea online",
+          "bloques": [
+            {
+              "t": "p",
+              "x": "**Atención Virtual** te permite iniciar y seguir tus gestiones con la Provincia en línea, también desde el celular."
+            }
+          ]
+        },
+        {
+          "id": "acceso-avk",
+          "titulo": "¿Cómo accedo?",
+          "claves": "portal gestiones ciudadanas",
+          "bloques": [
+            {
+              "t": "p",
+              "x": "Necesitás tu **ID Ciudadana**. Podés entrar de dos maneras:"
+            },
+            {
+              "t": "opciones",
+              "separador": "o",
+              "x": [
+                {
+                  "titulo": "Desde el portal de Gestiones Ciudadanas",
+                  "icono": "consulta",
+                  "bloques": [
+                    {
+                      "t": "p",
+                      "x": "Ingresá a [www.santafe.gob.ar/gestionesciudadanas](https://www.santafe.gob.ar/gestionesciudadanas). Ahí están publicadas todas las gestiones que se pueden hacer en forma digital en la Provincia. Cuando encuentres la que necesitás, hacé clic en **Iniciar gestión online**: te lleva a Atención Virtual, donde ingresás con tu usuario y contraseña de ID Ciudadana."
+                    },
+                    {
+                      "t": "p",
+                      "x": "Podés buscar la gestión por su nombre en el buscador, entre las **más visitadas** o explorando las categorías temáticas. Al hacer clic, vas a ver toda la información: requisitos, paso a paso, costos, modalidades de pago, lugares de realización y trámites relacionados."
+                    }
+                  ]
+                },
+                {
+                  "titulo": "Directo a Atención Virtual",
+                  "icono": "enlace",
+                  "bloques": [
+                    {
+                      "t": "p",
+                      "x": "Ingresá a [atencionvirtual.santafe.gob.ar](https://sso.santafe.gov.ar/service-auth/login?service=https%3A%2F%2Fatencionvirtual.santafe.gob.ar%2Fauth-cas-av) con tu usuario y contraseña de ID Ciudadana, si ya sabés qué gestión vas a iniciar o querés seguir tus trámites."
+                    },
+                    {
+                      "t": "p",
+                      "x": "Podés buscar la gestión por su nombre en el buscador, ingresando a **Nuevo trámite**."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "iniciar-avk",
+          "titulo": "Iniciar la gestión",
+          "claves": "iniciar gestion online tramite formulario requeridos nota solicitud enviar",
+          "bloques": [
+            {
+              "t": "pasos",
+              "x": [
+                "Corroborá que sea la gestión que querés iniciar, aceptá los términos y condiciones y hacé clic en **Iniciar trámite**.",
+                "Completá el **formulario de Atención Virtual** con tus datos y hacé clic en **Guardar**.",
+                [
+                  "Cargá la documentación y la **nota de solicitud** del trámite.",
+                  "* Los documentos obligatorios están identificados como **Requeridos**.",
+                  "* Si lo necesitás, podés adjuntar archivos complementarios y dejar un mensaje."
+                ],
+                "Hacé clic en **Enviar**."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "seguir-avk",
+          "titulo": "Seguir tus trámites",
+          "claves": "en proceso necesita informacion completar finalizados expedientes ver conversacion historial documentos cancelar",
+          "bloques": [
+            {
+              "t": "p",
+              "x": "Tus trámites se ordenan en estas pestañas:"
+            },
+            {
+              "t": "comparar",
+              "x": [
+                {
+                  "titulo": "En proceso",
+                  "x": "Los trámites que estás realizando. Desde el menú de tres puntos ( ⋮ ) podés **ver la conversación**, **ver el historial**, **ver los documentos** o **cancelar el trámite**.",
+                  "icono": "reloj",
+                  "tono": "fuerte"
+                },
+                {
+                  "titulo": "Necesita información",
+                  "x": "Con el botón **Completar**, el sistema te indica qué información o documentación falta. Cargala, dejá un mensaje y enviala.",
+                  "icono": "alerta",
+                  "tono": "alerta"
+                },
+                {
+                  "titulo": "Finalizados",
+                  "x": "Los trámites listos. En ⋮ → **Ver conversación** podés visualizar y descargar el PDF del trámite.",
+                  "icono": "check",
+                  "tono": "ok"
+                },
+                {
+                  "titulo": "Expedientes",
+                  "x": "Solo los trámites que iniciaste y que tienen número de expediente.",
+                  "icono": "documento"
+                }
+              ]
+            },
+            {
+              "t": "info",
+              "x": "Todos los movimientos de tu trámite se notifican por correo electrónico."
+            }
+          ]
+        },
+        {
+          "id": "expediente-avk",
+          "titulo": "Enviar documentación a un expediente",
+          "claves": "expediente subir nuevo archivo documentos pendientes enviar documentos previsualizar descargar",
+          "bloques": [
+            {
+              "t": "pasos",
+              "x": [
+                "En la pestaña **Expedientes**, abrí el menú de tres puntos ( ⋮ ) y seleccioná **Ingresar al expediente**. Ahí podés previsualizar, descargar o ver el detalle de los documentos incorporados.",
+                "Hacé clic en [[Acciones → Subir nuevo archivo]] y adjuntá el documento, de ser posible en formato **PDF**.",
+                "El archivo aparece en **Documentos pendientes**, donde podés previsualizarlo o eliminarlo.",
+                "Hacé clic en **Enviar documentos** y confirmá la acción."
+              ]
+            },
+            {
+              "t": "p",
+              "x": "Cuando el operador de la Administración ingrese al expediente, va a revisar los documentos enviados para incorporarlos."
+            }
+          ]
+        },
+        {
+          "id": "video",
+          "titulo": "Video",
+          "claves": "video tutorial kit digital",
+          "bloques": [
+            {
+              "t": "video",
+              "titulo": "Cómo realizar una gestión en Atención Virtual",
+              "url": "https://youtu.be/n0qxSRoAFaM"
+            }
+          ]
+        }
+      ],
+      "grupo": "kit",
+      "sinonimos": {
+        "mandar": "pase enviar",
+        "derivar": "pase",
+        "remitir": "pase",
+        "girar": "pase",
+        "crear": "abrir nuevo",
+        "iniciar": "abrir nuevo",
+        "empezar": "abrir nuevo",
+        "adjuntar": "subir archivo",
+        "cargar": "subir incorporar",
+        "agregar": "incorporar vincular",
+        "borrar": "subsanar eliminar",
+        "eliminar": "subsanar",
+        "corregir": "subsanar",
+        "error": "subsanar problema",
+        "clave": "contraseña",
+        "password": "contraseña",
+        "entrar": "ingresar",
+        "loguear": "ingresar",
+        "nota": "documento oficial",
+        "informe": "documento oficial",
+        "memo": "documento oficial",
+        "encontrar": "buscar",
+        "ubicar": "buscar",
+        "donde": "buscar consulta",
+        "ciudadano": "atencion virtual",
+        "vecino": "atencion virtual",
+        "paciente": "atencion virtual",
+        "archivar": "archivo guarda",
+        "esperar": "guarda temporal",
+        "unir": "fusionar vincular",
+        "resolucion": "resolucion aar",
+        "decreto": "aar resolucion"
+      },
+      "glosario": [],
+      "tipo": "pagina",
+      "etiqueta": "Kit Digital",
+      "sinIndice": true,
+      "alcance": {
+        "etiqueta": "Antes de comenzar",
+        "sub": "Hay algo que tenés que saber",
+        "pregunta": "¿Desde qué lado necesitás conocer Atención Virtual?",
+        "opciones": [
+          {
+            "modulo": "atencion-virtual-kit",
+            "lista": [
+              "Como **ciudadano/a**: iniciar y seguir tus gestiones en línea con la Provincia"
+            ],
+            "en": "Lo encontrás en",
+            "chip": "Atención Virtual",
+            "aqui": "Estás en el lugar correcto"
+          },
+          {
+            "modulo": "atencion-virtual",
+            "lista": [
+              "Como **agente de la Administración Pública Provincial**: resolver desde TIMBÓ los trámites que inicia la ciudadanía"
+            ],
+            "en": "Lo encontrás en",
+            "chip": "TIMBÓ Atención Virtual",
+            "nota": "Próximamente."
+          }
+        ]
       }
     },
     {
@@ -3714,7 +4298,7 @@ window.CENTRO = {
       "numero": 6,
       "estado": "activo",
       "tipo": "pagina",
-      "etiqueta": "Plataforma externa a TIMBÓ",
+      "etiqueta": "Kit Digital",
       "nombre": "Firmador Digital Web",
       "descripcion": "Podés subir y compartir documentos para que vos y otras personas los firmen electrónicamente.",
       "actualizado": "Noviembre 2026",
@@ -3771,7 +4355,7 @@ window.CENTRO = {
               "x": [
                 {
                   "titulo": "Firma electrónica",
-                  "x": "Es la de uso diario. En TIMBÓ se realiza con tu propio usuario: si el documento que incorporás no tiene firma electrónica, el sistema te pide que lo firmes. Fuera de TIMBÓ, podés firmar con el Firmador Digital Web, al que se accede con tu ID Ciudadana.",
+                  "x": "Es la de uso diario. En TIMBÓ firmás con tu usuario; fuera de TIMBÓ, con el Firmador Digital Web.",
                   "icono": "usuario"
                 },
                 {
@@ -3786,14 +4370,15 @@ window.CENTRO = {
         },
         {
           "id": "paso-1",
-          "titulo": "Acceso a la plataforma",
+          "titulo": "",
           "claves": "acceso ingresar firmador id ciudadana bandeja de documentos santafe.gob.ar/firma firmador digital web firmar",
           "bloques": [
             {
-              "t": "p",
-              "x": "Para comenzar, ingresá a [www.santafe.gob.ar/firma](https://www.santafe.gob.ar/firma) e iniciá sesión con tu **ID Ciudadana**."
+              "t": "info",
+              "x": "Para acceder, ingresá a [www.santafe.gob.ar/firma](https://www.santafe.gob.ar/firma) e iniciá sesión con tu **ID Ciudadana**."
             }
-          ]
+          ],
+          "suelta": true
         },
         {
           "id": "gestiones",
@@ -3807,7 +4392,8 @@ window.CENTRO = {
                 "firmador-validacion"
               ]
             }
-          ]
+          ],
+          "suelta": true
         },
         {
           "id": "video-firmador",
@@ -3825,28 +4411,132 @@ window.CENTRO = {
       ],
       "externo": true,
       "glosario": [],
-      "problemas": [
+      "problemas": [],
+      "sinIndice": true,
+      "sinTarjetaProblemas": true,
+      "grupo": "kit"
+    },
+    {
+      "slug": "app-mi-santa-fe",
+      "icono": "📱",
+      "nombre": "App Mi Santa Fe",
+      "descripcion": "La aplicación que reúne documentos, trámites y servicios públicos en un solo lugar.",
+      "estado": "activo",
+      "secciones": [
         {
-          "grupo": "Firmador Digital Web",
-          "titulo": "TIMBÓ no acepta el PDF que firmé",
-          "causa": "El nombre del archivo tiene caracteres especiales. TIMBÓ no admite nombres de archivo con caracteres especiales.",
-          "solucion": [
-            "Renombrá el archivo usando solo letras (mayúsculas y minúsculas) y espacios, sin números, y volvé a subirlo a TIMBÓ.",
-            "Para evitarlo, nombrá el archivo así desde el principio, antes de cargarlo en el Firmador."
-          ],
-          "ok": true
+          "id": "que-es-app",
+          "titulo": "¿Qué es Mi Santa Fe?",
+          "claves": "app mi santa fe aplicacion celular documentos tramites servicios",
+          "bloques": [
+            {
+              "t": "p",
+              "x": "**Mi Santa Fe** es la aplicación de la Provincia que reúne documentos, trámites y servicios públicos en un solo lugar, desde tu celular."
+            }
+          ]
+        },
+        {
+          "id": "empezar-app",
+          "titulo": "Cómo empezar",
+          "claves": "descargar play store app store iniciar sesion",
+          "bloques": [
+            {
+              "t": "pasos",
+              "x": [
+                "Descargala desde **Play Store** o **App Store**.",
+                "Iniciá sesión con tu usuario de **ID Ciudadana**."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gestiones-app",
+          "titulo": "Gestiones frecuentes",
+          "claves": "gestiones frecuentes documentos domicilio digital impuestos",
+          "bloques": [
+            {
+              "t": "p",
+              "x": "En la pantalla principal, la sección **Gestiones frecuentes** te da acceso rápido a:"
+            },
+            {
+              "t": "lista",
+              "x": [
+                "Tus documentos.",
+                "Tu Domicilio Digital.",
+                "Impuestos.",
+                "Gestiones Ciudadanas.",
+                "Beneficios.",
+                "Educación.",
+                "Más aplicaciones."
+              ]
+            },
+            {
+              "t": "info",
+              "x": "La aplicación sigue incorporando nuevas funcionalidades."
+            }
+          ]
+        },
+        {
+          "id": "video",
+          "titulo": "Video",
+          "claves": "video tutorial kit digital",
+          "bloques": [
+            {
+              "t": "video",
+              "titulo": "Conocé la App Mi Santa Fe",
+              "url": "https://www.youtube.com/shorts/voiH8BWmB5I"
+            }
+          ]
         }
-      ]
+      ],
+      "grupo": "kit",
+      "sinonimos": {
+        "mandar": "pase enviar",
+        "derivar": "pase",
+        "remitir": "pase",
+        "girar": "pase",
+        "crear": "abrir nuevo",
+        "iniciar": "abrir nuevo",
+        "empezar": "abrir nuevo",
+        "adjuntar": "subir archivo",
+        "cargar": "subir incorporar",
+        "agregar": "incorporar vincular",
+        "borrar": "subsanar eliminar",
+        "eliminar": "subsanar",
+        "corregir": "subsanar",
+        "error": "subsanar problema",
+        "clave": "contraseña",
+        "password": "contraseña",
+        "entrar": "ingresar",
+        "loguear": "ingresar",
+        "nota": "documento oficial",
+        "informe": "documento oficial",
+        "memo": "documento oficial",
+        "encontrar": "buscar",
+        "ubicar": "buscar",
+        "donde": "buscar consulta",
+        "ciudadano": "atencion virtual",
+        "vecino": "atencion virtual",
+        "paciente": "atencion virtual",
+        "archivar": "archivo guarda",
+        "esperar": "guarda temporal",
+        "unir": "fusionar vincular",
+        "resolucion": "resolucion aar",
+        "decreto": "aar resolucion"
+      },
+      "glosario": [],
+      "tipo": "pagina",
+      "etiqueta": "Kit Digital",
+      "sinIndice": true
     },
     {
       "slug": "firmador-gestion",
       "icono": "📝",
-      "nombre": "Gestioná la firma de un documento",
+      "nombre": "Firmar un documento",
       "descripcion": "Cargá un documento, firmalo o compartilo con otros firmantes y descargalo una vez firmado.",
       "secciones": [
         {
           "id": "inicio-gestion",
-          "titulo": "",
+          "titulo": "Paso 1: Ingreso a la Bandeja de documentos",
           "claves": "bandeja de documentos firmador",
           "bloques": [
             {
@@ -3864,7 +4554,7 @@ window.CENTRO = {
         },
         {
           "id": "carga",
-          "titulo": "Paso 1: Carga de un documento nuevo",
+          "titulo": "Paso 2: Carga de un documento nuevo",
           "claves": "cargar subir documento nuevo pdf nombre caracteres especiales tipo descripcion firmador digital web firmar firmar pdf fuera de timbo",
           "bloques": [
             {
@@ -3877,8 +4567,20 @@ window.CENTRO = {
                 "Hacé clic en [[Nuevo → Subir]].",
                 [
                   "Adjuntá el archivo en formato **PDF**.",
-                  "! **Importante:** el nombre del archivo no debe contener caracteres especiales. Únicamente se admiten letras (mayúsculas y minúsculas) y espacios, sin números, ya que si el documento debe subirse posteriormente a TIMBÓ, el sistema no admite nombres de archivos con caracteres especiales."
-                ],
+                  "! **Importante:** el nombre del archivo debe tener solo letras y espacios, sin números ni caracteres especiales. Si no, después TIMBÓ no lo acepta."
+                ]
+              ]
+            },
+            {
+              "t": "imagen",
+              "src": "assets/firmador-carga-1.webp",
+              "alt": "Ventana Nuevo archivo del Firmador Digital Web con el botón Subir",
+              "x": "Hacé clic en **Nuevo** y subí el archivo PDF."
+            },
+            {
+              "t": "pasos",
+              "inicio": 3,
+              "x": [
                 "Seleccioná el tipo de documento.",
                 "Completá su descripción.",
                 "Presioná **Guardar**."
@@ -3886,15 +4588,15 @@ window.CENTRO = {
             },
             {
               "t": "imagen",
-              "src": "assets/firmador-carga.webp",
-              "alt": "Carga de un documento nuevo en el Firmador Digital Web",
-              "x": "Primero hacé clic en **Nuevo** y subí el PDF; después elegí el tipo de documento, completá la descripción y hacé clic en **Guardar**."
+              "src": "assets/firmador-carga-2.webp",
+              "alt": "Ventana Nuevo archivo con el tipo de documento y la descripción completos",
+              "x": "Elegí el tipo de documento, completá la descripción y hacé clic en **Guardar**."
             }
           ]
         },
         {
           "id": "firma",
-          "titulo": "Paso 2: Firma del documento",
+          "titulo": "Paso 3: Firma del documento",
           "claves": "firmar firma propia conjunta compartir firmantes cuil 17 notificacion correo firmador digital web firmar firmar pdf fuera de timbo",
           "bloques": [
             {
@@ -3908,11 +4610,14 @@ window.CENTRO = {
                   "titulo": "Firma propia",
                   "bloques": [
                     {
-                      "t": "pasos",
-                      "x": [
-                        "Ingresá al menú **Acciones** y seleccioná **Firma electrónica**.",
-                        "El documento queda firmado."
-                      ]
+                      "t": "p",
+                      "x": "Ingresá al menú **Acciones** y seleccioná **Firma electrónica**."
+                    },
+                    {
+                      "t": "imagen",
+                      "src": "assets/firmador-firma-propia.webp",
+                      "alt": "Menú Acciones con la opción Firma electrónica",
+                      "x": "Menú **Acciones** → **Firma electrónica**."
                     }
                   ],
                   "icono": "usuario"
@@ -3930,32 +4635,21 @@ window.CENTRO = {
                         "Repetí este procedimiento con cada persona que deba intervenir en la firma.",
                         "Presioná **Guardar**."
                       ]
+                    },
+                    {
+                      "t": "info",
+                      "x": "Cada firmante recibe una notificación de firma pendiente en el correo electrónico asociado a su ID Ciudadana. Se admiten hasta 17 firmantes por documento."
                     }
                   ],
                   "icono": "conjunta"
                 }
               ]
-            },
-            {
-              "t": "imagen",
-              "src": "assets/firmador-firma-propia.webp",
-              "alt": "Menú Acciones con la opción Firma electrónica",
-              "x": "Firma propia: menú **Acciones** → **Firma electrónica**.",
-              "ancho": "34rem"
-            },
-            {
-              "t": "aviso",
-              "x": "**Límite del sistema:** hasta 17 firmantes por documento (cantidad máxima que admite una hoja)."
-            },
-            {
-              "t": "p",
-              "x": "Una vez compartido el documento, cada firmante recibirá una notificación de firma pendiente en el correo electrónico asociado a su cuenta de ID Ciudadana."
             }
           ]
         },
         {
           "id": "descarga",
-          "titulo": "Paso 3: Descarga del documento firmado",
+          "titulo": "Paso 4: Descarga del documento firmado",
           "claves": "descargar documento firmado ver acciones firmas firmador digital web firmar",
           "bloques": [
             {
@@ -4040,12 +4734,13 @@ window.CENTRO = {
         "resolucion": "resolucion aar",
         "decreto": "aar resolucion"
       },
-      "glosario": []
+      "glosario": [],
+      "sinIndice": true
     },
     {
       "slug": "firmador-validacion",
       "icono": "✅",
-      "nombre": "Validación de firmas",
+      "nombre": "Validar una firma",
       "descripcion": "Comprobá la autenticidad de un documento firmado electrónicamente, sin importar por qué vía lo recibiste.",
       "secciones": [
         {
@@ -4110,7 +4805,8 @@ window.CENTRO = {
         "resolucion": "resolucion aar",
         "decreto": "aar resolucion"
       },
-      "glosario": []
+      "glosario": [],
+      "sinIndice": true
     },
     {
       "slug": "normativas",
@@ -4118,7 +4814,7 @@ window.CENTRO = {
       "numero": "",
       "estado": "activo",
       "tipo": "pagina",
-      "etiqueta": "Otras herramientas",
+      "etiqueta": "Material de consulta",
       "nombre": "Normativas asociadas",
       "descripcion": "Circulares de la Unidad de Gestión TIMBÓ, leyes y decretos que regulan la gestión digital en la Provincia de Santa Fe.",
       "actualizado": "noviembre 2026",
@@ -4375,7 +5071,8 @@ window.CENTRO = {
       ],
       "glosario": [],
       "externo": true,
-      "destacado": true
+      "destacado": true,
+      "grupo": "consulta"
     },
     {
       "slug": "glosario",
@@ -4410,6 +5107,11 @@ window.CENTRO = {
           "ID Ciudadana",
           "Es el atributo esencial que permite identificar unívocamente a una persona humana en el mundo digital. Se constituye a través de credenciales digitales, conformadas por el número de usuario (CUIL) y una contraseña, otorgadas a la persona humana para acceder a las plataformas provinciales en el mundo digital, tras haber validado biométricamente su identidad. La ID Ciudadana es el equivalente al documento de identidad en el mundo físico y es única para todo el ecosistema digital de la provincia de Santa Fe.",
           "Expediente Electrónico"
+        ],
+        [
+          "Domicilio Digital",
+          "Es un atributo vinculado inescindiblemente a la ID Ciudadana de una persona humana, que consiste en una bandeja de notificaciones electrónicas donde se reciben las notificaciones del Estado (Circular N.º 6/2026).",
+          "Kit Digital"
         ],
         [
           "Archivo",
@@ -4538,7 +5240,8 @@ window.CENTRO = {
         "significado",
         "termino",
         "que es"
-      ]
+      ],
+      "grupo": "consulta"
     }
   ],
   "vigencia": "noviembre de 2026",
@@ -4596,12 +5299,12 @@ window.CENTRO = {
     ],
     "novedades": [
       [
-        "01/12/2026",
-        "TIMBÓ Compras: nuevas secciones de procedimiento de publicación y de carga de decisorios en el SIN."
+        "07/12/2026",
+        "Se incorporó el **Kit Digital**, la caja de herramientas digitales de la Provincia de Santa Fe."
       ],
       [
         "30/11/2026",
-        "Se incorporó el módulo TIMBÓ Compras."
+        "Se incorporó el módulo **TIMBÓ Compras**."
       ],
       [
         "30/11/2026",

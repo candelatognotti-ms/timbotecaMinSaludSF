@@ -193,14 +193,19 @@
   // ------------------------------------------------------------ vistas
   // Color de identidad de cada módulo (gama de la Provincia: violeta → magenta → naranja → amarillo)
   var COLOR_MODULO = {
-    'introduccion': ['#5B3F86', '#F2EEF8', '#3F2B5E'],
-    'expediente-electronico': ['#86378A', '#F6EDF6', '#5E2361'],
-    'documentos-oficiales': ['#C0286A', '#FBEDF3', '#8A1B4B'],
-    'comunicaciones-oficiales': ['#E62555', '#FDEDF1', '#A3163B'],
-    'compras': ['#F2856A', '#FFF2EE', '#A34530'],
-    'atencion-virtual': ['#F08C24', '#FEF4E8', '#9C5410'],
-    'firmador-digital': ['#E9A417', '#FDF7E6', '#7A5306']
+    'introduccion': ['#4A3275', '#F1EFF4', '#382658'],
+    'expediente-electronico': ['#69388B', '#F3EFF6', '#4C2864'],
+    'documentos-oficiales': ['#8B3584', '#F6EFF5', '#64265F'],
+    'comunicaciones-oficiales': ['#AC4A7D', '#F8F1F5', '#753255'],
+    'compras': ['#C34873', '#FAF0F4', '#883250'],
+    'atencion-virtual': ['#D9637A', '#FCF3F4', '#873D4C'],
+    'id-ciudadana': ['#E85E4C', '#FDF2F1', '#8B382E'],
+    'domicilio-digital': ['#EE7A4F', '#FEF4F1', '#8A472E'],
+    'atencion-virtual-kit': ['#F2924A', '#FEF6F1', '#834F28'],
+    'firmador-digital': ['#EA8A2E', '#FDF6EE', '#7E4B19'],
+    'app-mi-santa-fe': ['#E5A13C', '#FDF7EF', '#72501E']
   };
+  var DEGRADE_FAMILIA = { timbo: 'linear-gradient(135deg,#4A3275,#AC4A7D,#D9637A)', kit: 'linear-gradient(135deg,#E85E4C,#EE7A4F,#E5A13C)' };
   function colorModulo(t) { if (!t) return null; return COLOR_MODULO[t.padre || t.slug] || null; }
   function estiloModulo(t) { var c = colorModulo(t); return c ? ' style="--mod:' + c[0] + ';--mod-fondo:' + c[1] + ';--mod-tinta:' + c[2] + '"' : ''; }
 
@@ -217,13 +222,17 @@
       }
   function vInicio() {
     pintarNav(null);
+    var de = function (g) { return C.temas.filter(function (t) { return !t.padre && t.grupo === g; }).map(tarjetaInicio).join(''); };
     return '<div class="hero hero--portada"><div class="hero__eyebrow">Ministerio de Salud</div>' +
       '<h1>Timboteca</h1>' +
       '<p>Información, guías breves, tutoriales y videos sobre los sistemas digitales de la Provincia de Santa Fe.</p></div>' +
       portadaArriba() +
       '<div class="primera-vez primera-vez--modulos"><span class="m-pill m-pill--naranja">Módulos de TIMBÓ</span><em>Elegí el módulo sobre el cual necesitás trabajar</em></div>' +
-      '<div class="grilla">' + C.temas.filter(function (t) { return !t.padre && !t.externo && !t.complementario; }).concat(C.temas.filter(function (t) { return t.complementario; })).map(tarjetaInicio).join('') + '</div>' +
-      grupoInicio('Otras herramientas', function (t) { return t.externo; }) +
+      '<div class="grilla">' + de('timbo') + '</div>' +
+      '<div class="primera-vez primera-vez--modulos"><span class="m-pill m-pill--amarillo">Kit Digital</span><em>La caja de herramientas digitales de la Provincia de Santa Fe</em></div>' +
+      '<div class="grilla">' + de('kit') + '</div>' +
+      '<div class="primera-vez primera-vez--modulos"><span class="m-pill">Material de consulta</span><em>Normativa y términos clave</em></div>' +
+      '<div class="grilla">' + de('consulta') + '</div>' +
       portadaAbajo();
   }
 
@@ -256,10 +265,7 @@
     var ls = lecciones(t);
     return migas([['inicio', '#/'], [t.nombre]]) +
       '<div class="hero"><div class="hero__eyebrow">' + t.icono + ' Módulo</div><h1>' + esc(t.nombre) + '</h1><p>' + esc(t.descripcion) + '</p></div>' +
-      (t.alcance ? '<section class="alcance"><div class="primera-vez"><span class="m-pill m-pill--naranja">' + esc(t.alcance.etiqueta) + '</span><em>' + esc(t.alcance.sub) + '</em></div><h2 class="alcance__preg">' + esc(t.alcance.pregunta) + '</h2><div class="alcance__ops">' + t.alcance.opciones.map(function (o) {
-        var c = COLOR_MODULO[o.modulo];
-        return '<div class="alcance__op" style="--c:' + c[0] + ';--cf:' + c[1] + ';--ct:' + c[2] + '"><div class="alcance__que"><ul>' + o.lista.map(function (i) { return '<li>' + md(i) + '</li>'; }).join('') + '</ul></div><div class="alcance__donde"><span class="alcance__flecha">→</span><div><span class="alcance__en">Se tramita en</span>' + (o.enlace ? '<a class="alcance__chip alcance__chip--link" href="' + o.enlace + '">' + esc(o.chip) + ' →</a>' : '<span class="alcance__chip">' + esc(o.chip) + '</span>') + (o.aqui ? '<span class="alcance__aqui"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>' + esc(o.aqui) + '</span>' : '') + (o.nota ? '<p>' + md(o.nota) + '</p>' : '') + '</div></div></div>';
-      }).join('') + '</div></section>' : '') +
+      alcanceHtml(t) +
       (t.consejo ? '<div class="aviso aviso--info">' + t.consejo.split('\n\n').map(function (x, i) { return '<p style="margin:' + (i ? '.6rem' : '0') + ' 0 0">' + md(x) + '</p>'; }).join('') + '</div>' : '') +
       (t.aviso ? '<div class="aviso">' + md(t.aviso) + '</div>' : '') +
       ls.filter(function (x) { return x.l.enPortada; }).map(function (x) {
@@ -339,8 +345,8 @@
           f.datos.map(function (d) { return '<p><b>' + esc(d[0]) + ':</b> ' + md(d[1]) + '</p>'; }).join('') + '</div></div>';
       }).join('') + '</div>';
       case 'etiqueta': return '<div class="m-etiqueta m-etiqueta--' + (b.color || 'violeta') + '"><span class="m-pill">' + esc(b.x) + '</span>' + (b.pregunta ? '<em>' + esc(b.pregunta) + '</em>' : '') + '<span class="m-etiqueta__linea"></span></div>';
-      case 'comparar': return '<div class="m-comparar' + (b.vs ? ' m-comparar--sep' : '') + '" data-n="' + b.x.length + '">' + b.x.map(function (c, n) {
-        return (b.vs && n ? '<div class="m-sep" aria-hidden="true">' + esc(b.vs === true ? 'vs' : b.vs) + '</div>' : '') + '<div class="m-comp' + (c.tono ? ' m-comp--' + c.tono : '') + '"><div class="m-comp__cab">' + (c.icono ? '<span class="m-comp__ico">' + (ICONOS[c.icono] || '') + '</span>' : '') + '<b>' + esc(c.titulo) + '</b></div>' +
+      case 'comparar': var sinTonos = !b.vs && b.x.length >= 3 && !b.x.some(function (c) { return c.tono; }); return '<div class="m-comparar' + (b.vs ? ' m-comparar--sep' : '') + '" data-n="' + b.x.length + '">' + b.x.map(function (c, n) { var autoTono = sinTonos ? ['fuerte', 'ok', ''][n % 3] : '';
+        return (b.vs && n ? '<div class="m-sep" aria-hidden="true">' + esc(b.vs === true ? 'vs' : b.vs) + '</div>' : '') + '<div class="m-comp' + ((c.tono || autoTono) ? ' m-comp--' + (c.tono || autoTono) : '') + '"><div class="m-comp__cab">' + (c.icono ? '<span class="m-comp__ico">' + (ICONOS[c.icono] || '') + '</span>' : '') + '<b>' + esc(c.titulo) + '</b></div>' +
           (c.x ? '<p>' + md(c.x) + '</p>' : '') + (c.lista ? '<ul>' + c.lista.map(function (i) { return '<li>' + md(i) + '</li>'; }).join('') + '</ul>' : '') + (c.nota ? '<p class="m-comp__nota">' + md(c.nota) + '</p>' : '') + '</div>';
       }).join('') + '</div>';
       case 'linea': return '<ol class="m-linea">' + b.x.map(function (p, n) {
@@ -407,7 +413,7 @@
           '<span class="video-partes">' + b.partes.map(function (x, n) { return '<button type="button" class="video-parte' + (n ? '' : ' activo') + '" data-parte="' + n + '">Parte ' + (n + 1) + '</button>'; }).join('') + '</span></figcaption></figure>';
         if (b.archivo) return '<figure class="video-local"><video controls preload="metadata" playsinline' + (b.imagen ? ' poster="' + b.imagen + '"' : '') + ' src="' + esc(b.archivo) + '"></video>' +
           '<figcaption><span class="video-card__titulo">' + esc(b.titulo) + '</span>' + (b.desc ? '<span class="video-card__meta">' + esc(b.desc) + '</span>' : '') + '</figcaption></figure>';
-        var ytid = !b.imagen && b.url && (String(b.url).match(/(?:youtu\.be\/|[?&]v=)([\w-]{11})/) || [])[1];
+        var ytid = !b.imagen && b.url && (String(b.url).match(/(?:youtu\.be\/|[?&]v=|shorts\/)([\w-]{11})/) || [])[1];
         if (b.imagen || ytid) return '<a class="video-preview' + (ytid ? ' video-preview--yt' : '') + '" href="' + esc(b.url) + '" target="_blank" rel="noopener">' +
           '<img src="' + (b.imagen || 'https://i.ytimg.com/vi/' + ytid + '/hqdefault.jpg') + '" alt="Vista previa del video: ' + esc(b.titulo) + '"><span class="video-preview__play" aria-hidden="true"></span>' +
           '<span class="video-preview__pie"><span class="video-card__titulo">' + esc(b.titulo) + '</span><span class="video-card__meta">Se abre en YouTube</span></span></a>';
@@ -435,12 +441,17 @@
     }
   }
 
+  function alcanceHtml(t) { return (t.alcance ? '<section class="alcance"><div class="primera-vez"><span class="m-pill m-pill--naranja">' + esc(t.alcance.etiqueta) + '</span>' + (t.alcance.sub ? '<em>' + esc(t.alcance.sub) + '</em>' : '') + '</div><h2 class="alcance__preg">' + esc(t.alcance.pregunta) + '</h2>' + (t.alcance.texto ? '<p class="alcance__texto">' + md(t.alcance.texto) + '</p>' : '') + '<div class="alcance__ops">' + t.alcance.opciones.map(function (o) {
+        var c = COLOR_MODULO[o.modulo];
+        return '<div class="alcance__op" style="--c:' + c[0] + ';--cf:' + c[1] + ';--ct:' + c[2] + '"><div class="alcance__que">' + (o.lista.length === 1 ? '<p>' + md(o.lista[0]) + '</p>' : '<ul>' + o.lista.map(function (i) { return '<li>' + md(i) + '</li>'; }).join('') + '</ul>') + '</div><div class="alcance__donde"><span class="alcance__flecha">→</span><div><span class="alcance__en">' + esc(o.en || 'Se tramita en') + '</span>' + (o.enlace ? '<a class="alcance__chip alcance__chip--link" href="' + o.enlace + '">' + esc(o.chip) + ' →</a>' : '<span class="alcance__chip">' + esc(o.chip) + '</span>') + (o.aqui ? '<span class="alcance__aqui"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>' + esc(o.aqui) + '</span>' : '') + (o.nota ? '<p>' + md(o.nota) + '</p>' : '') + '</div></div></div>';
+      }).join('') + '</div>' + (t.alcance.nota ? '<p class="alcance__nota">' + md(t.alcance.nota) + '</p>' : '') + '</section>' : ''); }
   function vPagina(t) {
     pintarNav(null);
     var padre = t.padre && tema(t.padre);
     return migas(padre ? [[padre.nombre, '#/t/' + padre.slug], [t.nombre]] : [['inicio', '#/'], [t.nombre]]) +
       '<div class="hero"><div class="hero__eyebrow">' + t.icono + ' ' + esc(t.etiqueta || 'Módulo') + '</div><h1>' + esc(t.nombre) + '</h1><p>' + esc(t.descripcion) + '</p></div>' +
-      (t.secciones.some(function (s) { return s.icono; })
+      alcanceHtml(t) +
+      (t.sinIndice ? '' : t.secciones.some(function (s) { return s.icono; })
         ? '<nav class="mapa" aria-label="Contenido de la página">' + t.secciones.filter(function (s) { return s.titulo; }).map(function (s) {
           return '<a href="#/t/' + t.slug + '/s/' + s.id + '"><span class="mapa__icono">' + (s.icono || '') + '</span><span>' + esc(s.corto || s.titulo) + '</span></a>';
         }).join('') + '</nav>'
@@ -448,9 +459,11 @@
         return '<a href="#/t/' + t.slug + '/s/' + s.id + '">' + esc(s.titulo) + '</a>';
       }).join('') + '</nav>') +
       t.secciones.map(function (s) {
-        return '<section class="leccion seccion-pagina" id="sec-' + s.id + '">' + (s.titulo ? '<h2>' + (s.icono ? '<span class="h2-icono">' + s.icono + '</span>' : '') + esc(s.titulo) + '</h2>' : '') + s.bloques.map(bloque).join('') + '</section>';
+        var tarjetaProb = (t.problemasAntes === s.id && t.problemas && t.problemas.length) ? '<div class="grilla" style="margin:0 0 1.5rem"><a class="tarjeta" href="#/t/' + t.slug + '/problemas"><div class="tarjeta__icono">!</div><h3>Problemas frecuentes</h3><p>Situaciones habituales y cómo resolverlas.</p></a></div>' : '';
+        if (s.suelta) { var hs = s.bloques.map(bloque).join(''); if (s.conProblemas && t.problemas && t.problemas.length) hs = hs.replace(/<\/div>\s*$/, '<a class="tarjeta" href="#/t/' + t.slug + '/problemas"><div class="tarjeta__icono">!</div><h3>Problemas frecuentes</h3><p>Situaciones habituales y cómo resolverlas.</p></a></div>'); return tarjetaProb + '<div class="seccion-suelta" id="sec-' + s.id + '">' + hs + '</div>'; }
+        return tarjetaProb + '<section class="leccion seccion-pagina" id="sec-' + s.id + '">' + (s.titulo ? '<h2>' + (s.icono ? '<span class="h2-icono">' + s.icono + '</span>' : '') + esc(s.titulo) + '</h2>' : '') + s.bloques.map(bloque).join('') + '</section>';
       }).join('') +
-      (t.problemas && t.problemas.length ? '<div class="grilla" style="margin-top:2rem"><a class="tarjeta" href="#/t/' + t.slug + '/problemas"><div class="tarjeta__icono">!</div><h3>Problemas frecuentes</h3><p>Situaciones habituales y cómo resolverlas.</p></a></div>' : '') +
+      (t.problemas && t.problemas.length && !t.sinTarjetaProblemas && !t.problemasAntes && !t.secciones.some(function (x) { return x.conProblemas; }) ? '<div class="grilla" style="margin-top:2rem"><a class="tarjeta" href="#/t/' + t.slug + '/problemas"><div class="tarjeta__icono">!</div><h3>Problemas frecuentes</h3><p>Situaciones habituales y cómo resolverlas.</p></a></div>' : '') +
       '';
   }
 
@@ -515,7 +528,7 @@
     pintarNav(null);
     var orden = t.glosario.slice().sort(function (a, b) { return normalizar(a[0]).localeCompare(normalizar(b[0])); });
     return migas([['inicio', '#/'], ['Glosario']]) +
-      '<div class="hero"><div class="hero__eyebrow">' + t.icono + ' Otras herramientas</div><h1>Glosario</h1><p>' + esc(t.descripcion) + '</p></div>' +
+      '<div class="hero"><div class="hero__eyebrow">' + t.icono + ' Material de consulta</div><h1>Glosario</h1><p>' + esc(t.descripcion) + '</p></div>' +
       '<section class="leccion seccion-pagina glosario-modulo"><div class="grilla">' +
       orden.map(function (g) { return '<div class="termino"><h3>' + esc(g[0]) + '</h3><p>' + esc(g[1]) + '</p></div>'; }).join('') + '</div></section>';
   }
@@ -725,13 +738,13 @@
     if (cmod) {
       var raiz = temaActual.padre ? tema(temaActual.padre) || temaActual : temaActual;
       document.body.classList.add('con-mod');
-      document.body.style.setProperty('--mod', cmod[0]); document.body.style.setProperty('--mod-fondo', cmod[1]); document.body.style.setProperty('--mod-tinta', cmod[2]);
+      document.body.style.setProperty('--mod', cmod[0]); document.body.style.setProperty('--mod-fondo', cmod[1]); document.body.style.setProperty('--mod-tinta', cmod[2]); document.body.style.setProperty('--fam', DEGRADE_FAMILIA[raiz.grupo] || 'linear-gradient(135deg,' + cmod[2] + ',' + cmod[0] + ')');
       var chip = '<div class="estas-en"><span class="estas-en__ico" aria-hidden="true">' + (raiz.icono || '') + '</span>Estás en: <b>' + esc(raiz.nombre) + '</b></div>';
       var mv = html.match(/^\s*(<a class="volver"[\s\S]*?<\/a>)/);
       html = '<div class="nav-modulo">' + (mv ? mv[1] : '<span></span>') + chip + '</div>' + (mv ? html.slice(mv[0].length) : html);
     } else {
       document.body.classList.remove('con-mod');
-      ['--mod', '--mod-fondo', '--mod-tinta'].forEach(function (k) { document.body.style.removeProperty(k); });
+      ['--mod', '--mod-fondo', '--mod-tinta', '--fam'].forEach(function (k) { document.body.style.removeProperty(k); });
     }
     if (params.desde === 'inicio') html = html.replace(/<a class="volver" href="[^"]*">([\s\S]*?)<\/a>/, '<a class="volver" href="#/"><span class="volver__flecha" aria-hidden="true"></span>Volver al inicio</a>');
     vista.innerHTML = html + franjaOpinion();

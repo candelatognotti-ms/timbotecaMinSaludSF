@@ -688,27 +688,12 @@
   var temaActual = null;
   // ------------------------------------------------------------ franja de opinión (Google Form)
   var FORM_OPINION = 'https://docs.google.com/forms/d/e/1FAIpQLScXmqjsPCQj6j39IvSCOXR6B3dqrhmHVn-Oj5MhiSCehIAbzQ/viewform';
-  var FORM_MODULO = {
-    'introduccion': 'Introducción', 'expediente-electronico': 'TIMBÓ Expediente Electrónico', 'documentos-oficiales': 'TIMBÓ Documentos Oficiales',
-    'comunicaciones-oficiales': 'TIMBÓ Comunicaciones Oficiales', 'compras': 'TIMBÓ Compras', 'firmador-digital': 'Firmador Digital Web',
-    'normativas': 'Normativas asociadas', 'glosario': 'Glosario'
-  };
   function franjaOpinion() {
     return '<aside class="opinion" aria-label="Opinión sobre la Timboteca"><div class="opinion__txt"><b>¿Te sirvió la Timboteca?</b>' +
-      '<span>Contanos tu opinión para seguir mejorándola. Es anónima.</span></div>' +
+      '<span>Contanos tu opinión para seguir mejorándola. Si preferís, es anónima.</span></div>' +
       '<a class="opinion__btn" id="opinion-link" href="' + FORM_OPINION + '" target="_blank" rel="noopener">Dejar mi opinión →</a></aside>';
   }
-  function completarOpinion() {
-    var a = document.getElementById('opinion-link'); if (!a) return;
-    var q = ['usp=pp_url'];
-    if (temaActual) {
-      var raiz = temaActual.padre ? tema(temaActual.padre) || temaActual : temaActual;
-      if (FORM_MODULO[raiz.slug]) q.push('entry.1478296984=' + encodeURIComponent(FORM_MODULO[raiz.slug]));
-      var h1 = vista.querySelector('h1'), guia = h1 ? h1.textContent.trim() : '';
-      if (guia && guia !== raiz.nombre) q.push('entry.1178245042=' + encodeURIComponent(guia));
-    }
-    a.href = FORM_OPINION + '?' + q.join('&');
-  }
+  function completarOpinion() {}
 
   function router() {
     var hash = location.hash.replace(/^#\/?/, '');

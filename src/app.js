@@ -223,16 +223,21 @@
   function vInicio() {
     pintarNav(null);
     var de = function (g) { return C.temas.filter(function (t) { return !t.padre && t.grupo === g; }).map(tarjetaInicio).join(''); };
+    var icoApp = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg>';
+    var icoCiu = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.4 2.7-5.6 6-5.6s6 2.2 6 5.6"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.6c3 .1 5.5 2 5.5 5.4"/></svg>';
+    var cab = function (ico, tit, sub) { return '<div class="zona__cab"><span class="zona__ico">' + ico + '</span><div><h2 class="zona__tit">' + tit + '</h2><p class="zona__sub">' + sub + '</p></div></div>'; };
     return '<div class="hero hero--portada"><div class="hero__eyebrow">Ministerio de Salud</div>' +
       '<h1>Timboteca</h1>' +
       '<p>Información, guías breves, tutoriales y videos sobre los sistemas digitales de la Provincia de Santa Fe.</p></div>' +
+      '<section class="zona zona--app">' + cab(icoApp, 'Para agentes de la Administración Pública Provincial', 'Todo lo que necesitás para trabajar en TIMBÓ.') +
       portadaArriba() +
-      '<div class="primera-vez primera-vez--modulos"><span class="m-pill m-pill--naranja">Módulos de TIMBÓ</span><em>Elegí el módulo sobre el cual necesitás trabajar</em></div>' +
-      '<div class="grilla">' + de('timbo') + '</div>' +
-      '<div class="primera-vez primera-vez--modulos"><span class="m-pill m-pill--amarillo">Kit Digital</span><em>La caja de herramientas digitales de la Provincia de Santa Fe</em></div>' +
-      '<div class="grilla">' + de('kit') + '</div>' +
-      '<div class="primera-vez primera-vez--modulos"><span class="m-pill">Material de consulta</span><em>Normativa y términos clave</em></div>' +
-      '<div class="grilla">' + de('consulta') + '</div>' +
+      '<div class="primera-vez primera-vez--modulos"><span class="m-pill m-pill--timbo">Módulos de TIMBÓ</span><em>Elegí el módulo sobre el cual necesitás trabajar</em></div>' +
+      '<div class="grilla">' + de('timbo') + '</div></section>' +
+      '<section class="zona zona--kit">' + cab(icoCiu, 'Para toda la ciudadanía', 'No hace falta trabajar en la Administración Pública: cualquier ciudadano puede usarlas con su ID Ciudadana.') +
+      '<div class="primera-vez primera-vez--modulos"><span class="m-pill m-pill--naranja">Kit Digital</span><em>La caja de herramientas digitales de la Provincia de Santa Fe</em></div>' +
+      '<div class="grilla">' + de('kit') + '</div></section>' +
+      '<div class="primera-vez primera-vez--modulos consulta-pill-sep"><span class="m-pill m-pill--consulta">Material de consulta</span><em>Normativa y términos clave</em></div>' +
+      '<div class="consulta-franja">' + C.temas.filter(function (t) { return !t.padre && t.grupo === 'consulta'; }).map(function (t) { return '<a class="consulta-item" href="#/t/' + t.slug + '"><span class="consulta-item__ico">' + t.icono + '</span><span><b>' + esc(t.nombre) + '</b><span>' + esc(t.descripcion) + '</span></span><span class="consulta-item__fl" aria-hidden="true">→</span></a>'; }).join('') + '</div>' +
       portadaAbajo();
   }
 
@@ -549,7 +554,7 @@
         return '<a class="resultado" href="' + r.e.url + '"><div class="resultado__tipo">' + r.e.tipo + ' · ' + esc(r.e.tema.nombre) + '</div>' +
           '<div class="resultado__titulo">' + resaltar(r.e.titulo, q) + '</div><div class="resultado__extracto">' + resaltar(plano(r.e.extracto), q) + '</div></a>';
       }).join('') + '</div>'
-        : '<div class="aviso aviso--info">Sin resultados. Probá con otras palabras. Si es una consulta puntual, comunicate con la <b>Dirección Provincial de Control de Procesos y Planificación Estratégica</b>, dependiente del Ministerio de Salud de la Provincia de Santa Fe: Juan Malano o Candela Tognotti.</div>');
+        : '<div class="aviso aviso--info">Sin resultados. Probá con otras palabras. Si es una consulta puntual, comunicate con la <b>Dirección Provincial de Control de Procesos y Planificación Estratégica</b> del Ministerio de Salud de la Provincia de Santa Fe: Juan Malano o Candela Tognotti.</div>');
   }
 
   function v404() {
@@ -755,7 +760,7 @@
   var fab = document.getElementById('asistente-fab'), panel = document.getElementById('asistente');
   var msgs = document.getElementById('asistente-mensajes'), form = document.getElementById('asistente-form'), input = document.getElementById('asistente-input');
   var saludado = false;
-  var CONTACTO_SIN_RESPUESTA = 'No encontré una respuesta para eso en la Timboteca. Probá con otras palabras o, si es una consulta puntual, comunicate con la <b>Dirección Provincial de Control de Procesos y Planificación Estratégica</b>, dependiente del Ministerio de Salud de la Provincia de Santa Fe: Juan Malano o Candela Tognotti.';
+  var CONTACTO_SIN_RESPUESTA = 'No encontré una respuesta para eso en la Timboteca. Probá con otras palabras o, si es una consulta puntual, comunicate con la <b>Dirección Provincial de Control de Procesos y Planificación Estratégica</b> del Ministerio de Salud de la Provincia de Santa Fe: Juan Malano o Candela Tognotti.';
   function burbuja(html, quien) {
     var d = document.createElement('div'); d.className = 'msg msg--' + quien; d.innerHTML = html; msgs.appendChild(d); msgs.scrollTop = msgs.scrollHeight; return d;
   }
@@ -777,7 +782,7 @@
     var t = temaActual || C.temas.filter(function (x) { return x.estado === 'activo'; })[0];
     var nq = normalizar(q);
     if (/\b(permiso|permisos|alta|altas|baja|bajas)\b/.test(nq) && /\b(usuario|usuarios|timbo|cuenta|modulo|modulos|rol|roles|oficina)\b/.test(nq) && !/articulo|bienes|servicio|cabys/.test(nq)) {
-      burbuja('Las solicitudes de <b>altas, bajas y permisos</b> de TIMBÓ se recepcionan ante la <b>Dirección Provincial de Control de Procesos y Planificación Estratégica</b>, dependiente del Ministerio de Salud de la Provincia de Santa Fe: Juan Malano o Candela Tognotti.', 'bot');
+      burbuja('Las solicitudes de <b>altas, bajas y permisos</b> de TIMBÓ se recepcionan ante la <b>Dirección Provincial de Control de Procesos y Planificación Estratégica</b> del Ministerio de Salud de la Provincia de Santa Fe: Juan Malano o Candela Tognotti.', 'bot');
       return;
     }
     var rs = buscar(q, temaActual);
@@ -809,7 +814,14 @@
   document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && panel.classList.contains('abierto')) cerrar(); });
 
   // ------------------------------------------------------------ inicio
-  document.getElementById('pie').innerHTML = esc(C.organismo + ' · ' + C.provincia + ' · ' + C.version) +
+  function versionActual() {
+    var MESES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+    var nov = (C.portada && C.portada.novedades) || [], mejor = null;
+    nov.forEach(function (n) { var m = /^(\d{2})\/(\d{2})\/(\d{4})$/.exec(n[0]); if (m) { var k = m[3] + m[2] + m[1]; if (!mejor || k > mejor.k) mejor = { k: k, mes: +m[2], anio: m[3] }; } });
+    var base = C.version.split(' · ')[0];
+    return mejor ? base + ' · Contenido actualizado: ' + MESES[mejor.mes - 1] + ' de ' + mejor.anio : C.version;
+  }
+  document.getElementById('pie').innerHTML = esc(C.organismo + ' · ' + C.provincia + ' · ' + versionActual()) +
     '<br>Material de apoyo. Ante diferencias, prevalece la normativa vigente y las indicaciones del área responsable.';
   construirIndice();
   window.addEventListener('hashchange', router);

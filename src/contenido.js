@@ -123,7 +123,7 @@ window.CENTRO = {
               "t": "aviso",
               "x": [
                 "**Importante:** previamente, el usuario debe estar asignado a una oficina y contar con los permisos correspondientes. De lo contrario, no podrá visualizar los módulos habilitados.",
-                "Las solicitudes de **altas, bajas y permisos** se recepcionan ante la Dirección Provincial de Control de Procesos y Planificación Estratégica, dependiente del Ministerio de Salud de la Provincia de Santa Fe: Juan Malano o Candela Tognotti."
+                "Las solicitudes de **altas, bajas y permisos** se recepcionan ante la Dirección Provincial de Control de Procesos y Planificación Estratégica del Ministerio de Salud de la Provincia de Santa Fe: Juan Malano o Candela Tognotti."
               ]
             }
           ]
@@ -341,7 +341,7 @@ window.CENTRO = {
           "grupo": "Ingreso",
           "titulo": "El menú aparece vacío o con pocas opciones",
           "causa": "El usuario no está asignado a una oficina o no tiene los permisos correspondientes.",
-          "solucion": "Solicitá el alta y los permisos ante la Dirección Provincial de Control de Procesos y Planificación Estratégica, dependiente del Ministerio de Salud de la Provincia de Santa Fe: Juan Malano o Candela Tognotti. Solo con el alta y los permisos asignados se puede gestionar dentro de los módulos.",
+          "solucion": "Solicitá el alta y los permisos ante la Dirección Provincial de Control de Procesos y Planificación Estratégica del Ministerio de Salud de la Provincia de Santa Fe: Juan Malano o Candela Tognotti. Solo con el alta y los permisos asignados se puede gestionar dentro de los módulos.",
           "ok": true
         }
       ],
@@ -2677,7 +2677,7 @@ window.CENTRO = {
                 {
                   "t": "reglas",
                   "x": [
-                    "**Recordá:** el alta en TIMBÓ, la asignación a una oficina y los roles de TIMBÓ Compras se solicitan ante la Dirección Provincial de Control de Procesos y Planificación Estratégica, dependiente del Ministerio de Salud de la Provincia de Santa Fe: Juan Malano o Candela Tognotti."
+                    "**Recordá:** el alta en TIMBÓ, la asignación a una oficina y los roles de TIMBÓ Compras se solicitan ante la Dirección Provincial de Control de Procesos y Planificación Estratégica del Ministerio de Salud de la Provincia de Santa Fe: Juan Malano o Candela Tognotti."
                   ]
                 },
                 {
@@ -3310,21 +3310,21 @@ window.CENTRO = {
           "grupo": "Accesos",
           "titulo": "No veo el módulo Licitaciones y Concursos",
           "causa": "El módulo requiere la habilitación de permisos y roles específicos de TIMBÓ Compras.",
-          "solucion": "Solicitá el alta de los permisos y roles correspondientes a la Dirección Provincial de Control de Procesos y Planificación Estratégica, dependiente del Ministerio de Salud de la Provincia de Santa Fe (Juan Malano y Candela Tognotti).",
+          "solucion": "Solicitá el alta de los permisos y roles correspondientes a la Dirección Provincial de Control de Procesos y Planificación Estratégica del Ministerio de Salud de la Provincia de Santa Fe (Juan Malano y Candela Tognotti).",
           "ok": true
         },
         {
           "grupo": "Accesos",
           "titulo": "Tengo el rol de Supervisor pero no puedo aprobar pliegos",
           "causa": "La persona con el rol de Supervisor no pertenece a la oficina seleccionada como Jurisdicción Contratante, que suele ser la oficina de compras del efector.",
-          "solucion": "Comunicate con la Dirección Provincial de Control de Procesos y Planificación Estratégica, dependiente del Ministerio de Salud de la Provincia de Santa Fe (Juan Malano y Candela Tognotti) para revisar la asignación del rol y de la oficina.",
+          "solucion": "Comunicate con la Dirección Provincial de Control de Procesos y Planificación Estratégica del Ministerio de Salud de la Provincia de Santa Fe (Juan Malano y Candela Tognotti) para revisar la asignación del rol y de la oficina.",
           "ok": true
         },
         {
           "grupo": "Accesos",
           "titulo": "Aparece un error al intentar aprobar el pliego",
           "causa": "La oficina seleccionada como Jurisdicción Contratante, que suele ser la oficina de compras del efector, no tiene código identificador. Desde la actualización del 21/09/2026, TIMBÓ exige ese código para iniciar licitaciones.",
-          "solucion": "Verificá que tu oficina de compras tenga creado el código identificador. De lo contrario, solicitá su creación a la Dirección Provincial de Control de Procesos y Planificación Estratégica, dependiente del Ministerio de Salud de la Provincia de Santa Fe (Juan Malano y Candela Tognotti).",
+          "solucion": "Verificá que tu oficina de compras tenga creado el código identificador. De lo contrario, solicitá su creación a la Dirección Provincial de Control de Procesos y Planificación Estratégica del Ministerio de Salud de la Provincia de Santa Fe (Juan Malano y Candela Tognotti).",
           "ok": true
         },
         {
@@ -3445,7 +3445,7 @@ window.CENTRO = {
         {
           "titulo": "Dejé sin efecto un proceso por error",
           "causa": "La baja de un proceso no puede revertirse desde la plataforma.",
-          "solucion": "Comunicate con la Dirección Provincial de Control de Procesos y Planificación Estratégica, dependiente del Ministerio de Salud de la Provincia de Santa Fe (Juan Malano y Candela Tognotti) para que se analice el caso.",
+          "solucion": "Comunicate con la Dirección Provincial de Control de Procesos y Planificación Estratégica del Ministerio de Salud de la Provincia de Santa Fe (Juan Malano y Candela Tognotti) para que se analice el caso.",
           "grupo": "Gestión",
           "ok": true
         },
@@ -3487,7 +3487,7 @@ window.CENTRO = {
         {
           "titulo": "La apertura quedó en estado \"Realizar apertura (AM)\" y figura que la tiene el Órgano Rector",
           "causa": "\"AM\" significa *Apertura Manual*. Aparece cuando la apertura automática falló.",
-          "solucion": "Comunicate con la Dirección Provincial de Control de Procesos y Planificación Estratégica, dependiente del Ministerio de Salud de la Provincia de Santa Fe (Juan Malano y Candela Tognotti)."
+          "solucion": "Comunicate con la Dirección Provincial de Control de Procesos y Planificación Estratégica del Ministerio de Salud de la Provincia de Santa Fe (Juan Malano y Candela Tognotti)."
         },
         {
           "titulo": "No sé cuándo puedo emitir la orden de provisión",
@@ -3502,12 +3502,12 @@ window.CENTRO = {
         {
           "titulo": "No puedo cargar ítems en los formularios del pliego",
           "causa": "Puede deberse a una caída de SIPAF, que afecta indirectamente al módulo.",
-          "solucion": "Comunicate con la Dirección Provincial de Control de Procesos y Planificación Estratégica, dependiente del Ministerio de Salud de la Provincia de Santa Fe (Juan Malano y Candela Tognotti) para que se reporte la incidencia."
+          "solucion": "Comunicate con la Dirección Provincial de Control de Procesos y Planificación Estratégica del Ministerio de Salud de la Provincia de Santa Fe (Juan Malano y Candela Tognotti) para que se reporte la incidencia."
         },
         {
           "titulo": "El proveedor tiene problemas para cotizar",
           "causa": "Los inconvenientes de los proveedores al cotizar los atiende Innovación Pública, no la oficina de compras.",
-          "solucion": "Solicitá el contacto de Innovación Pública a la Dirección Provincial de Control de Procesos y Planificación Estratégica, dependiente del Ministerio de Salud de la Provincia de Santa Fe (Juan Malano y Candela Tognotti) y compartilo con el proveedor."
+          "solucion": "Solicitá el contacto de Innovación Pública a la Dirección Provincial de Control de Procesos y Planificación Estratégica del Ministerio de Salud de la Provincia de Santa Fe (Juan Malano y Candela Tognotti) y compartilo con el proveedor."
         }
       ],
       "glosario": [],
@@ -5083,7 +5083,7 @@ window.CENTRO = {
       "externo": true,
       "destacado": true,
       "nombre": "Glosario",
-      "descripcion": "Consultá los términos clave de TIMBÓ.",
+      "descripcion": "Consultá los términos clave de TIMBÓ y del Kit Digital.",
       "actualizado": "noviembre 2026",
       "secciones": [],
       "problemas": [],
@@ -5311,8 +5311,8 @@ window.CENTRO = {
         "Nueva guía: incorporar formularios PDF editables."
       ]
     ],
-    "contacto": "Si tenés alguna consulta o sugerencia, estamos a disposición. Podés comunicarte con la **Dirección Provincial de Control de Procesos y Planificación Estratégica**, dependiente del Ministerio de Salud de la Provincia de Santa Fe: Juan Malano y Candela Tognotti.",
-    "antesDeEmpezar": "**Recordá:** antes de comenzar a gestionar en TIMBÓ, tenés que contar con el **alta de usuario**, estar asignado a una **oficina** y tener los **roles y permisos** correspondientes. Para solicitarlos, comunicate con la Dirección Provincial de Control de Procesos y Planificación Estratégica, dependiente del Ministerio de Salud de la Provincia de Santa Fe: Juan Malano o Candela Tognotti."
+    "contacto": "Si tenés alguna consulta o sugerencia, estamos a disposición. Podés comunicarte con la **Dirección Provincial de Control de Procesos y Planificación Estratégica** del Ministerio de Salud de la Provincia de Santa Fe: Juan Malano y Candela Tognotti.",
+    "antesDeEmpezar": "**Recordá:** para gestionar en TIMBÓ necesitás **alta de usuario**, **oficina asignada** y **permisos**. Solicitalos a la Dirección Provincial de Control de Procesos y Planificación Estratégica del Ministerio de Salud de la Provincia de Santa Fe: Juan Malano o Candela Tognotti."
   },
   "publica": true
 };

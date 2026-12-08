@@ -818,6 +818,7 @@
     var MESES = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
     var nov = (C.portada && C.portada.novedades) || [], mejor = null;
     nov.forEach(function (n) { var m = /^(\d{2})\/(\d{2})\/(\d{4})$/.exec(n[0]); if (m) { var k = m[3] + m[2] + m[1]; if (!mejor || k > mejor.k) mejor = { k: k, mes: +m[2], anio: m[3] }; } });
+    if (/actualizado: \d+ de /.test(C.version)) return C.version;
     var base = C.version.split(' · ')[0];
     return mejor ? base + ' · Contenido actualizado: ' + MESES[mejor.mes - 1] + ' de ' + mejor.anio : C.version;
   }

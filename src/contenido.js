@@ -18,7 +18,7 @@ window.CENTRO = {
   "nombre": "Timboteca",
   "organismo": "Ministerio de Salud",
   "provincia": "Provincia de Santa Fe",
-  "version": "Contenido actualizado: 7 de diciembre de 2026",
+  "version": "Contenido actualizado: 9 de diciembre de 2026",
   "temas": [
     {
       "slug": "introduccion",

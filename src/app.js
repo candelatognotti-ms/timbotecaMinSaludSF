@@ -746,7 +746,8 @@
     activarPortadas();
     completarOpinion();
     if (!/problemas\/\d|\/s\/|\/l\/[\w-]+\/[\w-]+/.test(hash)) window.scrollTo(0, 0);
-    document.title = (vista.querySelector('h1') ? vista.querySelector('h1').textContent + ' — ' : '') + 'Timboteca — Ministerio de Salud';
+    var _h1 = vista.querySelector('h1'), _t = _h1 ? _h1.textContent.trim() : '';
+    document.title = (_t && _t !== 'Timboteca' ? _t + ' — ' : '') + 'Timboteca — Ministerio de Salud';
   }
 
   // ------------------------------------------------------------ buscador de la barra

@@ -18,7 +18,7 @@ window.CENTRO = {
   "nombre": "Timboteca",
   "organismo": "Ministerio de Salud",
   "provincia": "Provincia de Santa Fe",
-  "version": "Contenido actualizado: 9 de diciembre de 2026",
+  "version": "Contenido actualizado: 18 de diciembre de 2026",
   "temas": [
     {
       "slug": "introduccion",
@@ -2906,24 +2906,610 @@ window.CENTRO = {
           "nombre": "Escuelita de Compras",
           "icono": "🎓",
           "descripcion": "Tipos de trámite, montos y encuadre de cada compra.",
-          "proximo": true,
-          "lecciones": []
-        },
-        {
-          "slug": "compra-directa",
-          "nombre": "Compra directa por monto menor al tope",
-          "icono": "🧾",
-          "descripcion": "Paso a paso para gestionarla en TIMBÓ, articulada con DIAGNOSE.",
-          "proximo": true,
-          "lecciones": []
+          "lecciones": [
+            {
+              "slug": "que-procedimiento",
+              "titulo": "¿Qué procedimiento me corresponde?",
+              "pregunta": "¿Cómo sé qué procedimiento de compra tengo que usar?",
+              "nivel": "basico",
+              "min": 3,
+              "claves": "que procedimiento corresponde encuadre elegir tipo de tramite compra licitacion gestion directa emergencia monto causal",
+              "bloques": [
+                {
+                  "t": "p",
+                  "x": "Para encuadrar una compra respondé estas tres preguntas **en orden**. La primera respuesta que coincida te indica el procedimiento."
+                },
+                {
+                  "t": "decision",
+                  "pregunta": "**1.** ¿La compra se encuadra en la **emergencia declarada**?",
+                  "x": [
+                    [
+                      "Sí",
+                      "Corresponde el **régimen de emergencia** (Leyes N.º 14.237 y 14.241): licitación acelerada o, si no es posible, contratación directa. Ver [Régimen de emergencia](#/t/compras/l/regimen-emergencia)."
+                    ],
+                    [
+                      "No",
+                      "Seguí con la pregunta 2."
+                    ]
+                  ]
+                },
+                {
+                  "t": "decision",
+                  "pregunta": "**2.** ¿Se configura una **causal de excepción** del art. 116 inc. c?",
+                  "x": [
+                    [
+                      "Sí",
+                      "Corresponde una **gestión directa** por esa causal, sin importar el monto: urgencia, licitación desierta o fracasada, especialización, exclusividad, organismos oficiales, reparación con desarme o compra in situ. Ver [Gestiones directas](#/t/compras/l/gestiones-directas)."
+                    ],
+                    [
+                      "No",
+                      "El procedimiento se define por el **monto**. Seguí con la pregunta 3."
+                    ]
+                  ]
+                },
+                {
+                  "t": "decision",
+                  "pregunta": "**3.** ¿Cuál es el **monto total** estimado?",
+                  "x": [
+                    [
+                      "Hasta $1.170.000",
+                      "**Autorización de gastos por habilitación.**"
+                    ],
+                    [
+                      "Hasta $5.850.000",
+                      "**Gestión directa por monto menor al tope.**"
+                    ],
+                    [
+                      "Hasta $58.500.000",
+                      "**Licitación o concurso privado.**"
+                    ],
+                    [
+                      "Más de $58.500.000",
+                      "**Licitación o concurso público.**"
+                    ]
+                  ]
+                },
+                {
+                  "t": "aviso",
+                  "x": "Los montos son los vigentes en 2026 y se actualizan cada año con la Ley de Presupuesto. Ver [Montos 2026](#/t/compras/l/montos-2026)."
+                }
+              ]
+            },
+            {
+              "slug": "montos-2026",
+              "titulo": "Montos 2026",
+              "pregunta": "¿Cuáles son los montos vigentes para cada procedimiento?",
+              "nivel": "basico",
+              "min": 3,
+              "claves": "montos topes 2026 circular 01/2026 1/2026 ley de presupuesto 14424 cuanto limite tope licitacion privada publica",
+              "bloques": [
+                {
+                  "t": "vigencia",
+                  "corto": true
+                },
+                {
+                  "t": "p",
+                  "x": "Los montos vigentes surgen de la **Circular Particular N.º 01/2026** de la Subsecretaría de Contrataciones y Gestión de Bienes (SCyGB), según la Ley de Presupuesto N.º 14.424 (art. 36). Se actualizan cada año."
+                },
+                {
+                  "t": "html",
+                  "css": ".flujo-original:has(.mt){min-width:0}\n.mt{display:flex;flex-wrap:wrap;gap:1rem;font-family:inherit}\n.mt__panel{flex:2 1 30rem;background:#fff;border:1px solid #e7e1ee;border-radius:14px;padding:1rem 1.1rem .9rem}\n.mt__panel--em{flex:1 1 17rem;background:#F6F2FB}\n.mt__tit{font-weight:700;font-size:.92rem;color:#2B2A5A;margin:0 0 .2rem;padding-bottom:.55rem;border-bottom:1px solid #e2d9ee}\n.mt__barras{display:flex;align-items:flex-end;gap:1rem;height:15rem;border-bottom:3px solid #2B2A5A;padding-top:1rem}\n.mt__col{flex:1;display:flex;flex-direction:column;justify-content:flex-end;height:100%;min-width:0}\n.mt__monto{font-weight:700;font-size:.8rem;line-height:1.25;margin:0 0 .35rem}.mt__barra{max-height:calc(100% - 2.8rem)}\n.mt__barra{border-radius:8px 8px 0 0;display:flex;align-items:center;justify-content:center;text-align:center;padding:.4rem;font-size:.72rem;line-height:1.3;color:#fff}\n.mt__barra--libre{background:repeating-linear-gradient(0deg,transparent 0 0);border:2px dashed #ED692C;border-bottom:none;color:#B5541F}\n.mt__nombres{display:flex;gap:1rem;padding-top:.5rem}\n.mt__nombres span{flex:1;min-width:0;font-weight:600;font-size:.8rem;line-height:1.3;color:#2B2A5A}\n.mt__fuente{flex-basis:100%;margin:0;font-size:.75rem;font-style:italic;color:#7a7385}\n@media(max-width:640px){.mt__panel,.mt__panel--em{flex-basis:100%;padding:.8rem .7rem}.mt__barras{height:17rem;gap:.4rem}.mt__barra{max-height:none}.mt__panel:not(.mt__panel--em) .mt__col:nth-child(1) .mt__barra{height:18%!important}.mt__panel:not(.mt__panel--em) .mt__col:nth-child(2) .mt__barra{height:34%!important}.mt__panel:not(.mt__panel--em) .mt__col:nth-child(3) .mt__barra{height:50%!important}.mt__panel:not(.mt__panel--em) .mt__col:nth-child(4) .mt__barra{height:64%!important}.mt__panel--em .mt__col:nth-child(1) .mt__barra{height:50%!important}.mt__panel--em .mt__col:nth-child(2) .mt__barra{height:64%!important}.mt__nombres{gap:.5rem}.mt__monto,.mt__nombres span{font-size:.66rem}.mt__panel:not(.mt__panel--em) .mt__monto{font-size:.6rem;letter-spacing:-.02em}.mt__panel:not(.mt__panel--em){padding:.8rem .5rem}.mt__panel:not(.mt__panel--em) .mt__barras,.mt__panel:not(.mt__panel--em) .mt__nombres{gap:.3rem}.mt__barra{font-size:.62rem}}",
+                  "x": "<div class=\"mt\">\n<div class=\"mt__panel\"><p class=\"mt__tit\">Régimen general · Ley N.º 12.510</p>\n<div class=\"mt__barras\"><div class=\"mt__col\"><p class=\"mt__monto\" style=\"color:#D2385A\">Hasta $1.170.000</p><div class=\"mt__barra\" style=\"height:22%;background:#D2385A\"></div></div><div class=\"mt__col\"><p class=\"mt__monto\" style=\"color:#6A4C90\">Más de $1.170.000 y hasta $5.850.000</p><div class=\"mt__barra\" style=\"height:45%;background:#6A4C90\"></div></div><div class=\"mt__col\"><p class=\"mt__monto\" style=\"color:#E8A27C\">Más de $5.850.000 y hasta $58.500.000</p><div class=\"mt__barra\" style=\"height:68%;background:#E8A27C\"></div></div><div class=\"mt__col\"><p class=\"mt__monto\" style=\"color:#ED692C\">Más de $58.500.000</p><div class=\"mt__barra\" style=\"height:88%;background:#ED692C\"></div></div></div>\n<div class=\"mt__nombres\"><span>Autorización de gastos por habilitación</span><span>Gestión directa por monto menor al tope</span><span>Licitación o concurso privado</span><span>Licitación o concurso público</span></div></div>\n<div class=\"mt__panel mt__panel--em\"><p class=\"mt__tit\">Régimen de emergencia · Leyes N.º 14.237 y 14.241</p>\n<div class=\"mt__barras\"><div class=\"mt__col\"><p class=\"mt__monto\" style=\"color:#9478C6\">Hasta $58.500.000</p><div class=\"mt__barra\" style=\"height:68%;background:#9478C6\">Excepcionalmente sin tope, por suma urgencia, especificidad técnica o falta de oferentes.</div></div><div class=\"mt__col\"><p class=\"mt__monto\" style=\"color:#ED692C\">Sin tope de monto</p><div class=\"mt__barra mt__barra--libre\" style=\"height:88%;\">No se encuadra por monto: procede por la emergencia declarada.</div></div></div>\n<div class=\"mt__nombres\"><span>Contratación directa (Ley de emergencia)</span><span>Licitación acelerada (Ley de emergencia)</span></div></div>\n<p class=\"mt__fuente\">Barras ilustrativas, no a escala. Fuente: Circular N.º 01/2026 de la Subsecretaría de Contrataciones y Gestión de Bienes, DMM N.º 2149/2020 y Decreto N.º 219/24.</p>\n</div>"
+                },
+                {
+                  "t": "info",
+                  "x": "**Intervención previa de la SCyGB:** en las gestiones directas por urgencia, por licitación desierta o fracasada y por reparación de maquinaria, si el monto supera **$29.250.000** (50% del tope de licitación privada), la intervención previa es obligatoria antes de pedir cotizaciones."
+                }
+              ]
+            },
+            {
+              "slug": "gestiones-directas",
+              "titulo": "Gestiones directas (art. 116 inc. c)",
+              "pregunta": "¿Qué gestiones directas existen y qué requiere cada una?",
+              "nivel": "intermedio",
+              "min": 5,
+              "claves": "gestion directa compra directa contratacion directa art 116 inc c ley 12510 causal excepcion monto menor tope urgencia emergencia desierta fracasada especializacion exclusividad organismos oficiales reparacion maquinaria in situ",
+              "bloques": [
+                {
+                  "t": "vigencia",
+                  "corto": true
+                },
+                {
+                  "t": "p",
+                  "x": "Son las excepciones a la licitación previstas en el **art. 116 inc. c de la Ley N.º 12.510**. Salvo la de monto menor al tope, proceden por la **causal**, no por el monto. Se tramitan por **Expediente Electrónico** y **Documentos Oficiales**."
+                },
+                {
+                  "t": "fichas",
+                  "x": [
+                    {
+                      "titulo": "Ap. 1 · Por monto menor al tope",
+                      "x": "Cuando el valor total estimado no supera el 10% del tope de la licitación privada.",
+                      "datos": [
+                        [
+                          "Monto",
+                          "Más de $1.170.000 y hasta $5.850.000."
+                        ],
+                        [
+                          "Requisitos",
+                          "Al menos **3 cotizaciones** de firmas del rubro, por medios ágiles o electrónicos. Exenta de garantía de mantenimiento de oferta; puede prescindirse del acto formal de apertura. Adjudica el Subsecretario por acto administrativo. Se aplica el Manual de Procedimiento del Decreto N.º 1247/08."
+                        ],
+                        [
+                          "Intervención previa de la SCyGB",
+                          "No requiere."
+                        ],
+                        [
+                          "Carátula en TIMBÓ",
+                          "Gestión Directa - Por Monto Menor al Tope - Compras y Contrataciones"
+                        ]
+                      ]
+                    },
+                    {
+                      "titulo": "Ap. 2 · Por urgencias o emergencias",
+                      "x": "Circunstancias objetivas, concretas, inmediatas, imprevistas y probadas que impiden usar otro procedimiento.",
+                      "datos": [
+                        [
+                          "Monto",
+                          "Sin tope de monto."
+                        ],
+                        [
+                          "Requisitos",
+                          "Justificación fundada con **informes técnicos y legales**. Al menos 3 proveedores invitados, con plazos reducidos y garantías optativas."
+                        ],
+                        [
+                          "Intervención previa de la SCyGB",
+                          "Obligatoria antes de pedir cotizaciones si supera **$29.250.000**."
+                        ],
+                        [
+                          "Carátula en TIMBÓ",
+                          "Gestión Directa - Por urgencias o emergencias - Compras y contrataciones"
+                        ]
+                      ]
+                    },
+                    {
+                      "titulo": "Ap. 3 · Por licitación o concurso desierto o fracasado",
+                      "x": "Cuando no hubo ofertas ajustadas al pliego en el llamado original.",
+                      "datos": [
+                        [
+                          "Monto",
+                          "Sin tope de monto (vinculado al llamado fracasado)."
+                        ],
+                        [
+                          "Requisitos",
+                          "Mismas condiciones y cláusulas del llamado original. Copia del acto que lo declaró desierto o fracasado e **informe de necesidad inmediata**. Al menos 3 proveedores invitados."
+                        ],
+                        [
+                          "Intervención previa de la SCyGB",
+                          "Obligatoria antes de cotizar si supera **$29.250.000**."
+                        ],
+                        [
+                          "Carátula en TIMBÓ",
+                          "Gestión Directa - Licitación/Concurso desierto o fracasado - Compras y contrataciones"
+                        ]
+                      ]
+                    },
+                    {
+                      "titulo": "Ap. 4 · Por especialización",
+                      "x": "Contratación de obras de arte, científicas o especializadas.",
+                      "datos": [
+                        [
+                          "Monto",
+                          "Sin tope de monto, si se configura la causal."
+                        ],
+                        [
+                          "Requisitos",
+                          "**Informe técnico** que acredite la necesidad de especialización y la notoria capacidad artística, técnica o científica del contratado. Exenta de garantías para artistas o profesionales."
+                        ],
+                        [
+                          "Intervención previa de la SCyGB",
+                          "Obligatoria antes de autorizar la gestión (Disposición N.º 282/16)."
+                        ],
+                        [
+                          "Carátula en TIMBÓ",
+                          "Gestión Directa - Por Especialización - Compras y Contrataciones"
+                        ]
+                      ]
+                    },
+                    {
+                      "titulo": "Ap. 5 · Por exclusividad",
+                      "x": "Bienes o servicios de exclusividad comprobada.",
+                      "datos": [
+                        [
+                          "Monto",
+                          "Sin tope de monto, si se configura la causal."
+                        ],
+                        [
+                          "Requisitos",
+                          "**Prueba documental** (certificado de fabricante único, patente o licencia exclusiva) e informe técnico sobre la inexistencia de sustitutos convenientes. La marca, por sí sola, no justifica la excepción."
+                        ],
+                        [
+                          "Intervención previa de la SCyGB",
+                          "Obligatoria antes de autorizar la gestión (Disposición N.º 282/16)."
+                        ],
+                        [
+                          "Carátula en TIMBÓ",
+                          "Gestión Directa - Exclusividad - Compras y Contrataciones"
+                        ]
+                      ]
+                    },
+                    {
+                      "titulo": "Ap. 6 · Entre organismos oficiales",
+                      "x": "Contrataciones con el Estado nacional, provincial o municipal, universidades o empresas con participación estatal mayoritaria.",
+                      "datos": [
+                        [
+                          "Monto",
+                          "Sin tope de monto, si se configura la causal."
+                        ],
+                        [
+                          "Requisitos",
+                          "Informe de la SCyGB sobre la **media del mercado** que pruebe la conveniencia económica. Prohibida la subcontratación del objeto principal. Exenta de garantías."
+                        ],
+                        [
+                          "Intervención previa de la SCyGB",
+                          "Requiere el informe de media de mercado de la SCyGB."
+                        ],
+                        [
+                          "Carátula en TIMBÓ",
+                          "Gestión Directa - Entre Organismos Oficiales del Sector Público - Compras y Contrataciones"
+                        ]
+                      ]
+                    },
+                    {
+                      "titulo": "Ap. 7 · Por reparación de maquinaria",
+                      "x": "Reparación de equipos o motores cuando el desarme, traslado o examen previo es imprescindible para presupuestar. No incluye el mantenimiento preventivo.",
+                      "datos": [
+                        [
+                          "Monto",
+                          "Sin tope de monto."
+                        ],
+                        [
+                          "Requisitos",
+                          "**Informe técnico** que lo avale y acredite que otro procedimiento sería más oneroso. Repuestos originales o legítimos."
+                        ],
+                        [
+                          "Intervención previa de la SCyGB",
+                          "Obligatoria antes de pedir cotizaciones si supera **$29.250.000**."
+                        ],
+                        [
+                          "Carátula en TIMBÓ",
+                          "Gestión Directa - Por Reparación de Maquinaria - Compras y Contrataciones"
+                        ]
+                      ]
+                    },
+                    {
+                      "titulo": "Ap. 8 · In situ",
+                      "x": "Bienes que deben adquirirse o elegirse en el lugar de producción, distante del asiento de las autoridades, o entregarse sin intermediarios por los productores.",
+                      "datos": [
+                        [
+                          "Monto",
+                          "Sin tope de monto, si se configura la causal."
+                        ],
+                        [
+                          "Requisitos",
+                          "Informe técnico que justifique la compra directa al productor. No se utiliza en hospitales."
+                        ],
+                        [
+                          "Intervención previa de la SCyGB",
+                          "Obligatoria antes de autorizar la gestión (Disposición N.º 282/16)."
+                        ],
+                        [
+                          "Carátula en TIMBÓ",
+                          "Gestión Directa - In Situ - Compras y Contrataciones"
+                        ]
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "t": "aviso",
+                  "x": "La **Circular TIMBÓ N.º 8/2026** prevé que las gestiones directas por urgencia y por licitación desierta o fracasada se tramiten en TIMBÓ Compras. Por ahora, en el Ministerio de Salud siguen por Expediente Electrónico."
+                }
+              ]
+            },
+            {
+              "slug": "licitaciones-concursos",
+              "titulo": "Licitaciones y concursos",
+              "pregunta": "¿En qué se diferencian la licitación pública y la privada?",
+              "nivel": "intermedio",
+              "min": 3,
+              "claves": "licitacion publica privada concurso diferencias publicidad boletin oficial invitaciones pliego gratuito plazos 58500000",
+              "bloques": [
+                {
+                  "t": "vigencia",
+                  "corto": true
+                },
+                {
+                  "t": "p",
+                  "x": "Se tramitan por **Expediente Electrónico más TIMBÓ Compras**: el pedido, la autorización y la adjudicación van por EE y Documentos Oficiales; el pliego, las ofertas, la apertura y la preadjudicación, por TIMBÓ Compras."
+                },
+                {
+                  "t": "comparar",
+                  "vs": true,
+                  "x": [
+                    {
+                      "titulo": "Licitación o concurso público",
+                      "icono": "megafono",
+                      "tono": "fuerte",
+                      "x": "Proceso abierto: **cualquier proveedor** puede ofertar. Para compras de mayor importe.",
+                      "lista": [
+                        "**Monto:** más de $58.500.000.",
+                        "**Publicidad:** 2 días en el Boletín Oficial, 1 día en 2 diarios provinciales y en el Portal Web Oficial.",
+                        "**Plazo:** al menos 10 días corridos antes de la apertura.",
+                        "**Pliego:** gratuito."
+                      ],
+                      "nota": "Ley N.º 12.510, arts. 116 y 118 a 125."
+                    },
+                    {
+                      "titulo": "Licitación o concurso privado",
+                      "icono": "enviar",
+                      "tono": "ok",
+                      "x": "Se **invita** a un grupo de proveedores. Para importes intermedios.",
+                      "lista": [
+                        "**Monto:** más de $5.850.000 y hasta $58.500.000.",
+                        "**Invitaciones:** al menos 5 firmas del rubro.",
+                        "**Publicidad:** 5 días corridos en el Portal Web Oficial, sin Boletín Oficial ni diarios.",
+                        "**Pliego:** gratuito."
+                      ],
+                      "nota": "Ley N.º 12.510, arts. 116 inc. a y 121."
+                    }
+                  ]
+                },
+                {
+                  "t": "info",
+                  "x": "**Etapa múltiple:** si la licitación es de etapa múltiple, se tramita completa por Expediente Electrónico y Documentos Oficiales, con sobres físicos (Circular TIMBÓ N.º 8/2026)."
+                }
+              ]
+            },
+            {
+              "slug": "regimen-emergencia",
+              "titulo": "Régimen de emergencia",
+              "pregunta": "¿Qué procedimientos prevé la Ley de emergencia?",
+              "nivel": "intermedio",
+              "min": 3,
+              "claves": "emergencia ley 14241 14237 decreto 219/24 licitacion acelerada contratacion directa acelerada rupc rbpcme portal web 24 horas",
+              "bloques": [
+                {
+                  "t": "vigencia",
+                  "corto": true
+                },
+                {
+                  "t": "p",
+                  "x": "Las **Leyes N.º 14.237 y 14.241** y el **Decreto N.º 219/24** habilitan dos procedimientos con plazos reducidos. Ninguno requiere intervención previa de la SCyGB (art. 25, Decreto N.º 219/24). La Ley N.º 12.510 se aplica en forma subsidiaria."
+                },
+                {
+                  "t": "comparar",
+                  "vs": true,
+                  "x": [
+                    {
+                      "titulo": "Licitación acelerada",
+                      "icono": "rayo",
+                      "tono": "fuerte",
+                      "x": "Es el procedimiento principal del régimen. Se tramita por **EE más TIMBÓ Compras**.",
+                      "lista": [
+                        "**Monto:** sin tope.",
+                        "**Publicidad:** Portal Web Oficial, al menos 5 días corridos (10 si es internacional), sin Boletín Oficial ni diarios.",
+                        "**Apertura y adjudicación:** en acto público dentro de los 5 días hábiles del cierre; se notifica en un máximo de 5 días hábiles.",
+                        "**Garantías:** de mantenimiento de oferta y de cumplimiento (se recomienda eximir la de impugnación).",
+                        "**Registro:** inscripción vigente en el RUPC antes de adjudicar."
+                      ],
+                      "nota": "Decreto N.º 219/24, arts. 4, 5, 8 y 10."
+                    },
+                    {
+                      "titulo": "Contratación directa",
+                      "icono": "reloj",
+                      "tono": "ok",
+                      "x": "Procede cuando **no es posible** hacer una licitación acelerada. Se tramita por **Expediente Electrónico**.",
+                      "lista": [
+                        "**Monto:** hasta $58.500.000; excepcionalmente sin tope, por suma urgencia, especificidad técnica o falta de oferentes.",
+                        "**Fundamento:** informe técnico aprobado por la autoridad competente que justifique la emergencia y esa imposibilidad, con evidencia (correos, cotizaciones preliminares, informes de campo o especificaciones).",
+                        "**Publicidad:** Portal Web Oficial, al menos 24 horas antes de la presentación de ofertas; pueden enviarse solicitudes de cotización.",
+                        "**Garantías:** se recomienda exigir solo la de cumplimiento de contrato.",
+                        "**Registro:** inscripción en el RUPC o en el RBPCME antes de adjudicar."
+                      ],
+                      "nota": "Decreto N.º 219/24, arts. 4, 5, 8 y 17."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "otros-tramites",
+              "titulo": "Otros trámites de compra",
+              "pregunta": "¿Qué son la autorización de gastos, el convenio marco y las partidas especiales?",
+              "nivel": "basico",
+              "min": 2,
+              "claves": "autorizacion de gastos habilitacion convenio marco partidas especiales dmm 2149/2020 1170000 fondos",
+              "bloques": [
+                {
+                  "t": "comparar",
+                  "x": [
+                    {
+                      "titulo": "Autorización de gastos por habilitación",
+                      "icono": "carrito",
+                      "x": "Compras de menor importe que se pagan con los fondos que administra la **habilitación** del propio efector u oficina.",
+                      "lista": [
+                        "**Monto:** hasta $1.170.000 (20% del límite de la gestión directa por monto).",
+                        "**Norma:** DMM N.º 2149/2020."
+                      ]
+                    },
+                    {
+                      "titulo": "Contratación por convenio marco",
+                      "icono": "conjunta",
+                      "x": "Compra a proveedores y precios que el Estado **ya acordó** en un convenio general."
+                    },
+                    {
+                      "titulo": "Partidas especiales",
+                      "icono": "tablero",
+                      "x": "Gastos que se financian con fondos asignados para un **fin específico**."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "slug": "carril-digital",
+              "titulo": "¿TIMBÓ Compras o Expediente Electrónico?",
+              "pregunta": "¿Qué procedimientos se tramitan en TIMBÓ Compras y cuáles solo por Expediente Electrónico?",
+              "nivel": "basico",
+              "min": 2,
+              "claves": "carril digital timbo compras expediente electronico ee documentos oficiales do donde se tramita que modulo",
+              "bloques": [
+                {
+                  "t": "comparar",
+                  "vs": "o",
+                  "x": [
+                    {
+                      "titulo": "Expediente Electrónico + TIMBÓ Compras",
+                      "icono": "enlace",
+                      "tono": "fuerte",
+                      "lista": [
+                        "Licitación o concurso público.",
+                        "Licitación o concurso privado.",
+                        "Licitación acelerada (Ley de emergencia)."
+                      ],
+                      "nota": "Por EE y Documentos Oficiales van el pedido, la autorización, la adjudicación y la orden de provisión; por TIMBÓ Compras, el pliego, las ofertas, la apertura, el cuadro comparativo y la preadjudicación."
+                    },
+                    {
+                      "titulo": "Solo Expediente Electrónico",
+                      "icono": "documento",
+                      "tono": "ok",
+                      "lista": [
+                        "Gestiones directas (art. 116 inc. c). Ver [Compra directa por monto menor al tope](#/t/compras/l/instructivo-compra-directa).",
+                        "Contratación directa (Ley de emergencia).",
+                        "Licitaciones de etapa múltiple."
+                      ],
+                      "nota": "Todo el trámite se sustancia con Expediente Electrónico y Documentos Oficiales."
+                    }
+                  ]
+                },
+                {
+                  "t": "aviso",
+                  "x": "Antes de iniciar, verificá siempre el **encuadre normativo**, la **carátula** correspondiente y las **intervenciones previas** exigidas."
+                }
+              ]
+            },
+            {
+              "slug": "instructivo-compra-directa",
+              "titulo": "Compra directa por monto menor al tope",
+              "pregunta": "¿Cómo gestiono una compra directa por monto menor al tope en TIMBÓ?",
+              "nivel": "basico",
+              "min": 5,
+              "claves": "compra directa gestion directa monto menor al tope art 116 inc c punto 1 diagnose pedido autorizacion cd 01 cd 02 cd 04 solicitud de contratacion directa presupuesto acta de apertura comparativa preadjudicacion decision orden de provision opic difc instructivo",
+              "bloques": [
+                {
+                  "t": "drive",
+                  "id": "1UiabQ5giJzwrmiT63D792PP35esf9rIjBjAPHWqIdp8",
+                  "titulo": "Instructivo Compra directa por monto menor al tope"
+                },
+                {
+                  "t": "corte",
+                  "x": "Video"
+                },
+                {
+                  "t": "video",
+                  "titulo": "CD 01: Gestión directa por monto menor al tope",
+                  "url": "https://www.youtube.com/watch?v=b76RDFmcV3c"
+                }
+              ]
+            },
+            {
+              "slug": "caratulas-compras",
+              "titulo": "Carátulas en TIMBÓ",
+              "pregunta": "¿Con qué carátula inicio cada tipo de compra en TIMBÓ?",
+              "nivel": "basico",
+              "min": 2,
+              "claves": "caratula caratular tipo de tramite sigla gestion timbo compras y contrataciones expediente nombre",
+              "bloques": [
+                {
+                  "t": "p",
+                  "x": "Al solicitar la carátula del expediente, elegí el tipo de trámite que corresponde a tu compra:"
+                },
+                {
+                  "t": "tabla",
+                  "cabecera": [
+                    "Procedimiento",
+                    "Carátula en TIMBÓ"
+                  ],
+                  "filas": [
+                    [
+                      "Gestión directa por monto menor al tope",
+                      "Gestión Directa - Por Monto Menor al Tope - Compras y Contrataciones"
+                    ],
+                    [
+                      "Gestión directa por urgencias o emergencias",
+                      "Gestión Directa - Por urgencias o emergencias - Compras y contrataciones"
+                    ],
+                    [
+                      "Gestión directa por licitación o concurso desierto o fracasado",
+                      "Gestión Directa - Licitación/Concurso desierto o fracasado - Compras y contrataciones"
+                    ],
+                    [
+                      "Gestión directa por especialización",
+                      "Gestión Directa - Por Especialización - Compras y Contrataciones"
+                    ],
+                    [
+                      "Gestión directa por exclusividad",
+                      "Gestión Directa - Exclusividad - Compras y Contrataciones"
+                    ],
+                    [
+                      "Gestión directa entre organismos oficiales",
+                      "Gestión Directa - Entre Organismos Oficiales del Sector Público - Compras y Contrataciones"
+                    ],
+                    [
+                      "Gestión directa por reparación de maquinaria",
+                      "Gestión Directa - Por Reparación de Maquinaria - Compras y Contrataciones"
+                    ],
+                    [
+                      "Gestión directa in situ",
+                      "Gestión Directa - In Situ - Compras y Contrataciones"
+                    ],
+                    [
+                      "Licitación o concurso público",
+                      "Licitación/Concurso Público - Compras y Contrataciones"
+                    ],
+                    [
+                      "Licitación o concurso privado",
+                      "Licitación/Concurso Privado - Compras y Contrataciones"
+                    ],
+                    [
+                      "Licitación acelerada (Ley de emergencia)",
+                      "Licitación acelerada - Compras y contrataciones"
+                    ],
+                    [
+                      "Contratación directa (Ley de emergencia)",
+                      "Gestión Directa - Ley 14241 Estado de Emergencia Social, Educativa y Sanitaria - Compras y Contrataciones"
+                    ],
+                    [
+                      "Autorización de gastos por habilitación",
+                      "Autorización de gastos por habilitación - Compras y Contrataciones"
+                    ],
+                    [
+                      "Contratación por convenio marco",
+                      "Contratación por convenio marco - Compras y Contrataciones"
+                    ],
+                    [
+                      "Partidas especiales",
+                      "Partidas especiales - Compras y Contrataciones"
+                    ]
+                  ]
+                }
+              ]
+            }
+          ],
+          "proximo": true
         },
         {
           "slug": "nomenclador",
           "nombre": "Nomenclador SIPAF",
-          "descripcion": "Búsqueda de artículos y solicitud de altas en el nomenclador unificado.",
+          "descripcion": "¿No encontrás un artículo en TIMBÓ? Resolvelo en cuatro pasos.",
           "icono": "🏷️",
-          "proximo": true,
-          "lecciones": []
+          "lecciones": [],
+          "intro": [
+            {
+              "t": "html",
+              "css": ".flujo-original:has(.img-links){min-width:0}.img-links{position:relative;max-width:52rem;margin:0 auto 1rem}.img-links img{display:block;width:100%;height:auto;border-radius:12px}.img-links a{position:absolute;border-radius:12px;outline:2px solid transparent;transition:outline-color .15s,background .15s}.img-links a:hover,.img-links a:focus-visible{outline-color:#E62555;background:rgba(230,37,85,.06)}",
+              "x": "<div class=\"img-links\"><img src=\"assets/normativas/guia-cuatro-pasos-articulos.jpg\" alt=\"¿No encontrás un artículo en TIMBÓ? Resolvelo en 4 pasos: 1. Buscá el artículo en el Catálogo WEB. 2. ¿Encontraste el artículo? Si existe, usalo; si no, seguí. 3. Medicamento o descartable de Farmacia: solicitalo a través del Servicio de Farmacia del efector; otros bienes o servicios: solicitud de alta mediante TIMBÓ. 4. En TIMBÓ, Documentos Oficiales → Gestión → Nuevo Documento Oficial → formulario Timbó Compras: Alta de bienes y servicios CAByS, completalo y envialo a firma.\" loading=\"lazy\"><a href=\"https://www.santafe.gov.ar/gestionesdecompras/site/index.php?a=catalogo.index\" target=\"_blank\" rel=\"noopener\" title=\"Ingresá al Catálogo WEB\" aria-label=\"Ingresá al Catálogo WEB\" style=\"left:63.3%;top:21.4%;width:34%;height:9.9%\"></a><a href=\"https://www.santafe.gov.ar/normativa/getFile.php?id=1728637&amp;item=369305&amp;cod=ba577d6f18f7b2ac127bd833f4dc7e96\" target=\"_blank\" rel=\"noopener\" title=\"Instructivo y normativa para solicitar el alta de artículos\" aria-label=\"Instructivo y normativa para solicitar el alta de artículos\" style=\"left:2.3%;top:89%;width:55.8%;height:9%\"></a></div>"
+            }
+          ]
         },
         {
           "slug": "decisorios-sin",
@@ -2934,6 +3520,10 @@ window.CENTRO = {
             {
               "t": "p",
               "x": "Los **decisorios** (por ejemplo, el de aprobación del pliego o el de adjudicación) se cargan en el **Sistema de Información de Normativa (SIN)**, la Biblioteca Digital de Normativa de la Provincia."
+            },
+            {
+              "t": "info",
+              "x": "**Antes de ingresar:** cada efector de salud necesita tener dados de alta sus **usuarios de carga** y sus **usuarios firmantes** en el SIN. El alta la gestiona la Dirección Provincial de Control de Procesos y Planificación Estratégica del Ministerio de Salud de la Provincia de Santa Fe: solicitala a Juan Malano o Candela Tognotti."
             },
             {
               "t": "aviso",
@@ -2953,133 +3543,13 @@ window.CENTRO = {
                   "paginas": 12,
                   "boton": "Ver manual",
                   "texto": [
-                    "Carga, edición y borrado de normas en el **Sistema de Información de Normativa**. Secretaría de Tecnologías para la Gestión."
+                    "Carga, edición y borrado de decisorios en el **Sistema de Información de Normativa**, paso a paso. Secretaría de Tecnologías para la Gestión."
                   ]
                 }
               ]
             }
           ],
-          "lecciones": [
-            {
-              "slug": "cargar-decisorio-sin",
-              "titulo": "Cargar un decisorio",
-              "pregunta": "¿Cómo cargo un decisorio en el SIN?",
-              "nivel": "basico",
-              "min": 4,
-              "claves": "sin sistema de informacion de normativa biblioteca digital cargar decisorio acto administrativo resolucion disposicion aprobacion pliego adjudicacion publicar norma tipo de norma serie documental jurisdiccion metadatos acceso publico intranet justificacion adjuntar notificar verificar",
-              "bloques": [
-                {
-                  "t": "requisitos",
-                  "x": [
-                    "Una computadora conectada **por cable** a la red de la Provincia. Con Wi-Fi no vas a poder ingresar.",
-                    "Tu usuario del SIN (correo electrónico y contraseña) con permiso de **Carga**.",
-                    "El archivo del decisorio que vas a cargar."
-                  ]
-                },
-                {
-                  "t": "pasos",
-                  "estilo": "tarjetas",
-                  "titulos": [
-                    "Ingresar al SIN",
-                    "Seleccionar el tipo de norma",
-                    "Describir la norma",
-                    "Adjuntar los archivos",
-                    "Notificar",
-                    "Verificar",
-                    "Finalizar"
-                  ],
-                  "x": [
-                    [
-                      "Ingresá a [app.santafe.gov.ar/normativa](https://app.santafe.gov.ar/normativa/) y hacé clic en **Ingresar**.",
-                      "Completá tu correo electrónico y contraseña.",
-                      "Hacé clic en **Cargar**, en el menú derecho.",
-                      "* Si tenés cargas pendientes, podés reanudarlas o hacer clic en **comenzar otro envío**.",
-                      "* Si no tenés cargas pendientes, hacé clic en **comenzar una carga**."
-                    ],
-                    [
-                      "Seleccioná la **serie documental** y la **jurisdicción** dueña de la norma.",
-                      "Hacé clic en **Siguiente**."
-                    ],
-                    [
-                      "Completá los campos obligatorios, marcados con asterisco (*): **fecha**, **número**, **tema** y **firmante**.",
-                      "Revisá el campo **Acceso**:",
-                      "* **Público** (valor por defecto): la norma se puede consultar desde internet.",
-                      "* **Intranet**: la norma solo se publica en la red interna de la Provincia. Indicá el motivo en **Justificación de acceso**.",
-                      "Hacé clic en **Siguiente**.",
-                      "! También podés guardar los datos y dejar la carga pendiente para completarla en otro momento."
-                    ],
-                    [
-                      "Adjuntá los archivos de la norma. Si querés, agregá una descripción de cada uno.",
-                      "Para sumar más archivos, hacé clic en **Adjuntar Archivo/Agregar otro más**.",
-                      "Hacé clic en **Siguiente**."
-                    ],
-                    [
-                      "Ingresá los correos electrónicos de las personas interesadas en la publicación, separados por coma."
-                    ],
-                    [
-                      "Revisá los datos y los archivos cargados.",
-                      "Si necesitás cambiar algo, usá la opción para corregir de cada sección."
-                    ],
-                    [
-                      "El sistema confirma que la carga se completó con éxito.",
-                      "Para cargar otra norma, hacé clic en **Enviar otro elemento**."
-                    ]
-                  ]
-                }
-              ]
-            },
-            {
-              "slug": "editar-decisorio-sin",
-              "titulo": "Editar o borrar un decisorio",
-              "pregunta": "¿Cómo edito o borro un decisorio cargado en el SIN?",
-              "nivel": "basico",
-              "min": 3,
-              "claves": "sin sistema de informacion de normativa editar modificar borrar eliminar norma decisorio metadatos del elemento archivos del elemento estado del elemento borrar permanentemente",
-              "bloques": [
-                {
-                  "t": "requisitos",
-                  "x": [
-                    "Una computadora conectada **por cable** a la red de la Provincia. Con Wi-Fi no vas a poder ingresar.",
-                    "Tu usuario del SIN (correo electrónico y contraseña)."
-                  ]
-                },
-                {
-                  "t": "pasos",
-                  "x": [
-                    "Ingresá a [app.santafe.gov.ar/normativa](https://app.santafe.gov.ar/normativa/) y hacé clic en **Ingresar**.",
-                    "Buscá la norma por texto completo, descripción, firmante, número, tema, fecha o iniciador.",
-                    "Abrí la norma y hacé clic en **Editar este elemento**, en el menú lateral derecho.",
-                    "Elegí la opción que necesitás."
-                  ]
-                },
-                {
-                  "t": "comparar",
-                  "x": [
-                    {
-                      "titulo": "Modificar los datos de la norma",
-                      "x": "Hacé clic en **Metadatos del elemento**, editá los datos y hacé clic en **Modificar**.",
-                      "icono": "lapiz"
-                    },
-                    {
-                      "titulo": "Modificar los archivos",
-                      "x": "Hacé clic en **Archivos del elemento**. Para eliminar un archivo, marcá su casilla y hacé clic en **Borrar archivos**. Para sumar uno, hacé clic en **Cargar nuevo archivo**.",
-                      "icono": "documento"
-                    },
-                    {
-                      "titulo": "Borrar la norma",
-                      "x": "Hacé clic en **Estado del elemento** y luego en **Borrar permanentemente**.",
-                      "icono": "rechazo",
-                      "tono": "alerta"
-                    }
-                  ]
-                },
-                {
-                  "t": "aviso",
-                  "x": "**Borrar permanentemente** elimina la norma del repositorio por completo."
-                }
-              ]
-            }
-          ],
+          "lecciones": [],
           "alFinal": {
             "titulo": "Video",
             "bloques": [
@@ -3096,7 +3566,7 @@ window.CENTRO = {
         {
           "slug": "publicacion",
           "nombre": "Procedimiento de publicación",
-          "descripcion": "Circular N.º 04/2026 de la Subsecretaría de Contrataciones y Gestión de Bienes.",
+          "descripcion": "Circular N.º 04/2026, manual y video para publicar en la Cartelera de Contrataciones.",
           "icono": "📢",
           "lecciones": [
             {
@@ -3105,7 +3575,7 @@ window.CENTRO = {
               "pregunta": "¿Cómo se publican las gestiones de contrataciones de TIMBÓ Compras?",
               "nivel": "basico",
               "min": 2,
-              "claves": "publicacion publicar circular 04/2026 4/2026 subsecretaria de contrataciones y gestion de bienes portal de compras",
+              "claves": "publicacion publicar circular 04/2026 4/2026 subsecretaria de contrataciones y gestion de bienes portal de compras cartelera de contrataciones gestiones de compras panel de administracion subportal boton ofertar manual video tutorial anexos concluir gestion",
               "bloques": [
                 {
                   "t": "vigencia",
@@ -3114,6 +3584,10 @@ window.CENTRO = {
                 {
                   "t": "p",
                   "x": "Mediante la **Circular N.º 04/2026**, la Subsecretaría de Contrataciones y Gestión de Bienes aprueba el procedimiento para publicar las gestiones de contrataciones realizadas a través del módulo **TIMBÓ Compras**."
+                },
+                {
+                  "t": "p",
+                  "x": "Tenés dos documentos para consultar: la **Circular N.º 04/2026** y el **Manual de carga en la Cartelera de Contrataciones**."
                 },
                 {
                   "t": "circulares",
@@ -3126,8 +3600,27 @@ window.CENTRO = {
                       "texto": [
                         "Procedimiento para la publicación de las gestiones de contrataciones realizadas a través de **TIMBÓ Compras**. Subsecretaría de Contrataciones y Gestión de Bienes, Ministerio de Economía."
                       ]
+                    },
+                    {
+                      "archivo": "manual-cartelera",
+                      "titulo": "Manual de carga en la Cartelera de Contrataciones",
+                      "fecha": "Manual de usuario",
+                      "paginas": 9,
+                      "boton": "Ver manual",
+                      "texto": [
+                        "Cómo cargar los procesos de licitaciones y concursos en la **Cartelera de Contrataciones** una vez subidos en **TIMBÓ Compras**, con criterios unificados. Contrataciones e Innovación."
+                      ]
                     }
                   ]
+                },
+                {
+                  "t": "corte",
+                  "x": "Video"
+                },
+                {
+                  "t": "video",
+                  "titulo": "Carga de contenidos en la Cartelera de Contrataciones",
+                  "url": "https://youtu.be/fO1LGMjlCzc"
                 }
               ]
             }
@@ -3463,6 +3956,14 @@ window.CENTRO = {
           "leccion": "procedimiento-publicacion",
           "grupo": "Gestión",
           "ok": true
+        },
+        {
+          "grupo": "Gestión",
+          "titulo": "El botón Ofertar no aparece en la Cartelera",
+          "causa": "Al cargar el proceso en la Cartelera de Contrataciones, el expediente no quedó vinculado con TIMBÓ Compras. Sin ese vínculo no aparece el botón **Ofertar** y el proveedor no puede ingresar a presentar su oferta.",
+          "solucion": "En el panel de la Cartelera, entrá a **Administrar gestiones**, buscá la gestión y hacé clic en **Editar gestión**. En **Expedientes**, verificá que estén marcadas las dos opciones: **Marcar para que se genere enlace con TIMBÓ** y **Marcar como Principal**. Guardá los cambios y controlalo con **Ver publicación**. Para más detalle, consultá el [Manual de carga en la Cartelera de Contrataciones](#/t/compras/l/procedimiento-publicacion).",
+          "ok": true,
+          "claves": "boton ofertar no aparece cartelera de contrataciones proveedor no puede ofertar enlace timbo marcar como principal expediente publicacion"
         },
         {
           "titulo": "Solo me deja descargar las ofertas, no evaluarlas",
@@ -5244,7 +5745,7 @@ window.CENTRO = {
       "grupo": "consulta"
     }
   ],
-  "vigencia": "noviembre de 2026",
+  "vigencia": "diciembre de 2026",
   "portada": {
     "consultados": [
       [

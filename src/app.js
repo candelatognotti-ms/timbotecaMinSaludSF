@@ -40,7 +40,7 @@
   function tema(slug) { return C.temas.filter(function (t) { return t.slug === slug && t.estado === 'activo'; })[0]; }
   function lecciones(t) {
     var out = [];
-    (t.tipo === 'pagina' ? [] : t.secciones).forEach(function (m) { m.lecciones.forEach(function (l) { out.push({ l: l, m: m }); }); });
+    (t.tipo === 'pagina' ? [] : t.secciones).forEach(function (m) { if (m.proximo && C.publica) return; m.lecciones.forEach(function (l) { out.push({ l: l, m: m }); }); });
     return out;
   }
   function buscarLeccion(t, slug) { return lecciones(t).filter(function (x) { return x.l.slug === slug; })[0]; }

@@ -421,10 +421,10 @@
         var ytid = !b.imagen && b.url && (String(b.url).match(/(?:youtu\.be\/|[?&]v=|shorts\/)([\w-]{11})/) || [])[1];
         if (b.imagen || ytid) return '<a class="video-preview' + (ytid ? ' video-preview--yt' : '') + '" href="' + esc(b.url) + '" target="_blank" rel="noopener">' +
           '<img src="' + (b.imagen || 'https://i.ytimg.com/vi/' + ytid + '/hqdefault.jpg') + '" alt="Vista previa del video: ' + esc(b.titulo) + '"><span class="video-preview__play" aria-hidden="true"></span>' +
-          '<span class="video-preview__pie"><span class="video-card__titulo">' + esc(b.titulo) + '</span><span class="video-card__meta">Se abre en YouTube</span></span></a>';
+          '<span class="video-preview__pie"><span class="video-card__titulo">' + esc(b.titulo) + '</span><span class="video-card__meta">Se abre en el canal de YouTube de la Secretaría de Gestión Pública</span></span></a>';
         return '<a class="video-card" href="' + esc(b.url) + '" target="_blank" rel="noopener">' +
         '<span class="video-card__play" aria-hidden="true"></span>' +
-        '<span><span class="video-card__titulo">' + esc(b.titulo) + '</span><span class="video-card__meta">' + (b.desc ? esc(b.desc) + ' · ' : '') + 'Se abre en YouTube</span></span></a>';
+        '<span><span class="video-card__titulo">' + esc(b.titulo) + '</span><span class="video-card__meta">' + (b.desc ? esc(b.desc) + ' · ' : '') + 'Se abre en el canal de YouTube de la Secretaría de Gestión Pública</span></span></a>';
       case 'pendiente': return '<div class="aviso aviso--pendiente">' + md(b.x) + '</div>';
       case 'reglas':
         if (b.iconos) return '<div class="reglas-tarjetas">' + b.x.map(function (r, n) { return '<div class="regla"><span class="regla__icono">' + b.iconos[n] + '</span><p>' + md(r) + '</p></div>'; }).join('') + '</div>';

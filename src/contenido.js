@@ -3583,11 +3583,12 @@ window.CENTRO = {
                 },
                 {
                   "t": "p",
-                  "x": "Mediante la **Circular N.º 04/2026**, la Subsecretaría de Contrataciones y Gestión de Bienes aprueba el procedimiento para publicar las gestiones de contrataciones realizadas a través del módulo **TIMBÓ Compras**."
+                  "x": "Para publicar en la **Cartelera de Contrataciones** los procesos de TIMBÓ Compras, seguí este manual. Esta tarea fue hecha en equipo entre Contrataciones e Innovación. Debajo encontrás la **Circular N.º 04/2026**, que aprueba el procedimiento."
                 },
                 {
-                  "t": "p",
-                  "x": "Tenés dos documentos para consultar: la **Circular N.º 04/2026** y el **Manual de carga en la Cartelera de Contrataciones**."
+                  "t": "html",
+                  "css": ".flujo-original:has(.manual-inline){min-width:0}.manual-inline{max-width:50rem;margin:0 auto 1.4rem}.manual-inline__cab{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin:0 0 .8rem}.manual-inline__cab b{font-size:1rem;color:var(--mod-tinta,#2B2A5A)}.manual-inline__cab a{font-size:.85rem;font-weight:600}.manual-inline__visor{height:min(75vh,46rem);overflow-y:auto;background:#EEEAF3;border:1px solid #e2d9ee;border-radius:12px;padding:.9rem;-webkit-overflow-scrolling:touch}.manual-inline__visor img:last-child{margin-bottom:0}.manual-inline img{display:block;width:100%;height:auto;margin:0 0 .9rem;border:1px solid #e7e1ee;border-radius:10px;box-shadow:0 4px 14px rgba(43,42,90,.08)}",
+                  "x": "<div class=\"manual-inline\"><div class=\"manual-inline__cab\"><b>Manual de carga en la Cartelera de Contrataciones</b><a href=\"assets/normativas/manual-cartelera.pdf\" target=\"_blank\" rel=\"noopener\">Descargar PDF ↓</a></div><div class=\"manual-inline__visor\" tabindex=\"0\" aria-label=\"Manual de carga en la Cartelera de Contrataciones, 9 páginas\"><img src=\"assets/normativas/manual-cartelera-1.jpg\" alt=\"Manual de carga en la Cartelera de Contrataciones — página 1 de 9\" loading=\"lazy\"><img src=\"assets/normativas/manual-cartelera-2.jpg\" alt=\"Manual de carga en la Cartelera de Contrataciones — página 2 de 9\" loading=\"lazy\"><img src=\"assets/normativas/manual-cartelera-3.jpg\" alt=\"Manual de carga en la Cartelera de Contrataciones — página 3 de 9\" loading=\"lazy\"><img src=\"assets/normativas/manual-cartelera-4.jpg\" alt=\"Manual de carga en la Cartelera de Contrataciones — página 4 de 9\" loading=\"lazy\"><img src=\"assets/normativas/manual-cartelera-5.jpg\" alt=\"Manual de carga en la Cartelera de Contrataciones — página 5 de 9\" loading=\"lazy\"><img src=\"assets/normativas/manual-cartelera-6.jpg\" alt=\"Manual de carga en la Cartelera de Contrataciones — página 6 de 9\" loading=\"lazy\"><img src=\"assets/normativas/manual-cartelera-7.jpg\" alt=\"Manual de carga en la Cartelera de Contrataciones — página 7 de 9\" loading=\"lazy\"><img src=\"assets/normativas/manual-cartelera-8.jpg\" alt=\"Manual de carga en la Cartelera de Contrataciones — página 8 de 9\" loading=\"lazy\"><img src=\"assets/normativas/manual-cartelera-9.jpg\" alt=\"Manual de carga en la Cartelera de Contrataciones — página 9 de 9\" loading=\"lazy\"></div></div>"
                 },
                 {
                   "t": "circulares",
@@ -3599,16 +3600,6 @@ window.CENTRO = {
                       "paginas": 7,
                       "texto": [
                         "Procedimiento para la publicación de las gestiones de contrataciones realizadas a través de **TIMBÓ Compras**. Subsecretaría de Contrataciones y Gestión de Bienes, Ministerio de Economía."
-                      ]
-                    },
-                    {
-                      "archivo": "manual-cartelera",
-                      "titulo": "Manual de carga en la Cartelera de Contrataciones",
-                      "fecha": "Manual de usuario",
-                      "paginas": 9,
-                      "boton": "Ver manual",
-                      "texto": [
-                        "Cómo cargar los procesos de licitaciones y concursos en la **Cartelera de Contrataciones** una vez subidos en **TIMBÓ Compras**, con criterios unificados. Contrataciones e Innovación."
                       ]
                     }
                   ]
